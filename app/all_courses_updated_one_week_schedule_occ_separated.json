@@ -129294,10 +129294,71 @@
         {
           "title": "lecture",
           "day": "Tuesday",
+          "room": "NLINE",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "DR. SYED MAHMOOD"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "CBE",
+          "begin_time": "10:00",
+          "end_time": "12:00",
+          "tutor": "DR. SYED MAHMOOD"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "CBE",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "DR. MD JASIM UDDIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "CBE",
+          "begin_time": "10:00",
+          "end_time": "13:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
           "room": "CBE",
           "begin_time": "10:00",
           "end_time": "13:00",
           "tutor": "DR. SYED MAHMOOD"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "CBE",
+          "begin_time": "12:00",
+          "end_time": "13:00",
+          "tutor": "DR. SYED MAHMOOD"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "CBE",
+          "begin_time": "12:00",
+          "end_time": "13:00"
+        },
+        {
+          "title": "practical",
+          "day": "Tuesday",
+          "room": "MMD1",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. SYED MAHMOOD"
+        },
+        {
+          "title": "practical",
+          "day": "Tuesday",
+          "room": "MMD1",
+          "begin_time": "14:00",
+          "end_time": "17:00"
         }
       ]
     },
@@ -129317,10 +129378,71 @@
         {
           "title": "lecture",
           "day": "Tuesday",
+          "room": "NLINE",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "DR. SYED MAHMOOD"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "CBE",
+          "begin_time": "10:00",
+          "end_time": "12:00",
+          "tutor": "DR. SYED MAHMOOD"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "CBE",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "DR. MD JASIM UDDIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "CBE",
+          "begin_time": "10:00",
+          "end_time": "13:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
           "room": "CBE",
           "begin_time": "10:00",
           "end_time": "13:00",
           "tutor": "DR. SYED MAHMOOD"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "CBE",
+          "begin_time": "12:00",
+          "end_time": "13:00",
+          "tutor": "DR. SYED MAHMOOD"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "CBE",
+          "begin_time": "12:00",
+          "end_time": "13:00"
+        },
+        {
+          "title": "practical",
+          "day": "Tuesday",
+          "room": "MMD1",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. SYED MAHMOOD"
+        },
+        {
+          "title": "practical",
+          "day": "Tuesday",
+          "room": "MMD1",
+          "begin_time": "14:00",
+          "end_time": "17:00"
         }
       ]
     }
@@ -129722,10 +129844,50 @@
         {
           "title": "lecture",
           "day": "Tuesday",
+          "room": "NLINE",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. NOORASYIKIN BINTI SHAMSUDDIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
           "room": "CBE",
           "begin_time": "08:00",
           "end_time": "10:00",
           "tutor": "DR. NOORASYIKIN BINTI SHAMSUDDIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "CBE",
+          "begin_time": "08:00",
+          "end_time": "09:00",
+          "tutor": "DR. NOORASYIKIN BINTI SHAMSUDDIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "CBE",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. NUR AKMARINA BINTI MOHD SAID"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "CBE",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "DR. NOORASYIKIN BINTI SHAMSUDDIN"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "CBE",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "DR. NUR AKMARINA BINTI MOHD SAID"
         }
       ]
     },
@@ -129745,10 +129907,50 @@
         {
           "title": "lecture",
           "day": "Tuesday",
+          "room": "NLINE",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. NOORASYIKIN BINTI SHAMSUDDIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
           "room": "CBE",
           "begin_time": "08:00",
           "end_time": "10:00",
           "tutor": "DR. NOORASYIKIN BINTI SHAMSUDDIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "CBE",
+          "begin_time": "08:00",
+          "end_time": "09:00",
+          "tutor": "DR. NOORASYIKIN BINTI SHAMSUDDIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "CBE",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. NUR AKMARINA BINTI MOHD SAID"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "CBE",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "DR. NOORASYIKIN BINTI SHAMSUDDIN"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "CBE",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "DR. NUR AKMARINA BINTI MOHD SAID"
         }
       ]
     }
@@ -130242,6 +130444,43 @@
           "day": "Tuesday",
           "room": "MDK5",
           "begin_time": "14:00",
+          "end_time": "15:00",
+          "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "MDK5",
+          "begin_time": "15:00",
+          "end_time": "17:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "MDK5",
+          "begin_time": "14:00",
+          "end_time": "17:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "MDK5",
+          "begin_time": "14:00",
+          "end_time": "17:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "MDK5",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "MDK5",
+          "begin_time": "14:00",
           "end_time": "17:00",
           "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
         },
@@ -130251,7 +130490,45 @@
           "room": "MDK5",
           "begin_time": "14:00",
           "end_time": "17:00",
+          "tutor": "DR. JANET TAN SUI LING"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "MDK5",
+          "begin_time": "14:00",
+          "end_time": "16:00",
           "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "MDK5",
+          "begin_time": "14:00",
+          "end_time": "16:00",
+          "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "MDK5",
+          "begin_time": "16:00",
+          "end_time": "17:00",
+          "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
+        },
+        {
+          "title": "practical",
+          "day": "Thursday",
+          "room": "MMD2",
+          "begin_time": "14:00",
+          "end_time": "17:00"
+        },
+        {
+          "title": "practical",
+          "day": "Tuesday",
+          "room": "MMD2",
+          "begin_time": "14:00",
+          "end_time": "17:00"
         }
       ]
     },
@@ -130273,6 +130550,43 @@
           "day": "Tuesday",
           "room": "MDK5",
           "begin_time": "14:00",
+          "end_time": "15:00",
+          "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "MDK5",
+          "begin_time": "15:00",
+          "end_time": "17:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "MDK5",
+          "begin_time": "14:00",
+          "end_time": "17:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "MDK5",
+          "begin_time": "14:00",
+          "end_time": "17:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "MDK5",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "MDK5",
+          "begin_time": "14:00",
           "end_time": "17:00",
           "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
         },
@@ -130282,7 +130596,45 @@
           "room": "MDK5",
           "begin_time": "14:00",
           "end_time": "17:00",
+          "tutor": "DR. JANET TAN SUI LING"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "MDK5",
+          "begin_time": "14:00",
+          "end_time": "16:00",
           "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "MDK5",
+          "begin_time": "14:00",
+          "end_time": "16:00",
+          "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "MDK5",
+          "begin_time": "16:00",
+          "end_time": "17:00",
+          "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
+        },
+        {
+          "title": "practical",
+          "day": "Thursday",
+          "room": "MMD2",
+          "begin_time": "14:00",
+          "end_time": "17:00"
+        },
+        {
+          "title": "practical",
+          "day": "Tuesday",
+          "room": "MMD2",
+          "begin_time": "14:00",
+          "end_time": "17:00"
         }
       ]
     }
@@ -142720,10 +143072,10 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Thursday",
           "room": "BS1BCL",
-          "begin_time": "09:00",
-          "end_time": "11:00"
+          "begin_time": "14:00",
+          "end_time": "16:00"
         }
       ]
     },
@@ -142742,10 +143094,10 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Thursday",
           "room": "BS1BCL",
-          "begin_time": "09:00",
-          "end_time": "11:00"
+          "begin_time": "14:00",
+          "end_time": "16:00"
         }
       ]
     }
@@ -144224,10 +144576,10 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
+          "day": "Tuesday",
           "room": "BS1BCL",
-          "begin_time": "09:00",
-          "end_time": "12:00"
+          "begin_time": "10:00",
+          "end_time": "13:00"
         }
       ]
     },
@@ -144246,10 +144598,10 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
+          "day": "Tuesday",
           "room": "BS1BCL",
-          "begin_time": "09:00",
-          "end_time": "12:00"
+          "begin_time": "10:00",
+          "end_time": "13:00"
         }
       ]
     },
@@ -144268,10 +144620,10 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
+          "day": "Tuesday",
           "room": "BS1BCL",
-          "begin_time": "09:00",
-          "end_time": "12:00"
+          "begin_time": "10:00",
+          "end_time": "13:00"
         }
       ]
     }
@@ -148907,8 +149259,8 @@
           "title": "lecture",
           "day": "Tuesday",
           "room": "BENSPE",
-          "begin_time": "14:00",
-          "end_time": "16:00"
+          "begin_time": "12:00",
+          "end_time": "14:00"
         },
         {
           "title": "lecture",
