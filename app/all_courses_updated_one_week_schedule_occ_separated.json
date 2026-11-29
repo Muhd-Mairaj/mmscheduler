@@ -130501,20 +130501,27 @@
           "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
         },
         {
-          "title": "lecture",
-          "day": "Thursday",
-          "room": "MDK5",
-          "begin_time": "14:00",
-          "end_time": "16:00",
-          "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
-        },
-        {
           "title": "tutorial",
           "day": "Tuesday",
           "room": "MDK5",
           "begin_time": "16:00",
           "end_time": "17:00",
           "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
+        },
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "MDK5",
+          "begin_time": "14:00",
+          "end_time": "16:00",
+          "tutor": "DR. JANET TAN SUI LING"
+        },
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "MDK5",
+          "begin_time": "16:00",
+          "end_time": "17:00"
         },
         {
           "title": "practical",
@@ -130607,20 +130614,27 @@
           "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
         },
         {
-          "title": "lecture",
-          "day": "Thursday",
-          "room": "MDK5",
-          "begin_time": "14:00",
-          "end_time": "16:00",
-          "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
-        },
-        {
           "title": "tutorial",
           "day": "Tuesday",
           "room": "MDK5",
           "begin_time": "16:00",
           "end_time": "17:00",
           "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
+        },
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "MDK5",
+          "begin_time": "14:00",
+          "end_time": "16:00",
+          "tutor": "DR. JANET TAN SUI LING"
+        },
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "MDK5",
+          "begin_time": "16:00",
+          "end_time": "17:00"
         },
         {
           "title": "practical",
@@ -130659,6 +130673,75 @@
           "room": "MDK5",
           "begin_time": "09:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "NLINE",
+          "begin_time": "09:00",
+          "end_time": "10:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "NLINE",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. LEE HONG GEE"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "NLINE",
+          "begin_time": "11:00",
+          "end_time": "12:00",
+          "tutor": "DR. SYIREEN BINTI ALWI"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "MDK5",
+          "begin_time": "09:00",
+          "end_time": "10:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "MDK5",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. LEE HONG GEE"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "MDK5",
+          "begin_time": "11:00",
+          "end_time": "12:00",
+          "tutor": "DR. SYIREEN BINTI ALWI"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "MCUBE",
+          "begin_time": "09:00",
+          "end_time": "10:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "MCUBE",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. LEE HONG GEE"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "MCUBE",
+          "begin_time": "11:00",
+          "end_time": "12:00",
+          "tutor": "DR. SYIREEN BINTI ALWI"
         }
       ]
     },
@@ -130681,6 +130764,75 @@
           "room": "MDK5",
           "begin_time": "09:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "NLINE",
+          "begin_time": "09:00",
+          "end_time": "10:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "NLINE",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. LEE HONG GEE"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "NLINE",
+          "begin_time": "11:00",
+          "end_time": "12:00",
+          "tutor": "DR. SYIREEN BINTI ALWI"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "MDK5",
+          "begin_time": "09:00",
+          "end_time": "10:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "MDK5",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. LEE HONG GEE"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "MDK5",
+          "begin_time": "11:00",
+          "end_time": "12:00",
+          "tutor": "DR. SYIREEN BINTI ALWI"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "MCUBE",
+          "begin_time": "09:00",
+          "end_time": "10:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "MCUBE",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. LEE HONG GEE"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "MCUBE",
+          "begin_time": "11:00",
+          "end_time": "12:00",
+          "tutor": "DR. SYIREEN BINTI ALWI"
         }
       ]
     }
@@ -130704,8 +130856,32 @@
           "day": "Wednesday",
           "room": "MDK5",
           "begin_time": "14:00",
+          "end_time": "16:00",
+          "tutor": "DR. FATIHA HANA SHABARUDDIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "NLINE",
+          "begin_time": "14:00",
           "end_time": "17:00",
           "tutor": "DR. FATIHA HANA SHABARUDDIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "MDK5",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. FATIHA HANA SHABARUDDIN"
+        },
+        {
+          "title": "practical",
+          "day": "Wednesday",
+          "room": "MDK5",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. SYIREEN BINTI ALWI"
         }
       ]
     },
@@ -130727,8 +130903,32 @@
           "day": "Wednesday",
           "room": "MDK5",
           "begin_time": "14:00",
+          "end_time": "16:00",
+          "tutor": "DR. FATIHA HANA SHABARUDDIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "NLINE",
+          "begin_time": "14:00",
           "end_time": "17:00",
           "tutor": "DR. FATIHA HANA SHABARUDDIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "MDK5",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. FATIHA HANA SHABARUDDIN"
+        },
+        {
+          "title": "practical",
+          "day": "Wednesday",
+          "room": "MDK5",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. SYIREEN BINTI ALWI"
         }
       ]
     }
@@ -130749,14 +130949,14 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Tuesday",
-          "room": "MDK5",
+          "day": "Thursday",
+          "room": "NLINE",
           "begin_time": "08:00",
           "end_time": "11:00"
         },
         {
           "title": "lecture",
-          "day": "Thursday",
+          "day": "Tuesday",
           "room": "MDK5",
           "begin_time": "08:00",
           "end_time": "11:00"
@@ -130768,6 +130968,20 @@
           "begin_time": "08:00",
           "end_time": "11:00",
           "tutor": "DR. NUSAIBAH BINTI ABDUL RAHIM"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "MDK5",
+          "begin_time": "08:00",
+          "end_time": "11:00"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "NLINE",
+          "begin_time": "08:00",
+          "end_time": "11:00"
         },
         {
           "title": "tutorial",
@@ -130800,14 +131014,14 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Tuesday",
-          "room": "MDK5",
+          "day": "Thursday",
+          "room": "NLINE",
           "begin_time": "08:00",
           "end_time": "11:00"
         },
         {
           "title": "lecture",
-          "day": "Thursday",
+          "day": "Tuesday",
           "room": "MDK5",
           "begin_time": "08:00",
           "end_time": "11:00"
@@ -130819,6 +131033,20 @@
           "begin_time": "08:00",
           "end_time": "11:00",
           "tutor": "DR. NUSAIBAH BINTI ABDUL RAHIM"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "MDK5",
+          "begin_time": "08:00",
+          "end_time": "11:00"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "NLINE",
+          "begin_time": "08:00",
+          "end_time": "11:00"
         },
         {
           "title": "tutorial",
