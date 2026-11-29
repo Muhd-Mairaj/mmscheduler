@@ -142721,7 +142721,7 @@
         {
           "title": "lecture",
           "day": "Monday",
-          "room": "BS2BCL",
+          "room": "BS1BCL",
           "begin_time": "09:00",
           "end_time": "11:00"
         }
@@ -142743,7 +142743,7 @@
         {
           "title": "lecture",
           "day": "Monday",
-          "room": "BS2BCL",
+          "room": "BS1BCL",
           "begin_time": "09:00",
           "end_time": "11:00"
         }
@@ -143728,7 +143728,7 @@
         {
           "title": "lecture",
           "day": "Wednesday",
-          "room": "BS4BCL",
+          "room": "BS1BCL",
           "begin_time": "12:00",
           "end_time": "14:00",
           "tutor": "DR. BEH WEN FEN"
@@ -143751,7 +143751,7 @@
         {
           "title": "lecture",
           "day": "Wednesday",
-          "room": "BS4BCL",
+          "room": "BS1BCL",
           "begin_time": "12:00",
           "end_time": "14:00",
           "tutor": "DR. BEH WEN FEN"
@@ -144814,8 +144814,8 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Tuesday",
-          "room": "BS1BCL",
+          "day": "Monday",
+          "room": "BS2BCL",
           "begin_time": "09:00",
           "end_time": "12:00",
           "tutor": "DR. MARZELAN BIN SALLEH"
@@ -147380,7 +147380,7 @@
         {
           "title": "lecture",
           "day": "Monday",
-          "room": "BK2PE",
+          "room": "BS1BCL",
           "begin_time": "14:00",
           "end_time": "16:00",
           "tutor": "DR. RAJA FARAH RAJA HADAYADANIN"
@@ -147411,7 +147411,7 @@
         {
           "title": "lecture",
           "day": "Monday",
-          "room": "BK2PE",
+          "room": "BS1BCL",
           "begin_time": "14:00",
           "end_time": "16:00",
           "tutor": "DR. RAJA FARAH RAJA HADAYADANIN"
@@ -148022,9 +148022,9 @@
         {
           "title": "lecture",
           "day": "Wednesday",
-          "room": "STBPE",
-          "begin_time": "12:00",
-          "end_time": "13:00",
+          "room": "BENSPE",
+          "begin_time": "10:00",
+          "end_time": "11:00",
           "tutor": "MR. MOHAMMAD KHAIRI MOKTHAR"
         }
       ]
@@ -148906,14 +148906,14 @@
         {
           "title": "lecture",
           "day": "Tuesday",
-          "room": "BBOXPE",
+          "room": "BENSPE",
           "begin_time": "14:00",
           "end_time": "16:00"
         },
         {
           "title": "lecture",
           "day": "Thursday",
-          "room": "BBOXPE",
+          "room": "BENSPE",
           "begin_time": "12:00",
           "end_time": "14:00",
           "tutor": "MR. MOHD FAIS BIN ISMAIL"
@@ -150058,8 +150058,8 @@
           "title": "lecture",
           "day": "Monday",
           "room": "BS2BCL",
-          "begin_time": "19:00",
-          "end_time": "23:00"
+          "begin_time": "14:00",
+          "end_time": "18:00"
         }
       ]
     }
