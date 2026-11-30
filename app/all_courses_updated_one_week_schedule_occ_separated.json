@@ -130949,6 +130949,13 @@
       "activities": [
         {
           "title": "lecture",
+          "day": "Tuesday",
+          "room": "NLINE",
+          "begin_time": "08:00",
+          "end_time": "11:00"
+        },
+        {
+          "title": "lecture",
           "day": "Thursday",
           "room": "NLINE",
           "begin_time": "08:00",
@@ -130973,13 +130980,6 @@
           "title": "lecture",
           "day": "Thursday",
           "room": "MDK5",
-          "begin_time": "08:00",
-          "end_time": "11:00"
-        },
-        {
-          "title": "tutorial",
-          "day": "Tuesday",
-          "room": "NLINE",
           "begin_time": "08:00",
           "end_time": "11:00"
         },
@@ -131014,6 +131014,13 @@
       "activities": [
         {
           "title": "lecture",
+          "day": "Tuesday",
+          "room": "NLINE",
+          "begin_time": "08:00",
+          "end_time": "11:00"
+        },
+        {
+          "title": "lecture",
           "day": "Thursday",
           "room": "NLINE",
           "begin_time": "08:00",
@@ -131038,13 +131045,6 @@
           "title": "lecture",
           "day": "Thursday",
           "room": "MDK5",
-          "begin_time": "08:00",
-          "end_time": "11:00"
-        },
-        {
-          "title": "tutorial",
-          "day": "Tuesday",
-          "room": "NLINE",
           "begin_time": "08:00",
           "end_time": "11:00"
         },
@@ -131177,6 +131177,22 @@
           "begin_time": "10:00",
           "end_time": "13:00",
           "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "MDK5",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "DR. SHAIK NYAMATHULLA"
+        },
+        {
+          "title": "practical",
+          "day": "Tuesday",
+          "room": "MDK5",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
         }
       ]
     },
@@ -131199,6 +131215,22 @@
           "room": "MDK5",
           "begin_time": "10:00",
           "end_time": "13:00",
+          "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "MDK5",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "DR. SHAIK NYAMATHULLA"
+        },
+        {
+          "title": "practical",
+          "day": "Tuesday",
+          "room": "MDK5",
+          "begin_time": "14:00",
+          "end_time": "17:00",
           "tutor": "DR. SHARIFAH SHAKIRAH BINTI SYED OMAR"
         }
       ]
