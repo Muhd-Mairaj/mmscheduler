@@ -15337,6 +15337,66 @@
       ]
     }
   ],
+  "AIE2005": [
+    {
+      "module": "COMPARATIVE REGIONALISM",
+      "course_id": "AIE2005",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 55,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF ARTS AND SOCIAL SCIENCES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "AUDIOIR",
+          "begin_time": "14:00",
+          "end_time": "16:00"
+        },
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "AUDIOIR",
+          "begin_time": "13:00",
+          "end_time": "14:00"
+        }
+      ]
+    },
+    {
+      "module": "COMPARATIVE REGIONALISM",
+      "course_id": "AIE2005",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 55,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF ARTS AND SOCIAL SCIENCES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "AUDIOIR",
+          "begin_time": "14:00",
+          "end_time": "16:00"
+        },
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "AUDIOIR",
+          "begin_time": "13:00",
+          "end_time": "14:00"
+        }
+      ]
+    }
+  ],
   "AIE2006": [
     {
       "module": "INTERNATIONAL LAW",
@@ -16846,7 +16906,7 @@
         {
           "title": "lecture",
           "day": "Friday",
-          "room": "DKA",
+          "room": "DKF",
           "begin_time": "10:00",
           "end_time": "12:00",
           "tutor": "ASSOCIATE PROF. DR. HELENA BINTI MUHAMAD VARKKEY"
@@ -16869,7 +16929,7 @@
         {
           "title": "lecture",
           "day": "Friday",
-          "room": "DKA",
+          "room": "DKF",
           "begin_time": "10:00",
           "end_time": "12:00",
           "tutor": "ASSOCIATE PROF. DR. HELENA BINTI MUHAMAD VARKKEY"
@@ -18053,6 +18113,72 @@
       ]
     }
   ],
+  "AIF2014": [
+    {
+      "module": "THAI LANGUAGE IIB",
+      "course_id": "AIF2014",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF ARTS AND SOCIAL SCIENCES",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "DKF",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "MISS BENJAPHRON ONTHONG"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "JATI1",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "MISS BENJAPHRON ONTHONG"
+        }
+      ]
+    }
+  ],
+  "AIF2015": [
+    {
+      "module": "VIETNAMESE LANGUAGE IIB",
+      "course_id": "AIF2015",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF ARTS AND SOCIAL SCIENCES",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BS16",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "MRS NGUYEN THUY THIEN HUONG"
+        },
+        {
+          "title": "tutorial",
+          "day": "Monday",
+          "room": "BS16",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "MRS NGUYEN THUY THIEN HUONG"
+        }
+      ]
+    }
+  ],
   "AIF2016": [
     {
       "module": "MARINE RESOURCE MANAGEMENT IN SOUTHEAST ASIA",
@@ -18443,6 +18569,68 @@
       "continuousAssessmentWeightage": "50~50",
       "examDuration": 7200,
       "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "JATI1",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "ASSOCIATE PROF. DR. THIRUNAUKARASU A/L SUBRAMANIAM"
+        },
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "JATI1",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "ASSOCIATE PROF. DR. THIRUNAUKARASU A/L SUBRAMANIAM"
+        }
+      ]
+    },
+    {
+      "module": "SOCIAL ENTREPRENEURSHIP IN SOUTHEAST ASIA",
+      "course_id": "AIF2023",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 40,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF ARTS AND SOCIAL SCIENCES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "JATI1",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "ASSOCIATE PROF. DR. THIRUNAUKARASU A/L SUBRAMANIAM"
+        },
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "JATI1",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "ASSOCIATE PROF. DR. THIRUNAUKARASU A/L SUBRAMANIAM"
+        }
+      ]
+    },
+    {
+      "module": "SOCIAL ENTREPRENEURSHIP IN SOUTHEAST ASIA",
+      "course_id": "AIF2023",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 40,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF ARTS AND SOCIAL SCIENCES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 3,
       "occurence": "1M",
       "activities": [
         {
@@ -18648,6 +18836,39 @@
           "begin_time": "12:00",
           "end_time": "13:00",
           "tutor": "DR. MAZLAN BIN MAJID"
+        }
+      ]
+    }
+  ],
+  "AIF3013": [
+    {
+      "module": "SOUTHEAST ASIA IN A GLOBAL ECONOMY",
+      "course_id": "AIF3013",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 65,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF ARTS AND SOCIAL SCIENCES",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "DKD",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "ASSOCIATE PROF. DR. THIRUNAUKARASU A/L SUBRAMANIAM"
+        },
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "DKD",
+          "begin_time": "16:00",
+          "end_time": "17:00",
+          "tutor": "ASSOCIATE PROF. DR. THIRUNAUKARASU A/L SUBRAMANIAM"
         }
       ]
     }
@@ -19699,10 +19920,10 @@
         },
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "BS9",
-          "begin_time": "13:00",
-          "end_time": "15:00",
+          "day": "Wednesday",
+          "room": "BS4",
+          "begin_time": "11:00",
+          "end_time": "13:00",
           "tutor": "MISS CHIN SZE YUIN"
         }
       ]
@@ -19785,6 +20006,45 @@
           "room": "BS9",
           "begin_time": "08:00",
           "end_time": "10:00",
+          "tutor": "MADAM ALIA BINTI ABDULLAH"
+        }
+      ]
+    },
+    {
+      "module": "JAPANESE LANGUAGE 2",
+      "course_id": "AIG1016",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 30,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF ARTS AND SOCIAL SCIENCES",
+      "continuousAssessmentWeightage": "70~30",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "002",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BS5",
+          "begin_time": "10:00",
+          "end_time": "12:00",
+          "tutor": "MADAM ALIA BINTI ABDULLAH"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BS11",
+          "begin_time": "09:00",
+          "end_time": "11:00",
+          "tutor": "MADAM ALIA BINTI ABDULLAH"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "BS11",
+          "begin_time": "13:00",
+          "end_time": "15:00",
           "tutor": "MADAM ALIA BINTI ABDULLAH"
         }
       ]
@@ -20605,6 +20865,39 @@
           "begin_time": "16:00",
           "end_time": "17:00",
           "tutor": "DR. ALIAS BIN ABDULLAH"
+        }
+      ]
+    }
+  ],
+  "AIG2016": [
+    {
+      "module": "POLITICAL ECONOMY OF JAPAN",
+      "course_id": "AIG2016",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 30,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF ARTS AND SOCIAL SCIENCES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BS15",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "DR. ASMADI BIN HASSAN"
+        },
+        {
+          "title": "tutorial",
+          "day": "Monday",
+          "room": "BS15",
+          "begin_time": "12:00",
+          "end_time": "13:00",
+          "tutor": "DR. ASMADI BIN HASSAN"
         }
       ]
     }
@@ -21477,11 +21770,19 @@
           "tutor": "MISS CHIN SZE YUIN"
         },
         {
-          "title": "tutorial",
-          "day": "Tuesday",
-          "room": "BS11",
-          "begin_time": "11:00",
-          "end_time": "12:00",
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BS3",
+          "begin_time": "09:00",
+          "end_time": "11:00",
+          "tutor": "MISS CHIN SZE YUIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BS3",
+          "begin_time": "15:00",
+          "end_time": "17:00",
           "tutor": "MISS CHIN SZE YUIN"
         }
       ]
@@ -22561,6 +22862,70 @@
       ]
     }
   ],
+  "AIG3035": [
+    {
+      "module": "SOCIOLOGY OF JAPANESE SUBCULTURES",
+      "course_id": "AIG3035",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 30,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF ARTS AND SOCIAL SCIENCES",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BSACESR1",
+          "begin_time": "10:00",
+          "end_time": "12:00",
+          "tutor": "DR. ROHAYATI BINTI PAIDI"
+        },
+        {
+          "title": "tutorial",
+          "day": "Wednesday",
+          "room": "BSACESR1",
+          "begin_time": "13:00",
+          "end_time": "14:00",
+          "tutor": "DR. ROHAYATI BINTI PAIDI"
+        }
+      ]
+    },
+    {
+      "module": "SOCIOLOGY OF JAPANESE SUBCULTURES",
+      "course_id": "AIG3035",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 30,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF ARTS AND SOCIAL SCIENCES",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "002",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BSACESR1",
+          "begin_time": "10:00",
+          "end_time": "12:00",
+          "tutor": "DR. ROHAYATI BINTI PAIDI"
+        },
+        {
+          "title": "tutorial",
+          "day": "Wednesday",
+          "room": "BSACESR1",
+          "begin_time": "13:00",
+          "end_time": "14:00",
+          "tutor": "DR. ROHAYATI BINTI PAIDI"
+        }
+      ]
+    }
+  ],
   "AIG3036": [
     {
       "module": "EAST ASIA AND THE WORLD BEYOND",
@@ -22642,6 +23007,37 @@
           "begin_time": "10:00",
           "end_time": "12:00",
           "tutor": "DR. TAN SOO KEE"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "AUDIFSSS",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. TAN SOO KEE"
+        }
+      ]
+    },
+    {
+      "module": "RESEARCH SEMINAR ON EAST ASIA",
+      "course_id": "AIG3038",
+      "credits": 2,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 60,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF ARTS AND SOCIAL SCIENCES",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "AUDIFSSS",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. TAN SOO KEE"
         }
       ]
     }
@@ -22703,24 +23099,27 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "BSJPT1",
-          "begin_time": "10:00",
-          "end_time": "12:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "BSJPT1",
-          "begin_time": "10:00",
-          "end_time": "12:00"
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "MISS CHIN SZE YUIN"
         },
         {
           "title": "lecture",
           "day": "Thursday",
           "room": "BSJPT1",
           "begin_time": "08:00",
-          "end_time": "10:00"
+          "end_time": "10:00",
+          "tutor": "MISS CHIN SZE YUIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "BS1",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "MISS CHIN SZE YUIN"
         }
       ]
     }
@@ -25240,14 +25639,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "BS15",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "DR. FLORENCE KUEK CHEE WEE"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "DKC",
           "begin_time": "12:00",
@@ -25256,19 +25647,19 @@
         },
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Tuesday",
           "room": "DKC",
-          "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "DR. FLORENCE KUEK CHEE WEE"
+          "begin_time": "12:00",
+          "end_time": "14:00",
+          "tutor": "DR. LEE KEAN YEW"
         },
         {
           "title": "tutorial",
-          "day": "Tuesday",
-          "room": "BPAA",
-          "begin_time": "15:00",
-          "end_time": "16:00",
-          "tutor": "DR. FLORENCE KUEK CHEE WEE"
+          "day": "Monday",
+          "room": "BS15",
+          "begin_time": "08:00",
+          "end_time": "09:00",
+          "tutor": "DR. LEE KEAN YEW"
         }
       ]
     },
@@ -25295,27 +25686,19 @@
         },
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Tuesday",
           "room": "DKC",
-          "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "DR. FLORENCE KUEK CHEE WEE"
+          "begin_time": "12:00",
+          "end_time": "14:00",
+          "tutor": "DR. LEE KEAN YEW"
         },
         {
-          "title": "lecture",
+          "title": "tutorial",
           "day": "Monday",
           "room": "BS15",
           "begin_time": "09:00",
           "end_time": "10:00",
-          "tutor": "DR. FLORENCE KUEK CHEE WEE"
-        },
-        {
-          "title": "tutorial",
-          "day": "Tuesday",
-          "room": "BPAA",
-          "begin_time": "16:00",
-          "end_time": "17:00",
-          "tutor": "DR. FLORENCE KUEK CHEE WEE"
+          "tutor": "DR. LEE KEAN YEW"
         }
       ]
     }
@@ -25623,7 +26006,7 @@
         {
           "title": "tutorial",
           "day": "Wednesday",
-          "room": "BBPERSIDANGAN",
+          "room": "BPAA",
           "begin_time": "10:00",
           "end_time": "11:00"
         }
@@ -25652,7 +26035,7 @@
         {
           "title": "tutorial",
           "day": "Wednesday",
-          "room": "BBPERSIDANGAN",
+          "room": "BPAA",
           "begin_time": "10:00",
           "end_time": "11:00"
         }
@@ -25681,7 +26064,96 @@
         {
           "title": "tutorial",
           "day": "Wednesday",
-          "room": "BBPERSIDANGAN",
+          "room": "BPAA",
+          "begin_time": "11:00",
+          "end_time": "12:00"
+        }
+      ]
+    }
+  ],
+  "AII2021": [
+    {
+      "module": "CONTEMPORARY CHINESE LITERATURE",
+      "course_id": "AII2021",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 46,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF ARTS AND SOCIAL SCIENCES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "JATI2",
+          "begin_time": "08:00",
+          "end_time": "10:00"
+        },
+        {
+          "title": "tutorial",
+          "day": "Wednesday",
+          "room": "BSJPT1",
+          "begin_time": "10:00",
+          "end_time": "11:00"
+        }
+      ]
+    },
+    {
+      "module": "CONTEMPORARY CHINESE LITERATURE",
+      "course_id": "AII2021",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 46,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF ARTS AND SOCIAL SCIENCES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "JATI2",
+          "begin_time": "08:00",
+          "end_time": "10:00"
+        },
+        {
+          "title": "tutorial",
+          "day": "Wednesday",
+          "room": "BSJPT1",
+          "begin_time": "10:00",
+          "end_time": "11:00"
+        }
+      ]
+    },
+    {
+      "module": "CONTEMPORARY CHINESE LITERATURE",
+      "course_id": "AII2021",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 46,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF ARTS AND SOCIAL SCIENCES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "002",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "JATI2",
+          "begin_time": "08:00",
+          "end_time": "10:00"
+        },
+        {
+          "title": "tutorial",
+          "day": "Wednesday",
+          "room": "BSJPT1",
           "begin_time": "11:00",
           "end_time": "12:00"
         }
@@ -25713,7 +26185,7 @@
         {
           "title": "tutorial",
           "day": "Wednesday",
-          "room": "BBPERSIDANGAN",
+          "room": "BPAA",
           "begin_time": "12:00",
           "end_time": "13:00",
           "tutor": "DR. NGU IK TIEN"
@@ -25744,7 +26216,7 @@
         {
           "title": "tutorial",
           "day": "Wednesday",
-          "room": "BBPERSIDANGAN",
+          "room": "BPAA",
           "begin_time": "12:00",
           "end_time": "13:00",
           "tutor": "DR. NGU IK TIEN"
@@ -25775,7 +26247,7 @@
         {
           "title": "tutorial",
           "day": "Wednesday",
-          "room": "BBPERSIDANGAN",
+          "room": "BPAA",
           "begin_time": "13:00",
           "end_time": "14:00",
           "tutor": "DR. NGU IK TIEN"
@@ -25933,8 +26405,7 @@
           "day": "Tuesday",
           "room": "BPAA",
           "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "DR. YAM KAH KEAN"
+          "end_time": "09:00"
         }
       ]
     },
@@ -25963,8 +26434,7 @@
           "day": "Tuesday",
           "room": "BPAA",
           "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "DR. YAM KAH KEAN"
+          "end_time": "09:00"
         }
       ]
     },
@@ -25993,8 +26463,7 @@
           "day": "Tuesday",
           "room": "BPAA",
           "begin_time": "09:00",
-          "end_time": "10:00",
-          "tutor": "DR. YAM KAH KEAN"
+          "end_time": "10:00"
         }
       ]
     }
@@ -26748,10 +27217,10 @@
         },
         {
           "title": "tutorial",
-          "day": "Monday",
-          "room": "BSAP1",
-          "begin_time": "12:00",
-          "end_time": "13:00",
+          "day": "Wednesday",
+          "room": "DKC",
+          "begin_time": "16:00",
+          "end_time": "17:00",
           "tutor": "ASSOCIATE PROF. DR. MASHITAH BINTI HAMIDI"
         }
       ]
@@ -26814,10 +27283,10 @@
         },
         {
           "title": "tutorial",
-          "day": "Tuesday",
-          "room": "BSAP1",
-          "begin_time": "14:00",
-          "end_time": "15:00",
+          "day": "Wednesday",
+          "room": "DKD",
+          "begin_time": "12:00",
+          "end_time": "13:00",
           "tutor": "PROF. DR. HARIS BIN ABD WAHAB"
         }
       ]
@@ -26845,10 +27314,10 @@
         },
         {
           "title": "tutorial",
-          "day": "Tuesday",
-          "room": "BSAP1",
-          "begin_time": "14:00",
-          "end_time": "15:00",
+          "day": "Wednesday",
+          "room": "DKD",
+          "begin_time": "12:00",
+          "end_time": "13:00",
           "tutor": "PROF. DR. HARIS BIN ABD WAHAB"
         }
       ]
@@ -26878,10 +27347,10 @@
         },
         {
           "title": "tutorial",
-          "day": "Monday",
-          "room": "BSAP1",
-          "begin_time": "09:00",
-          "end_time": "10:00",
+          "day": "Tuesday",
+          "room": "DKE",
+          "begin_time": "16:00",
+          "end_time": "17:00",
           "tutor": "DR. SITI NUR EDLYN NADIA BINTI ZURAIJU"
         }
       ]
@@ -26909,10 +27378,10 @@
         },
         {
           "title": "tutorial",
-          "day": "Monday",
-          "room": "BSAP1",
-          "begin_time": "09:00",
-          "end_time": "10:00",
+          "day": "Tuesday",
+          "room": "DKE",
+          "begin_time": "16:00",
+          "end_time": "17:00",
           "tutor": "DR. SITI NUR EDLYN NADIA BINTI ZURAIJU"
         }
       ]
@@ -27345,18 +27814,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "AUDIFSSS",
-          "begin_time": "13:00",
-          "end_time": "15:00",
+          "day": "Wednesday",
+          "room": "DKC",
+          "begin_time": "08:00",
+          "end_time": "10:00",
           "tutor": "DR. NORALINA BINTI OMAR"
         },
         {
           "title": "tutorial",
           "day": "Tuesday",
-          "room": "DKC",
-          "begin_time": "16:00",
-          "end_time": "17:00",
+          "room": "BSAP1",
+          "begin_time": "15:00",
+          "end_time": "16:00",
           "tutor": "DR. NORALINA BINTI OMAR"
         }
       ]
@@ -27376,18 +27845,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "AUDIFSSS",
-          "begin_time": "13:00",
-          "end_time": "15:00",
+          "day": "Wednesday",
+          "room": "DKC",
+          "begin_time": "08:00",
+          "end_time": "10:00",
           "tutor": "DR. NORALINA BINTI OMAR"
         },
         {
           "title": "tutorial",
           "day": "Tuesday",
-          "room": "DKC",
-          "begin_time": "16:00",
-          "end_time": "17:00",
+          "room": "BSAP1",
+          "begin_time": "15:00",
+          "end_time": "16:00",
           "tutor": "DR. NORALINA BINTI OMAR"
         }
       ]
@@ -27538,7 +28007,7 @@
         {
           "title": "tutorial",
           "day": "Tuesday",
-          "room": "BSAP1",
+          "room": "DKC",
           "begin_time": "16:00",
           "end_time": "17:00",
           "tutor": "DR. SITI MUNIRAH BINTI MOHD FAIZAL LIM"
@@ -27634,9 +28103,9 @@
         {
           "title": "tutorial",
           "day": "Thursday",
-          "room": "DKD",
-          "begin_time": "16:00",
-          "end_time": "17:00"
+          "room": "BSAP1",
+          "begin_time": "10:00",
+          "end_time": "11:00"
         }
       ]
     },
@@ -27663,9 +28132,9 @@
         {
           "title": "tutorial",
           "day": "Thursday",
-          "room": "DKD",
-          "begin_time": "16:00",
-          "end_time": "17:00"
+          "room": "BSAP1",
+          "begin_time": "10:00",
+          "end_time": "11:00"
         }
       ]
     },
@@ -27692,9 +28161,9 @@
         {
           "title": "tutorial",
           "day": "Thursday",
-          "room": "DKD",
-          "begin_time": "16:00",
-          "end_time": "17:00"
+          "room": "BSAP1",
+          "begin_time": "10:00",
+          "end_time": "11:00"
         }
       ]
     }
@@ -57106,6 +57575,29 @@
       "continuousAssessmentWeightage": "100~0",
       "examDuration": null,
       "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "ONLINE",
+          "begin_time": "15:00",
+          "end_time": "17:00",
+          "tutor": "DR. ELIZA BINTI HAFIZ"
+        }
+      ]
+    },
+    {
+      "module": "COMMUNITY HEALTH, WELLNESS AND FITNESS",
+      "course_id": "GBV0036",
+      "credits": 2,
+      "yearPeriod": "2026/S1",
+      "overallTargetStudent": 160,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF SPORTS  AND EXERCISE SCIENCE",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
       "occurence": "1M",
       "activities": [
         {
@@ -70920,6 +71412,28 @@
       "continuousAssessmentWeightage": "100~0",
       "examDuration": null,
       "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "online",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "20:00",
+          "end_time": "22:00"
+        }
+      ]
+    },
+    {
+      "module": "BASIC PERSIAN LANGUAGE",
+      "course_id": "GLT1035",
+      "credits": 2,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 20,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
       "occurence": "1M",
       "activities": [
         {
@@ -76769,6 +77283,54 @@
       ]
     }
   ],
+  "HQA7004": [
+    {
+      "module": "ENERGY POLICY",
+      "course_id": "HQA7004",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "INSTITUTE FOR ADVANCED STUDIES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "BS TING 15 (1)",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "ASSOCIATE PROF. DR. MD. HASANUZZAMAN"
+        }
+      ]
+    },
+    {
+      "module": "ENERGY POLICY",
+      "course_id": "HQA7004",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "INSTITUTE FOR ADVANCED STUDIES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "BS TING 15 (1)",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "ASSOCIATE PROF. DR. MD. HASANUZZAMAN"
+        }
+      ]
+    }
+  ],
   "HQA7005": [
     {
       "module": "ENERGY EFFICIENCY AND MANAGEMENT",
@@ -76815,6 +77377,102 @@
           "begin_time": "12:00",
           "end_time": "15:00",
           "tutor": "DR. AZIMAH BINTI OMAR"
+        }
+      ]
+    }
+  ],
+  "HQA7011": [
+    {
+      "module": "SMART GRID",
+      "course_id": "HQA7011",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "INSTITUTE FOR ADVANCED STUDIES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "BS TING 15 (1)",
+          "begin_time": "14:00",
+          "end_time": "15:00",
+          "tutor": "DR. TAN CHIA KWANG"
+        }
+      ]
+    },
+    {
+      "module": "SMART GRID",
+      "course_id": "HQA7011",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "INSTITUTE FOR ADVANCED STUDIES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "BS TING 15 (1)",
+          "begin_time": "14:00",
+          "end_time": "15:00",
+          "tutor": "DR. TAN CHIA KWANG"
+        }
+      ]
+    }
+  ],
+  "HQA7012": [
+    {
+      "module": "BIOENERGY",
+      "course_id": "HQA7012",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "INSTITUTE FOR ADVANCED STUDIES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "BS TING 15 (1)",
+          "begin_time": "12:00",
+          "end_time": "15:00",
+          "tutor": "ASSOCIATE PROF. DR. LEE HWEI VOON"
+        }
+      ]
+    },
+    {
+      "module": "BIOENERGY",
+      "course_id": "HQA7012",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "INSTITUTE FOR ADVANCED STUDIES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "BS TING 15 (1)",
+          "begin_time": "12:00",
+          "end_time": "15:00",
+          "tutor": "ASSOCIATE PROF. DR. LEE HWEI VOON"
         }
       ]
     }
@@ -76890,6 +77548,100 @@
       ]
     }
   ],
+  "HQA7016": [
+    {
+      "module": "ENERGY ECONOMICS",
+      "course_id": "HQA7016",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "INSTITUTE FOR ADVANCED STUDIES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "BS TING 15 (1)",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "DR. JAFFERI BIN JAMALUDIN"
+        }
+      ]
+    },
+    {
+      "module": "ENERGY ECONOMICS",
+      "course_id": "HQA7016",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "INSTITUTE FOR ADVANCED STUDIES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "BS TING 15 (1)",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "DR. JAFFERI BIN JAMALUDIN"
+        }
+      ]
+    }
+  ],
+  "HQA7018": [
+    {
+      "module": "SOLAR ENERGY",
+      "course_id": "HQA7018",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "INSTITUTE FOR ADVANCED STUDIES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "BS TING 15 (1)",
+          "begin_time": "09:00",
+          "end_time": "12:00"
+        }
+      ]
+    },
+    {
+      "module": "SOLAR ENERGY",
+      "course_id": "HQA7018",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "INSTITUTE FOR ADVANCED STUDIES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "BS TING 15 (1)",
+          "begin_time": "09:00",
+          "end_time": "12:00"
+        }
+      ]
+    }
+  ],
   "HQA7019": [
     {
       "module": "HYDRO ENERGY",
@@ -76907,7 +77659,7 @@
         {
           "title": "lecture",
           "day": "Sunday",
-          "room": "BS TING 15 (1)",
+          "room": "BS15",
           "begin_time": "09:00",
           "end_time": "12:00"
         }
@@ -76929,9 +77681,57 @@
         {
           "title": "lecture",
           "day": "Sunday",
-          "room": "BS TING 15 (1)",
+          "room": "BS15",
           "begin_time": "09:00",
           "end_time": "12:00"
+        }
+      ]
+    }
+  ],
+  "HQA7021": [
+    {
+      "module": "HYDROGEN TECHNOLOGY",
+      "course_id": "HQA7021",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "INSTITUTE FOR ADVANCED STUDIES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "BS TING 15 (1)",
+          "begin_time": "09:00",
+          "end_time": "12:00",
+          "tutor": "DR. MUHAMMAD SHAKEEL AHMAD"
+        }
+      ]
+    },
+    {
+      "module": "HYDROGEN TECHNOLOGY",
+      "course_id": "HQA7021",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "INSTITUTE FOR ADVANCED STUDIES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "BS TING 15 (1)",
+          "begin_time": "09:00",
+          "end_time": "12:00",
+          "tutor": "DR. MUHAMMAD SHAKEEL AHMAD"
         }
       ]
     }
@@ -129352,13 +130152,6 @@
           "begin_time": "14:00",
           "end_time": "17:00",
           "tutor": "DR. SYED MAHMOOD"
-        },
-        {
-          "title": "practical",
-          "day": "Tuesday",
-          "room": "MMD1",
-          "begin_time": "14:00",
-          "end_time": "17:00"
         }
       ]
     },
@@ -129436,13 +130229,6 @@
           "begin_time": "14:00",
           "end_time": "17:00",
           "tutor": "DR. SYED MAHMOOD"
-        },
-        {
-          "title": "practical",
-          "day": "Tuesday",
-          "room": "MMD1",
-          "begin_time": "14:00",
-          "end_time": "17:00"
         }
       ]
     }
@@ -150669,7 +151455,7 @@
         {
           "title": "lecture",
           "day": "Monday",
-          "room": "BS2BCL",
+          "room": "BK2PE",
           "begin_time": "14:00",
           "end_time": "18:00"
         }
@@ -161105,29 +161891,6 @@
           "tutor": "DR. SYED BAHARI RAMADZAN SYED ADNAN"
         }
       ]
-    },
-    {
-      "module": "PRACTICAL PHYSICS 1",
-      "course_id": "SIF1006",
-      "credits": 2,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 60,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF SCIENCE",
-      "continuousAssessmentWeightage": "100~0",
-      "examDuration": null,
-      "levelCode": 3,
-      "occurence": "002",
-      "activities": [
-        {
-          "title": "lecture",
-          "day": "Wednesday",
-          "room": "MFT1FIZIK",
-          "begin_time": "10:00",
-          "end_time": "13:00",
-          "tutor": "PROF. DR. ZURINA BINTI OSMAN"
-        }
-      ]
     }
   ],
   "SIF1014": [
@@ -161581,14 +162344,14 @@
         {
           "title": "lecture",
           "day": "Monday",
-          "room": "DUMMY",
+          "room": "DKGEOLOGI",
           "begin_time": "11:00",
           "end_time": "13:00"
         },
         {
           "title": "lecture",
           "day": "Wednesday",
-          "room": "DUMMY",
+          "room": "DKGEOLOGI",
           "begin_time": "11:00",
           "end_time": "13:00"
         }
@@ -161610,14 +162373,14 @@
         {
           "title": "lecture",
           "day": "Monday",
-          "room": "DUMMY",
+          "room": "DKGEOLOGI",
           "begin_time": "11:00",
           "end_time": "13:00"
         },
         {
           "title": "lecture",
           "day": "Wednesday",
-          "room": "DUMMY",
+          "room": "DKGEOLOGI",
           "begin_time": "11:00",
           "end_time": "13:00"
         }
@@ -161837,7 +162600,7 @@
         {
           "title": "lecture",
           "day": "Wednesday",
-          "room": "BS3BS4KDK",
+          "room": "DKIXORAKDK",
           "begin_time": "08:00",
           "end_time": "10:00",
           "tutor": "ASSOCIATE PROF. DR. MOHD HAMDI BIN ALI @ BURAIDAH"
@@ -161868,7 +162631,7 @@
         {
           "title": "lecture",
           "day": "Wednesday",
-          "room": "BS3BS4KDK",
+          "room": "DKIXORAKDK",
           "begin_time": "08:00",
           "end_time": "10:00",
           "tutor": "ASSOCIATE PROF. DR. MOHD HAMDI BIN ALI @ BURAIDAH"
@@ -162114,7 +162877,7 @@
         {
           "title": "lecture",
           "day": "Monday",
-          "room": "DUMMY",
+          "room": "DKIXORAKDK",
           "begin_time": "14:00",
           "end_time": "15:00",
           "tutor": "DR. NORHASLIZA BINTI YUSOF"
@@ -162122,7 +162885,7 @@
         {
           "title": "lecture",
           "day": "Wednesday",
-          "room": "DUMMY",
+          "room": "DKFIZIK",
           "begin_time": "14:00",
           "end_time": "16:00",
           "tutor": "DR. NORHASLIZA BINTI YUSOF"
@@ -162145,7 +162908,7 @@
         {
           "title": "lecture",
           "day": "Monday",
-          "room": "DUMMY",
+          "room": "DKIXORAKDK",
           "begin_time": "14:00",
           "end_time": "15:00",
           "tutor": "DR. NORHASLIZA BINTI YUSOF"
@@ -162153,7 +162916,7 @@
         {
           "title": "lecture",
           "day": "Wednesday",
-          "room": "DUMMY",
+          "room": "DKFIZIK",
           "begin_time": "14:00",
           "end_time": "16:00",
           "tutor": "DR. NORHASLIZA BINTI YUSOF"
@@ -162947,6 +163710,37 @@
           "tutor": "DR. LIM LIAN KUANG"
         }
       ]
+    },
+    {
+      "module": "GAS DISCHARGE PHYSICS",
+      "course_id": "SIF2019",
+      "credits": 3,
+      "yearPeriod": "2026/S1",
+      "overallTargetStudent": 30,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BS2KDK",
+          "begin_time": "17:00",
+          "end_time": "18:00",
+          "tutor": "DR. LIM LIAN KUANG"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "BS2KDK",
+          "begin_time": "17:00",
+          "end_time": "19:00",
+          "tutor": "DR. LIM LIAN KUANG"
+        }
+      ]
     }
   ],
   "SIF2020": [
@@ -163076,7 +163870,7 @@
         {
           "title": "lecture",
           "day": "Tuesday",
-          "room": "DUMMY",
+          "room": "DKFIZIK",
           "begin_time": "10:00",
           "end_time": "12:00",
           "tutor": "DR. SYED BAHARI RAMADZAN SYED ADNAN"
@@ -163099,7 +163893,7 @@
         {
           "title": "lecture",
           "day": "Tuesday",
-          "room": "DUMMY",
+          "room": "DKFIZIK",
           "begin_time": "10:00",
           "end_time": "12:00",
           "tutor": "DR. SYED BAHARI RAMADZAN SYED ADNAN"
@@ -163878,14 +164672,14 @@
         {
           "title": "lecture",
           "day": "Monday",
-          "room": "DUMMY",
+          "room": "BS7BS8KDK",
           "begin_time": "16:00",
           "end_time": "17:00"
         },
         {
           "title": "lecture",
           "day": "Wednesday",
-          "room": "DUMMY",
+          "room": "BS7BS8KDK",
           "begin_time": "16:00",
           "end_time": "18:00"
         }
@@ -163907,14 +164701,14 @@
         {
           "title": "lecture",
           "day": "Monday",
-          "room": "DUMMY",
+          "room": "BS7BS8KDK",
           "begin_time": "16:00",
           "end_time": "17:00"
         },
         {
           "title": "lecture",
           "day": "Wednesday",
-          "room": "DUMMY",
+          "room": "BS7BS8KDK",
           "begin_time": "16:00",
           "end_time": "18:00"
         }
@@ -163949,6 +164743,68 @@
           "room": "BKD320",
           "begin_time": "14:00",
           "end_time": "15:00",
+          "tutor": "ASSOCIATE PROF. DR. ZUL HAZRIN BIN ZAINAL ABIDIN"
+        }
+      ]
+    },
+    {
+      "module": "CONDENSED MATTER PHYSICS",
+      "course_id": "SIF3008",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 40,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BS9BS10KDK",
+          "begin_time": "11:00",
+          "end_time": "12:00",
+          "tutor": "ASSOCIATE PROF. DR. ZUL HAZRIN BIN ZAINAL ABIDIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "DK3",
+          "begin_time": "10:00",
+          "end_time": "12:00",
+          "tutor": "ASSOCIATE PROF. DR. ZUL HAZRIN BIN ZAINAL ABIDIN"
+        }
+      ]
+    },
+    {
+      "module": "CONDENSED MATTER PHYSICS",
+      "course_id": "SIF3008",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 40,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BS9BS10KDK",
+          "begin_time": "11:00",
+          "end_time": "12:00",
+          "tutor": "ASSOCIATE PROF. DR. ZUL HAZRIN BIN ZAINAL ABIDIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "DK3",
+          "begin_time": "10:00",
+          "end_time": "12:00",
           "tutor": "ASSOCIATE PROF. DR. ZUL HAZRIN BIN ZAINAL ABIDIN"
         }
       ]
@@ -164075,6 +164931,37 @@
           "room": "DKFIZIK",
           "begin_time": "11:00",
           "end_time": "13:00",
+          "tutor": "DR. JUAN CARLOS ALGABA MARCOS"
+        }
+      ]
+    },
+    {
+      "module": "COMPUTATIONAL PHYSICS",
+      "course_id": "SIF3012",
+      "credits": 3,
+      "yearPeriod": "2026/S1",
+      "overallTargetStudent": 30,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "DKFIZIK",
+          "begin_time": "14:00",
+          "end_time": "15:00",
+          "tutor": "DR. JUAN CARLOS ALGABA MARCOS"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "DKFIZIK",
+          "begin_time": "14:00",
+          "end_time": "16:00",
           "tutor": "DR. JUAN CARLOS ALGABA MARCOS"
         }
       ]
@@ -167275,16 +168162,16 @@
           "title": "lab",
           "day": "Tuesday",
           "room": "DKGEOLOGI",
-          "begin_time": "15:00",
-          "end_time": "18:00",
+          "begin_time": "16:00",
+          "end_time": "19:00",
           "tutor": "ASSOCIATE PROF. DR. AHMAD FARID BIN ABU BAKAR"
         },
         {
           "title": "lab",
           "day": "Tuesday",
           "room": "DKGEOLOGI",
-          "begin_time": "15:00",
-          "end_time": "18:00"
+          "begin_time": "16:00",
+          "end_time": "19:00"
         }
       ]
     }
@@ -187292,6 +188179,31 @@
       ]
     }
   ],
+  "TIA1011": [
+    {
+      "module": "READING AND WRITING 2",
+      "course_id": "TIA1011",
+      "credits": 2,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BSSEMPULUT",
+          "begin_time": "10:00",
+          "end_time": "12:00",
+          "tutor": "DR. SYAKIRAH BINTI RIFA IN @ MOHD RIFAIN"
+        }
+      ]
+    }
+  ],
   "TIA1012": [
     {
       "module": "LISTENING AND SPEAKING 1",
@@ -190428,8 +191340,8 @@
           "title": "lecture",
           "day": "Wednesday",
           "room": "BSMERLIMAU",
-          "begin_time": "10:00",
-          "end_time": "11:00",
+          "begin_time": "20:00",
+          "end_time": "21:00",
           "tutor": "DR. SELVAJOTHI @ PILLAI A/L RAMALINGAM"
         },
         {
@@ -190947,10 +191859,10 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "BSMERJAGUNG",
-          "begin_time": "10:00",
-          "end_time": "13:00"
+          "day": "Thursday",
+          "room": "BSBIDARA",
+          "begin_time": "14:00",
+          "end_time": "17:00"
         }
       ]
     },
@@ -190969,10 +191881,10 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "BTSAC2",
-          "begin_time": "10:00",
-          "end_time": "13:00"
+          "day": "Thursday",
+          "room": "BSBONGOR",
+          "begin_time": "14:00",
+          "end_time": "17:00"
         }
       ]
     }
@@ -191041,10 +191953,10 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "BSMERLILIN",
-          "begin_time": "14:00",
-          "end_time": "17:00",
+          "day": "Wednesday",
+          "room": "BTSAC2",
+          "begin_time": "10:00",
+          "end_time": "13:00",
           "tutor": "DR. YEO SIANG LEE"
         }
       ]
@@ -191064,10 +191976,10 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "BSSEPANGGIL",
-          "begin_time": "14:00",
-          "end_time": "17:00",
+          "day": "Wednesday",
+          "room": "BSMERJAGUNG",
+          "begin_time": "10:00",
+          "end_time": "13:00",
           "tutor": "DR. NOOR AQSA NABILA BINTI MAT ISA"
         }
       ]
@@ -192470,6 +193382,86 @@
       ]
     }
   ],
+  "TIG1008": [
+    {
+      "module": "GERMAN LANGUAGE SKILLS LEVEL III",
+      "course_id": "TIG1008",
+      "credits": 5,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BTSAC3",
+          "begin_time": "10:00",
+          "end_time": "12:00",
+          "tutor": "MISS KOH YI CHERN"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BTSAC3",
+          "begin_time": "10:00",
+          "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BTSAC3",
+          "begin_time": "12:00",
+          "end_time": "14:00",
+          "tutor": "MISS KOH YI CHERN"
+        }
+      ]
+    }
+  ],
+  "TIG1009": [
+    {
+      "module": "GERMAN LANGUAGE SKILLS LEVEL IV",
+      "course_id": "TIG1009",
+      "credits": 5,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BTSAC3",
+          "begin_time": "14:00",
+          "end_time": "16:00",
+          "tutor": "MISS KOH YI CHERN"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BTSAC3",
+          "begin_time": "14:00",
+          "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BTSAC3",
+          "begin_time": "14:00",
+          "end_time": "16:00",
+          "tutor": "MISS KOH YI CHERN"
+        }
+      ]
+    }
+  ],
   "TIG2010": [
     {
       "module": "GERMAN LANGUAGE SKILLS LEVEL V",
@@ -192600,6 +193592,80 @@
       ]
     }
   ],
+  "TIG2014": [
+    {
+      "module": "PHONETICS AND PHONOLOGY OF GERMAN",
+      "course_id": "TIG2014",
+      "credits": 2,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BSSELASIH",
+          "begin_time": "13:00",
+          "end_time": "15:00",
+          "tutor": "MADAM NURFATIN SYAHIDA BINTI MUHAMMAD"
+        }
+      ]
+    }
+  ],
+  "TIG2015": [
+    {
+      "module": "GERMAN LANGUAGE AND CIVILIZATION",
+      "course_id": "TIG2015",
+      "credits": 2,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "MKSAC",
+          "begin_time": "10:00",
+          "end_time": "12:00"
+        }
+      ]
+    }
+  ],
+  "TIG2016": [
+    {
+      "module": "GERMAN LANGUAGE WRITING SKILLS I",
+      "course_id": "TIG2016",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BTSACBA",
+          "begin_time": "13:00",
+          "end_time": "16:00",
+          "tutor": "DR. YAP LENG LEE"
+        }
+      ]
+    }
+  ],
   "TIG3015": [
     {
       "module": "MORPHOSYNTAX OF GERMAN LANGUAGE",
@@ -192618,6 +193684,29 @@
           "title": "lecture",
           "day": "Wednesday",
           "room": "BSSEPANGGIL",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "MADAM NURFATIN SYAHIDA BINTI MUHAMMAD"
+        }
+      ]
+    },
+    {
+      "module": "MORPHOSYNTAX OF GERMAN LANGUAGE",
+      "course_id": "TIG3015",
+      "credits": 3,
+      "yearPeriod": "2026/S1",
+      "overallTargetStudent": 16,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "BSSELASIH",
           "begin_time": "10:00",
           "end_time": "13:00",
           "tutor": "MADAM NURFATIN SYAHIDA BINTI MUHAMMAD"
@@ -192673,6 +193762,29 @@
           "tutor": "DR. YAP LENG LEE"
         }
       ]
+    },
+    {
+      "module": "GERMAN LANGUAGE WRITING SKILLS II",
+      "course_id": "TIG3017",
+      "credits": 3,
+      "yearPeriod": "2026/S1",
+      "overallTargetStudent": 16,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "MKSAC",
+          "begin_time": "12:00",
+          "end_time": "15:00",
+          "tutor": "DR. YAP LENG LEE"
+        }
+      ]
     }
   ],
   "TIG3018": [
@@ -192698,6 +193810,29 @@
           "tutor": "DR. CHARITY LEE CHIN AI"
         }
       ]
+    },
+    {
+      "module": "ANALYZING TEXTS IN GERMAN",
+      "course_id": "TIG3018",
+      "credits": 3,
+      "yearPeriod": "2026/S1",
+      "overallTargetStudent": 16,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "MKSAC",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "MISS KOH YI CHERN"
+        }
+      ]
     }
   ],
   "TIG3019": [
@@ -192721,6 +193856,81 @@
           "begin_time": "14:00",
           "end_time": "17:00",
           "tutor": "DR. YAP LENG LEE"
+        }
+      ]
+    }
+  ],
+  "TIG3020": [
+    {
+      "module": "TWO-WAY TRANSLATION IN GERMAN",
+      "course_id": "TIG3020",
+      "credits": 2,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BSSEPANGGIL",
+          "begin_time": "10:00",
+          "end_time": "12:00",
+          "tutor": "DR. CHARITY LEE CHIN AI"
+        }
+      ]
+    }
+  ],
+  "TIG3021": [
+    {
+      "module": "GERMAN FOR COMMUNICATION AND TOURISM",
+      "course_id": "TIG3021",
+      "credits": 2,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BSSELASIH",
+          "begin_time": "10:00",
+          "end_time": "12:00",
+          "tutor": "MADAM NURFATIN SYAHIDA BINTI MUHAMMAD"
+        }
+      ]
+    }
+  ],
+  "TIG3022": [
+    {
+      "module": "GERMAN LANGUAGE FOR ADMINISTRATION AND BUSINESS",
+      "course_id": "TIG3022",
+      "credits": 2,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BSSELASIH",
+          "begin_time": "14:00",
+          "end_time": "16:00",
+          "tutor": "MADAM NURFATIN SYAHIDA BINTI MUHAMMAD"
         }
       ]
     }
@@ -193976,24 +195186,21 @@
           "day": "Tuesday",
           "room": "BSMERLIMAU",
           "begin_time": "12:00",
-          "end_time": "14:00",
-          "tutor": "MR. LEE YEN LIH"
+          "end_time": "14:00"
         },
         {
           "title": "lecture",
           "day": "Wednesday",
-          "room": "BSMERLIMAU",
+          "room": "BSLEMBAYUNG",
           "begin_time": "12:00",
-          "end_time": "14:00",
-          "tutor": "MR. LEE YEN LIH"
+          "end_time": "14:00"
         },
         {
           "title": "lecture",
           "day": "Thursday",
           "room": "BSMERLIMAU",
           "begin_time": "12:00",
-          "end_time": "14:00",
-          "tutor": "MR. LEE YEN LIH"
+          "end_time": "14:00"
         }
       ]
     },
@@ -194657,121 +195864,6 @@
       "continuousAssessmentWeightage": "100~0",
       "examDuration": null,
       "levelCode": 3,
-      "occurence": "3",
-      "activities": [
-        {
-          "title": "tutorial",
-          "day": "Thursday",
-          "room": "BTSAC3",
-          "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "MR. MOHD NAZRIQ BIN NOOR AHMAD"
-        }
-      ]
-    },
-    {
-      "module": "RESEARCH METHODOLOGY",
-      "course_id": "TIX1033",
-      "credits": 3,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 218,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
-      "continuousAssessmentWeightage": "100~0",
-      "examDuration": null,
-      "levelCode": 3,
-      "occurence": "4",
-      "activities": [
-        {
-          "title": "tutorial",
-          "day": "Thursday",
-          "room": "BTSAC4",
-          "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "DR. CHOO WEE LING"
-        }
-      ]
-    },
-    {
-      "module": "RESEARCH METHODOLOGY",
-      "course_id": "TIX1033",
-      "credits": 3,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 218,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
-      "continuousAssessmentWeightage": "100~0",
-      "examDuration": null,
-      "levelCode": 3,
-      "occurence": "5",
-      "activities": [
-        {
-          "title": "tutorial",
-          "day": "Thursday",
-          "room": "BTSAC2",
-          "begin_time": "10:00",
-          "end_time": "12:00",
-          "tutor": "MADAM KATHREINE A/P DEVA BABU"
-        }
-      ]
-    },
-    {
-      "module": "RESEARCH METHODOLOGY",
-      "course_id": "TIX1033",
-      "credits": 3,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 218,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
-      "continuousAssessmentWeightage": "100~0",
-      "examDuration": null,
-      "levelCode": 3,
-      "occurence": "6",
-      "activities": [
-        {
-          "title": "tutorial",
-          "day": "Thursday",
-          "room": "BTSAC3",
-          "begin_time": "10:00",
-          "end_time": "12:00",
-          "tutor": "MR. MOHD NAZRIQ BIN NOOR AHMAD"
-        }
-      ]
-    },
-    {
-      "module": "RESEARCH METHODOLOGY",
-      "course_id": "TIX1033",
-      "credits": 3,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 218,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
-      "continuousAssessmentWeightage": "100~0",
-      "examDuration": null,
-      "levelCode": 3,
-      "occurence": "7",
-      "activities": [
-        {
-          "title": "tutorial",
-          "day": "Thursday",
-          "room": "BTSAC4",
-          "begin_time": "10:00",
-          "end_time": "12:00",
-          "tutor": "DR. CHOO WEE LING"
-        }
-      ]
-    },
-    {
-      "module": "RESEARCH METHODOLOGY",
-      "course_id": "TIX1033",
-      "credits": 3,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 218,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
-      "continuousAssessmentWeightage": "100~0",
-      "examDuration": null,
-      "levelCode": 3,
       "occurence": "001",
       "activities": [
         {
@@ -194842,6 +195934,14 @@
           "begin_time": "08:00",
           "end_time": "09:00",
           "tutor": "DR. SHARIFAH AYESHAH BINTI SYED MOHD NOORI"
+        },
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "BTSAC3",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "MR. MOHD NAZRIQ BIN NOOR AHMAD"
         }
       ]
     },
@@ -194865,6 +195965,14 @@
           "begin_time": "08:00",
           "end_time": "09:00",
           "tutor": "DR. SHARIFAH AYESHAH BINTI SYED MOHD NOORI"
+        },
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "BTSAC4",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. CHOO WEE LING"
         }
       ]
     },
@@ -194888,6 +195996,14 @@
           "begin_time": "08:00",
           "end_time": "09:00",
           "tutor": "DR. SHARIFAH AYESHAH BINTI SYED MOHD NOORI"
+        },
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "BTSAC3",
+          "begin_time": "10:00",
+          "end_time": "12:00",
+          "tutor": "MR. MOHD NAZRIQ BIN NOOR AHMAD"
         }
       ]
     },
@@ -194934,6 +196050,14 @@
           "begin_time": "08:00",
           "end_time": "09:00",
           "tutor": "DR. SHARIFAH AYESHAH BINTI SYED MOHD NOORI"
+        },
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "BTSAC4",
+          "begin_time": "10:00",
+          "end_time": "12:00",
+          "tutor": "DR. CHOO WEE LING"
         }
       ]
     },
@@ -195572,6 +196696,52 @@
       "continuousAssessmentWeightage": "100~0",
       "examDuration": null,
       "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BSMERPADI",
+          "begin_time": "14:00",
+          "end_time": "16:00",
+          "tutor": "MISS WONG YAN YEE"
+        }
+      ]
+    },
+    {
+      "module": "INTRODUCTION TO COMMUNICATION IN KOREAN LANGUAGE LEVEL I",
+      "course_id": "TIX1039",
+      "credits": 2,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 45,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BSMERPADI",
+          "begin_time": "14:00",
+          "end_time": "16:00",
+          "tutor": "MISS WONG YAN YEE"
+        }
+      ]
+    },
+    {
+      "module": "INTRODUCTION TO COMMUNICATION IN KOREAN LANGUAGE LEVEL I",
+      "course_id": "TIX1039",
+      "credits": 2,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 45,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
       "occurence": "002",
       "activities": [
         {
@@ -195736,6 +196906,52 @@
           "title": "lecture",
           "day": "Monday",
           "room": "BSLEMBAYUNG",
+          "begin_time": "12:00",
+          "end_time": "14:00",
+          "tutor": "MR. JAMIAN BIN MOHAMAD"
+        }
+      ]
+    },
+    {
+      "module": "INTRODUCTION TO COMMUNICATION IN PORTUGUESE LANGUAGE LEVEL I",
+      "course_id": "TIX1040",
+      "credits": 2,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 20,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "002",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BSMERSAWA",
+          "begin_time": "12:00",
+          "end_time": "14:00",
+          "tutor": "MR. JAMIAN BIN MOHAMAD"
+        }
+      ]
+    },
+    {
+      "module": "INTRODUCTION TO COMMUNICATION IN PORTUGUESE LANGUAGE LEVEL I",
+      "course_id": "TIX1040",
+      "credits": 2,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 20,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "002M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BSMERSAWA",
           "begin_time": "12:00",
           "end_time": "14:00",
           "tutor": "MR. JAMIAN BIN MOHAMAD"
@@ -195947,6 +197163,29 @@
           "room": "BSTELEPUK",
           "begin_time": "13:00",
           "end_time": "15:00",
+          "tutor": "MISS BENJAPHRON ONTHONG"
+        }
+      ]
+    },
+    {
+      "module": "INTRODUCTION TO COMMUNICATION IN THAI LANGUAGE LEVEL I",
+      "course_id": "TIX1042",
+      "credits": 2,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 65,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "002",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "BSTUNJUNG",
+          "begin_time": "14:00",
+          "end_time": "16:00",
           "tutor": "MISS BENJAPHRON ONTHONG"
         }
       ]
@@ -196740,98 +197979,6 @@
       "continuousAssessmentWeightage": "60~40",
       "examDuration": 7200,
       "levelCode": 3,
-      "occurence": "5",
-      "activities": [
-        {
-          "title": "tutorial",
-          "day": "Wednesday",
-          "room": "BSBIDARA",
-          "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "DR. NORFAIZAL BIN JAMAIN"
-        }
-      ]
-    },
-    {
-      "module": "LANGUAGE ACQUISITION",
-      "course_id": "TIX2021",
-      "credits": 3,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 209,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
-      "continuousAssessmentWeightage": "60~40",
-      "examDuration": 7200,
-      "levelCode": 3,
-      "occurence": "6",
-      "activities": [
-        {
-          "title": "tutorial",
-          "day": "Wednesday",
-          "room": "BSBIDARA",
-          "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "DR. NORFAIZAL BIN JAMAIN"
-        }
-      ]
-    },
-    {
-      "module": "LANGUAGE ACQUISITION",
-      "course_id": "TIX2021",
-      "credits": 3,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 209,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
-      "continuousAssessmentWeightage": "60~40",
-      "examDuration": 7200,
-      "levelCode": 3,
-      "occurence": "7",
-      "activities": [
-        {
-          "title": "tutorial",
-          "day": "Wednesday",
-          "room": "BSBIDARA",
-          "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "DR. NORFAIZAL BIN JAMAIN"
-        }
-      ]
-    },
-    {
-      "module": "LANGUAGE ACQUISITION",
-      "course_id": "TIX2021",
-      "credits": 3,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 209,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
-      "continuousAssessmentWeightage": "60~40",
-      "examDuration": 7200,
-      "levelCode": 3,
-      "occurence": "8",
-      "activities": [
-        {
-          "title": "tutorial",
-          "day": "Wednesday",
-          "room": "BSBIDARA",
-          "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "DR. NORFAIZAL BIN JAMAIN"
-        }
-      ]
-    },
-    {
-      "module": "LANGUAGE ACQUISITION",
-      "course_id": "TIX2021",
-      "credits": 3,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 209,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
-      "continuousAssessmentWeightage": "60~40",
-      "examDuration": 7200,
-      "levelCode": 3,
       "occurence": "001",
       "activities": [
         {
@@ -196964,6 +198111,13 @@
           "begin_time": "08:00",
           "end_time": "09:00",
           "tutor": "ASSOCIATE PROF. DR. ROSHIDAH BINTI HASSAN"
+        },
+        {
+          "title": "tutorial",
+          "day": "Wednesday",
+          "room": "BTSAC4",
+          "begin_time": "10:00",
+          "end_time": "12:00"
         }
       ]
     },
@@ -196987,6 +198141,13 @@
           "begin_time": "08:00",
           "end_time": "09:00",
           "tutor": "ASSOCIATE PROF. DR. ROSHIDAH BINTI HASSAN"
+        },
+        {
+          "title": "tutorial",
+          "day": "Wednesday",
+          "room": "BSMERPADI",
+          "begin_time": "10:00",
+          "end_time": "12:00"
         }
       ]
     },
@@ -197010,6 +198171,14 @@
           "begin_time": "08:00",
           "end_time": "09:00",
           "tutor": "ASSOCIATE PROF. DR. ROSHIDAH BINTI HASSAN"
+        },
+        {
+          "title": "tutorial",
+          "day": "Wednesday",
+          "room": "BSBONGOR",
+          "begin_time": "10:00",
+          "end_time": "12:00",
+          "tutor": "DR. NUR NAJAH RADHIAH BINTI ZAINAL ABIDIN"
         }
       ]
     },
@@ -197033,6 +198202,14 @@
           "begin_time": "09:00",
           "end_time": "10:00",
           "tutor": "ASSOCIATE PROF. DR. ROSHIDAH BINTI HASSAN"
+        },
+        {
+          "title": "tutorial",
+          "day": "Wednesday",
+          "room": "BSBIDARA",
+          "begin_time": "10:00",
+          "end_time": "12:00",
+          "tutor": "DR. NORFAIZAL BIN JAMAIN"
         }
       ]
     }
@@ -197422,6 +198599,29 @@
       "continuousAssessmentWeightage": "60~40",
       "examDuration": 7200,
       "levelCode": 3,
+      "occurence": "002",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BTSAC2",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. ANG PEI SOO"
+        }
+      ]
+    },
+    {
+      "module": "LANGUAGE DISORDERS",
+      "course_id": "TIX2024",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 3,
       "occurence": "1M",
       "activities": [
         {
@@ -197431,6 +198631,31 @@
           "begin_time": "14:00",
           "end_time": "17:00",
           "tutor": "DR. ANG PEI SOO"
+        }
+      ]
+    }
+  ],
+  "TIX2026": [
+    {
+      "module": "INTRODUCTION TO COMMUNICATION IN GERMAN LANGUAGE LEVEL II",
+      "course_id": "TIX2026",
+      "credits": 2,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BSLEMBAYUNG",
+          "begin_time": "16:00",
+          "end_time": "18:00",
+          "tutor": "MISS KOH YI CHERN"
         }
       ]
     }
@@ -197721,28 +198946,12 @@
           "tutor": "DR. NUR NAJAH RADHIAH BINTI ZAINAL ABIDIN"
         },
         {
-          "title": "lecture",
-          "day": "Tuesday",
-          "room": "BSMERPADI",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "DR. CHERISH HOW"
-        },
-        {
           "title": "tutorial",
           "day": "Thursday",
           "room": "BTSAC1",
           "begin_time": "08:00",
           "end_time": "10:00",
           "tutor": "DR. NUR NAJAH RADHIAH BINTI ZAINAL ABIDIN"
-        },
-        {
-          "title": "tutorial",
-          "day": "Tuesday",
-          "room": "BSMERPADI",
-          "begin_time": "09:00",
-          "end_time": "11:00",
-          "tutor": "DR. CHERISH HOW"
         }
       ]
     },
@@ -197762,26 +198971,10 @@
         {
           "title": "lecture",
           "day": "Tuesday",
-          "room": "BSMERPADI",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "DR. CHERISH HOW"
-        },
-        {
-          "title": "lecture",
-          "day": "Tuesday",
           "room": "ONLINE",
           "begin_time": "08:00",
           "end_time": "09:00",
           "tutor": "MR. TANG TUCK MUN"
-        },
-        {
-          "title": "tutorial",
-          "day": "Tuesday",
-          "room": "BSMERPADI",
-          "begin_time": "09:00",
-          "end_time": "11:00",
-          "tutor": "DR. CHERISH HOW"
         },
         {
           "title": "tutorial",
@@ -197808,26 +199001,10 @@
         {
           "title": "lecture",
           "day": "Tuesday",
-          "room": "BSMERPADI",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "DR. CHERISH HOW"
-        },
-        {
-          "title": "lecture",
-          "day": "Tuesday",
           "room": "ONLINE",
           "begin_time": "08:00",
           "end_time": "09:00",
           "tutor": "MR. TANG TUCK MUN"
-        },
-        {
-          "title": "tutorial",
-          "day": "Tuesday",
-          "room": "BSMERPADI",
-          "begin_time": "09:00",
-          "end_time": "11:00",
-          "tutor": "DR. CHERISH HOW"
         },
         {
           "title": "tutorial",
@@ -197855,26 +199032,10 @@
         {
           "title": "lecture",
           "day": "Tuesday",
-          "room": "BSMERPADI",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "DR. CHERISH HOW"
-        },
-        {
-          "title": "lecture",
-          "day": "Tuesday",
           "room": "ONLINE",
           "begin_time": "08:00",
           "end_time": "09:00",
           "tutor": "MR. TANG TUCK MUN"
-        },
-        {
-          "title": "tutorial",
-          "day": "Tuesday",
-          "room": "BSMERPADI",
-          "begin_time": "09:00",
-          "end_time": "11:00",
-          "tutor": "DR. CHERISH HOW"
         },
         {
           "title": "tutorial",
@@ -197898,22 +199059,6 @@
       "levelCode": 3,
       "occurence": "5",
       "activities": [
-        {
-          "title": "lecture",
-          "day": "Tuesday",
-          "room": "BSMERPADI",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "DR. CHERISH HOW"
-        },
-        {
-          "title": "tutorial",
-          "day": "Tuesday",
-          "room": "BSMERPADI",
-          "begin_time": "09:00",
-          "end_time": "11:00",
-          "tutor": "DR. CHERISH HOW"
-        },
         {
           "title": "tutorial",
           "day": "Thursday",
@@ -197940,26 +199085,10 @@
         {
           "title": "lecture",
           "day": "Tuesday",
-          "room": "BSMERPADI",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "DR. CHERISH HOW"
-        },
-        {
-          "title": "lecture",
-          "day": "Tuesday",
           "room": "ONLINE",
           "begin_time": "08:00",
           "end_time": "09:00",
           "tutor": "MR. TANG TUCK MUN"
-        },
-        {
-          "title": "tutorial",
-          "day": "Tuesday",
-          "room": "BSMERPADI",
-          "begin_time": "09:00",
-          "end_time": "11:00",
-          "tutor": "DR. CHERISH HOW"
         },
         {
           "title": "tutorial",
@@ -197986,26 +199115,10 @@
         {
           "title": "lecture",
           "day": "Tuesday",
-          "room": "BSMERPADI",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "DR. CHERISH HOW"
-        },
-        {
-          "title": "lecture",
-          "day": "Tuesday",
           "room": "ONLINE",
           "begin_time": "08:00",
           "end_time": "09:00",
           "tutor": "MR. TANG TUCK MUN"
-        },
-        {
-          "title": "tutorial",
-          "day": "Tuesday",
-          "room": "BSMERPADI",
-          "begin_time": "09:00",
-          "end_time": "11:00",
-          "tutor": "DR. CHERISH HOW"
         },
         {
           "title": "tutorial",
@@ -198041,18 +199154,40 @@
         {
           "title": "lecture",
           "day": "Tuesday",
-          "room": "BSMERPADI",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "DR. CHERISH HOW"
-        },
-        {
-          "title": "lecture",
-          "day": "Tuesday",
           "room": "ONLINE",
           "begin_time": "08:00",
           "end_time": "09:00",
           "tutor": "MR. TANG TUCK MUN"
+        },
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "BTSAC4",
+          "begin_time": "10:00",
+          "end_time": "12:00"
+        }
+      ]
+    },
+    {
+      "module": "INTRODUCTION TO SEMANTICS AND PRAGMATICS",
+      "course_id": "TIX3003",
+      "credits": 3,
+      "yearPeriod": "2026/S1",
+      "overallTargetStudent": 192,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF LANGUAGES AND LINGUISTICS",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BSMERPADI",
+          "begin_time": "08:00",
+          "end_time": "09:00",
+          "tutor": "DR. CHERISH HOW"
         },
         {
           "title": "tutorial",
@@ -198061,13 +199196,6 @@
           "begin_time": "09:00",
           "end_time": "11:00",
           "tutor": "DR. CHERISH HOW"
-        },
-        {
-          "title": "tutorial",
-          "day": "Thursday",
-          "room": "BTSAC4",
-          "begin_time": "10:00",
-          "end_time": "12:00"
         }
       ]
     }
@@ -201273,17 +202401,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBK 17",
-          "begin_time": "14:00",
-          "end_time": "16:00"
-        },
-        {
-          "title": "lecture",
           "day": "Thursday",
           "room": "ABBK 17",
           "begin_time": "16:00",
           "end_time": "18:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ABBK 17",
+          "begin_time": "14:00",
+          "end_time": "16:00"
         }
       ]
     },
@@ -201302,15 +202430,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBK 22",
+          "day": "Thursday",
+          "room": "ABBK 21",
           "begin_time": "12:00",
           "end_time": "14:00"
         },
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 21",
+          "day": "Monday",
+          "room": "ABBK 22",
           "begin_time": "12:00",
           "end_time": "14:00"
         }
@@ -201331,17 +202459,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBK 17",
-          "begin_time": "08:00",
-          "end_time": "10:00"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "ABBK 17",
           "begin_time": "10:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ABBK 17",
+          "begin_time": "08:00",
+          "end_time": "10:00"
         }
       ]
     },
@@ -201476,17 +202604,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBK 16",
-          "begin_time": "10:00",
-          "end_time": "12:00"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "ABBK 17",
           "begin_time": "08:00",
           "end_time": "10:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ABBK 16",
+          "begin_time": "10:00",
+          "end_time": "12:00"
         }
       ]
     },
@@ -201565,17 +202693,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBS 2",
-          "begin_time": "14:00",
-          "end_time": "16:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBK 26",
           "begin_time": "16:00",
           "end_time": "18:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ABBS 2",
+          "begin_time": "14:00",
+          "end_time": "16:00"
         }
       ]
     },
@@ -201683,17 +202811,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBS 2",
-          "begin_time": "12:00",
-          "end_time": "14:00"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "ABBK 26",
           "begin_time": "10:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ABBS 2",
+          "begin_time": "12:00",
+          "end_time": "14:00"
         }
       ]
     },
@@ -201830,14 +202958,14 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "ABBK 27",
           "begin_time": "10:00",
           "end_time": "12:00"
         },
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "ABBK 27",
           "begin_time": "10:00",
           "end_time": "12:00"
@@ -201948,17 +203076,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBK 26",
-          "begin_time": "14:00",
-          "end_time": "16:00"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "ABBK 18",
           "begin_time": "10:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ABBK 26",
+          "begin_time": "14:00",
+          "end_time": "16:00"
         }
       ]
     },
@@ -201977,15 +203105,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBK 26",
+          "day": "Wednesday",
+          "room": "ABBK 18",
           "begin_time": "12:00",
           "end_time": "14:00"
         },
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 18",
+          "day": "Monday",
+          "room": "ABBK 26",
           "begin_time": "12:00",
           "end_time": "14:00"
         }
@@ -202006,17 +203134,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBK 23",
-          "begin_time": "10:00",
-          "end_time": "12:00"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "ABBK 23",
           "begin_time": "14:00",
           "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ABBK 23",
+          "begin_time": "10:00",
+          "end_time": "12:00"
         }
       ]
     },
@@ -202035,15 +203163,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "GAUDI JHB",
+          "day": "Wednesday",
+          "room": "ABBS 2",
           "begin_time": "12:00",
           "end_time": "14:00"
         },
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBS 2",
+          "day": "Monday",
+          "room": "GAUDI JHB",
           "begin_time": "12:00",
           "end_time": "14:00"
         }
@@ -202064,17 +203192,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBK 18",
-          "begin_time": "08:00",
-          "end_time": "10:00"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "ABBK 18",
           "begin_time": "14:00",
           "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ABBK 18",
+          "begin_time": "08:00",
+          "end_time": "10:00"
         }
       ]
     },
@@ -202151,17 +203279,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBL 1",
-          "begin_time": "10:00",
-          "end_time": "12:00"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "ABBL 4",
           "begin_time": "12:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ABBL 1",
+          "begin_time": "10:00",
+          "end_time": "12:00"
         }
       ]
     },
@@ -202436,16 +203564,16 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "ABBK 17",
-          "begin_time": "12:00",
+          "begin_time": "13:00",
           "end_time": "14:00"
         },
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "ABBK 17",
-          "begin_time": "13:00",
+          "begin_time": "12:00",
           "end_time": "14:00"
         }
       ]
@@ -202641,15 +203769,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBK 19",
+          "day": "Wednesday",
+          "room": "ABBK 20",
           "begin_time": "12:00",
           "end_time": "14:00"
         },
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 20",
+          "day": "Monday",
+          "room": "ABBK 19",
           "begin_time": "12:00",
           "end_time": "14:00"
         }
@@ -202699,15 +203827,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABAUDI",
+          "day": "Thursday",
+          "room": "ABBK 26",
           "begin_time": "14:00",
           "end_time": "16:00"
         },
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 26",
+          "day": "Monday",
+          "room": "ABAUDI",
           "begin_time": "14:00",
           "end_time": "16:00"
         }
@@ -202728,15 +203856,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBK 24",
+          "day": "Wednesday",
+          "room": "ABBK 23",
           "begin_time": "10:00",
           "end_time": "12:00"
         },
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 23",
+          "day": "Monday",
+          "room": "ABBK 24",
           "begin_time": "10:00",
           "end_time": "12:00"
         }
@@ -202788,17 +203916,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABAUDI",
-          "begin_time": "12:00",
-          "end_time": "14:00"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "ABBK 26",
           "begin_time": "16:00",
           "end_time": "18:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ABAUDI",
+          "begin_time": "12:00",
+          "end_time": "14:00"
         }
       ]
     },
@@ -202817,17 +203945,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBK 27",
-          "begin_time": "14:00",
-          "end_time": "16:00"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "ABBK 27",
           "begin_time": "12:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ABBK 27",
+          "begin_time": "14:00",
+          "end_time": "16:00"
         }
       ]
     },
@@ -202935,15 +204063,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBL 2",
+          "day": "Wednesday",
+          "room": "ABBK 22",
           "begin_time": "10:00",
           "end_time": "12:00"
         },
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 22",
+          "day": "Monday",
+          "room": "ABBL 2",
           "begin_time": "10:00",
           "end_time": "12:00"
         }
@@ -202993,15 +204121,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBK 19",
+          "day": "Wednesday",
+          "room": "ABBK 20",
           "begin_time": "10:00",
           "end_time": "12:00"
         },
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 20",
+          "day": "Monday",
+          "room": "ABBK 19",
           "begin_time": "10:00",
           "end_time": "12:00"
         }
@@ -203022,17 +204150,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBK 18",
-          "begin_time": "12:00",
-          "end_time": "14:00"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "ABBK 18",
           "begin_time": "08:00",
           "end_time": "10:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ABBK 18",
+          "begin_time": "12:00",
+          "end_time": "14:00"
         }
       ]
     },
@@ -203109,15 +204237,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBL 2",
+          "day": "Wednesday",
+          "room": "ABBK 22",
           "begin_time": "12:00",
           "end_time": "14:00"
         },
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 22",
+          "day": "Monday",
+          "room": "ABBL 2",
           "begin_time": "12:00",
           "end_time": "14:00"
         }
@@ -203138,15 +204266,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBL 2",
+          "day": "Wednesday",
+          "room": "ABBL 4",
           "begin_time": "14:00",
           "end_time": "16:00"
         },
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBL 4",
+          "day": "Monday",
+          "room": "ABBL 2",
           "begin_time": "14:00",
           "end_time": "16:00"
         }
@@ -203198,14 +204326,14 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "ABBK 16",
           "begin_time": "08:00",
           "end_time": "10:00"
         },
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "ABBK 16",
           "begin_time": "08:00",
           "end_time": "10:00"
@@ -203227,17 +204355,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBK 17",
-          "begin_time": "10:00",
-          "end_time": "12:00"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "ABBS 2",
           "begin_time": "15:00",
           "end_time": "17:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ABBK 17",
+          "begin_time": "10:00",
+          "end_time": "12:00"
         }
       ]
     }
@@ -203318,17 +204446,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBL 4",
-          "begin_time": "10:00",
-          "end_time": "12:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBL 2",
           "begin_time": "12:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ABBL 4",
+          "begin_time": "10:00",
+          "end_time": "12:00"
         }
       ]
     },
@@ -203347,17 +204475,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBL 4",
-          "begin_time": "12:00",
-          "end_time": "14:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBL 2",
           "begin_time": "10:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ABBL 4",
+          "begin_time": "12:00",
+          "end_time": "14:00"
         }
       ]
     }
