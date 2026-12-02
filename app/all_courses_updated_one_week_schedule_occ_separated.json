@@ -56811,8 +56811,8 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "DUMMY",
+          "day": "Friday",
+          "room": "DK1",
           "begin_time": "15:00",
           "end_time": "17:00",
           "tutor": "DR. YUSRIZAM BIN SHARIFUDDIN"
@@ -57244,7 +57244,7 @@
       "continuousAssessmentWeightage": "100~0",
       "examDuration": null,
       "levelCode": 3,
-      "occurence": "004",
+      "occurence": "003",
       "activities": [
         {
           "title": "online",
@@ -59706,8 +59706,8 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "DUMMY",
+          "day": "Friday",
+          "room": "DK1",
           "begin_time": "08:00",
           "end_time": "10:00",
           "tutor": "PROF. DR. ZULQARNAIN BIN MOHAMED"
@@ -122934,6 +122934,111 @@
       ]
     }
   ],
+  "MIC2013": [
+    {
+      "module": "LABORATORY ANIMAL SCIENCE",
+      "course_id": "MIC2013",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF MEDICINE",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "09:00",
+          "end_time": "11:00",
+          "tutor": "ASSOCIATE PROF. DR. SUZITA BINTI MOHD NOOR"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "ONLINE",
+          "begin_time": "14:00",
+          "end_time": "16:00",
+          "tutor": "ASSOCIATE PROF. DR. ANWAR BIN NORAZIT"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "ONLINE",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "ASSOCIATE PROF. DR. SUZITA BINTI MOHD NOOR"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "LT2",
+          "begin_time": "09:00",
+          "end_time": "11:00",
+          "tutor": "ASSOCIATE PROF. DR. SUZITA BINTI MOHD NOOR"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "LT2",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "ASSOCIATE PROF. DR. SUZITA BINTI MOHD NOOR"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "LT2",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. HASSAN ALMOUSTAFA"
+        },
+        {
+          "title": "tutorial",
+          "day": "Monday",
+          "room": "LT2",
+          "begin_time": "09:00",
+          "end_time": "11:00",
+          "tutor": "ASSOCIATE PROF. DR. SUZITA BINTI MOHD NOOR"
+        },
+        {
+          "title": "tutorial",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "09:00",
+          "end_time": "11:00",
+          "tutor": "ASSOCIATE PROF. DR. SUZITA BINTI MOHD NOOR"
+        },
+        {
+          "title": "practical",
+          "day": "Tuesday",
+          "room": "MAKBIOMED",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "ASSOCIATE PROF. DR. SUZITA BINTI MOHD NOOR"
+        },
+        {
+          "title": "practical",
+          "day": "Monday",
+          "room": "MAKBIOMED",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "ASSOCIATE PROF. DR. SUZITA BINTI MOHD NOOR"
+        },
+        {
+          "title": "practical",
+          "day": "Monday",
+          "room": "LT2",
+          "begin_time": "09:00",
+          "end_time": "11:00",
+          "tutor": "ASSOCIATE PROF. DR. SUZITA BINTI MOHD NOOR"
+        }
+      ]
+    }
+  ],
   "MIC2017": [
     {
       "module": "HAEMATOLOGY",
@@ -123036,6 +123141,168 @@
           "begin_time": "09:00",
           "end_time": "12:00",
           "tutor": "ASSOCIATE PROF. DR. SUZITA BINTI MOHD NOOR"
+        }
+      ]
+    }
+  ],
+  "MIC2019": [
+    {
+      "module": "MOLECULAR BIOLOGY TECHNIQUES",
+      "course_id": "MIC2019",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 155,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF MEDICINE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "ONLINE",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "PROF. DR. CHUA KEK HENG"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "LT2",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "PROF. DR. CHUA KEK HENG"
+        },
+        {
+          "title": "practical",
+          "day": "Tuesday",
+          "room": "ONLINE",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "PROF. DR. CHUA KEK HENG"
+        },
+        {
+          "title": "practical",
+          "day": "Tuesday",
+          "room": "MAKBIOMED",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "PROF. DR. CHUA KEK HENG"
+        }
+      ]
+    }
+  ],
+  "MIC2020": [
+    {
+      "module": "EPIDEMIOLOGY AND CLINICAL RESEARCH",
+      "course_id": "MIC2020",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF MEDICINE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "LT1",
+          "begin_time": "09:00",
+          "end_time": "11:00",
+          "tutor": "DR. KEE BOON PIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ONLINE",
+          "begin_time": "09:00",
+          "end_time": "11:00",
+          "tutor": "DR. KEE BOON PIN"
+        }
+      ]
+    }
+  ],
+  "MIC2021": [
+    {
+      "module": "BIOMEDICAL ETHICS",
+      "course_id": "MIC2021",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF MEDICINE",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "LT2",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. BAVANI A/P ARUMUGAM"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. BAVANI A/P ARUMUGAM"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "ASSOCIATE PROF. DR. SUZITA BINTI MOHD NOOR"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "LT2",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "ASSOCIATE PROF. DR. SUZITA BINTI MOHD NOOR"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "LT2",
+          "begin_time": "14:00",
+          "end_time": "17:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "LT2",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. NISHAKANTHI A/P GOPALAN"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "ASSOCIATE PROF. DR. JULIA ANAK PATRICK ENGKASAN"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. NISHAKANTHI A/P GOPALAN"
         }
       ]
     }
@@ -167130,70 +167397,7 @@
       ]
     }
   ],
-  "SIG1002": [
-    {
-      "module": "EARTH SURFACE PROCESSES",
-      "course_id": "SIG1002",
-      "credits": 2,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 150,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF SCIENCE",
-      "continuousAssessmentWeightage": "40~60",
-      "examDuration": 7200,
-      "levelCode": 3,
-      "occurence": "1",
-      "activities": [
-        {
-          "title": "lecture",
-          "day": "Tuesday",
-          "room": "DKGEOLOGI",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "ASSOCIATE PROF. DR. MEOR HAKIF BIN AMIR HASSAN"
-        },
-        {
-          "title": "lecture",
-          "day": "Thursday",
-          "room": "DKGEOLOGI",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "ASSOCIATE PROF. DR. MEOR HAKIF BIN AMIR HASSAN"
-        }
-      ]
-    },
-    {
-      "module": "EARTH SURFACE PROCESSES",
-      "course_id": "SIG1002",
-      "credits": 2,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 150,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF SCIENCE",
-      "continuousAssessmentWeightage": "40~60",
-      "examDuration": 7200,
-      "levelCode": 3,
-      "occurence": "1M",
-      "activities": [
-        {
-          "title": "lecture",
-          "day": "Tuesday",
-          "room": "DKGEOLOGI",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "ASSOCIATE PROF. DR. MEOR HAKIF BIN AMIR HASSAN"
-        },
-        {
-          "title": "lecture",
-          "day": "Thursday",
-          "room": "DKGEOLOGI",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "ASSOCIATE PROF. DR. MEOR HAKIF BIN AMIR HASSAN"
-        }
-      ]
-    }
-  ],
+  "SIG1002": [],
   "SIG2008": [
     {
       "module": "ENVIRONMENTAL GEOLOGY",
@@ -167351,14 +167555,6 @@
       "levelCode": 3,
       "occurence": "P2",
       "activities": [
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "DKGEOLOGI",
-          "begin_time": "15:00",
-          "end_time": "17:00",
-          "tutor": "PROF. DR. AZMAN BIN ABD GHANI"
-        },
         {
           "title": "lab",
           "day": "Friday",
@@ -169137,35 +169333,6 @@
       "continuousAssessmentWeightage": "40~60",
       "examDuration": 7200,
       "levelCode": 3,
-      "occurence": "2",
-      "activities": [
-        {
-          "title": "lecture",
-          "day": "Tuesday",
-          "room": "DKGEOLOGI",
-          "begin_time": "17:00",
-          "end_time": "18:00"
-        },
-        {
-          "title": "lecture",
-          "day": "Thursday",
-          "room": "DKGEOLOGI",
-          "begin_time": "17:00",
-          "end_time": "18:00"
-        }
-      ]
-    },
-    {
-      "module": "INTRODUCTION TO THE EARTH",
-      "course_id": "SII1001",
-      "credits": 2,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 25,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF SCIENCE",
-      "continuousAssessmentWeightage": "40~60",
-      "examDuration": 7200,
-      "levelCode": 3,
       "occurence": "1M",
       "activities": [
         {
@@ -169186,37 +169353,6 @@
     }
   ],
   "SII1002": [
-    {
-      "module": "EARTH SURFACE PROCESSES",
-      "course_id": "SII1002",
-      "credits": 2,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 25,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF SCIENCE",
-      "continuousAssessmentWeightage": "40~60",
-      "examDuration": 7200,
-      "levelCode": 3,
-      "occurence": "1",
-      "activities": [
-        {
-          "title": "lecture",
-          "day": "Tuesday",
-          "room": "DKGEOLOGI",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "ASSOCIATE PROF. DR. MEOR HAKIF BIN AMIR HASSAN"
-        },
-        {
-          "title": "lecture",
-          "day": "Thursday",
-          "room": "DKGEOLOGI",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "ASSOCIATE PROF. DR. MEOR HAKIF BIN AMIR HASSAN"
-        }
-      ]
-    },
     {
       "module": "EARTH SURFACE PROCESSES",
       "course_id": "SII1002",
@@ -169257,37 +169393,6 @@
         {
           "title": "lecture",
           "day": "Wednesday",
-          "room": "DKGEOLOGI",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "ASSOCIATE PROF. DR. MEOR HAKIF BIN AMIR HASSAN"
-        }
-      ]
-    },
-    {
-      "module": "EARTH SURFACE PROCESSES",
-      "course_id": "SII1002",
-      "credits": 2,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 25,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF SCIENCE",
-      "continuousAssessmentWeightage": "40~60",
-      "examDuration": 7200,
-      "levelCode": 3,
-      "occurence": "1M",
-      "activities": [
-        {
-          "title": "lecture",
-          "day": "Tuesday",
-          "room": "DKGEOLOGI",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "ASSOCIATE PROF. DR. MEOR HAKIF BIN AMIR HASSAN"
-        },
-        {
-          "title": "lecture",
-          "day": "Thursday",
           "room": "DKGEOLOGI",
           "begin_time": "08:00",
           "end_time": "09:00",
@@ -169384,37 +169489,6 @@
       "continuousAssessmentWeightage": "100~0",
       "examDuration": null,
       "levelCode": 3,
-      "occurence": "1",
-      "activities": [
-        {
-          "title": "lecture",
-          "day": "Monday",
-          "room": "MMPGEO",
-          "begin_time": "10:00",
-          "end_time": "13:00",
-          "tutor": "DR. MUHAMMAD HATTA BIN ROSELEE"
-        },
-        {
-          "title": "lecture",
-          "day": "Wednesday",
-          "room": "MMPGEO",
-          "begin_time": "10:00",
-          "end_time": "13:00",
-          "tutor": "DR. MUHAMMAD HATTA BIN ROSELEE"
-        }
-      ]
-    },
-    {
-      "module": "MINERALOGY",
-      "course_id": "SII1004",
-      "credits": 3,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 76,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF SCIENCE",
-      "continuousAssessmentWeightage": "100~0",
-      "examDuration": null,
-      "levelCode": 3,
       "occurence": "001",
       "activities": [
         {
@@ -169500,29 +169574,6 @@
     }
   ],
   "SII1005": [
-    {
-      "module": "FUNDAMENTAL OF FIELD GEOLOGY",
-      "course_id": "SII1005",
-      "credits": 2,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 76,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF SCIENCE",
-      "continuousAssessmentWeightage": "100~0",
-      "examDuration": null,
-      "levelCode": 3,
-      "occurence": "1",
-      "activities": [
-        {
-          "title": "lecture",
-          "day": "Wednesday",
-          "room": "MMPS",
-          "begin_time": "14:00",
-          "end_time": "17:00",
-          "tutor": "DR. MUHAMMAD HATTA BIN ROSELEE"
-        }
-      ]
-    },
     {
       "module": "FUNDAMENTAL OF FIELD GEOLOGY",
       "course_id": "SII1005",
@@ -170572,14 +170623,6 @@
       "levelCode": 3,
       "occurence": "P1",
       "activities": [
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "DKGEOLOGI",
-          "begin_time": "15:00",
-          "end_time": "17:00",
-          "tutor": "PROF. DR. AZMAN BIN ABD GHANI"
-        },
         {
           "title": "lab",
           "day": "Friday",
@@ -186342,6 +186385,14 @@
           "begin_time": "12:00",
           "end_time": "14:00",
           "tutor": "DR. NOOR MUNIRAH BINTI ISA"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ONLINE",
+          "begin_time": "12:00",
+          "end_time": "14:00",
+          "tutor": "DR. MOHD FAIZAL BIN HAMZAH"
         }
       ]
     }
@@ -187612,6 +187663,29 @@
           "tutor": "PROF. DR. MOHD FAKHRUL ZAMANI BIN ABDUL KADIR"
         }
       ]
+    },
+    {
+      "module": "RESEARCH METHODOLOGY IN APPLIED PHYSICS",
+      "course_id": "SQA7001",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 20,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BSFA",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "PROF. DR. MOHD FAKHRUL ZAMANI BIN ABDUL KADIR"
+        }
+      ]
     }
   ],
   "SQA7018": [
@@ -187632,6 +187706,28 @@
           "title": "lecture",
           "day": "Tuesday",
           "room": "BS2KDK",
+          "begin_time": "18:00",
+          "end_time": "21:00"
+        }
+      ]
+    },
+    {
+      "module": "ADVANCED COMPUTATIONAL TECHNIQUES",
+      "course_id": "SQA7018",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 20,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BSFA",
           "begin_time": "18:00",
           "end_time": "21:00"
         }
@@ -187659,6 +187755,29 @@
           "begin_time": "18:00",
           "end_time": "21:00",
           "tutor": "DATIN DR. NORAZLIN BINTI ZAINAL"
+        }
+      ]
+    },
+    {
+      "module": "ADVANCED CHARACTERIZATION TECHNIQUES",
+      "course_id": "SQA7020",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 20,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BSFB",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "DR. AMIRUL SYAFIQ BIN ABDUL JAAFAR"
         }
       ]
     }
@@ -187736,6 +187855,29 @@
           "tutor": "ASSOCIATE PROF. DR. GOH BOON TONG"
         }
       ]
+    },
+    {
+      "module": "APPLIED SOLID STATE PHYSICS",
+      "course_id": "SQA7023",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 20,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "BSFA",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "ASSOCIATE PROF. DR. GOH BOON TONG"
+        }
+      ]
     }
   ],
   "SQA7025": [
@@ -187758,6 +187900,29 @@
           "room": "BSPGISB",
           "begin_time": "14:00",
           "end_time": "17:00",
+          "tutor": "DATUK PROF. ULUNG DR. HARITH BIN AHMAD"
+        }
+      ]
+    },
+    {
+      "module": "OPTICAL FIBRE TECHNOLOGY",
+      "course_id": "SQA7025",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 20,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "BSFCIS",
+          "begin_time": "18:00",
+          "end_time": "21:00",
           "tutor": "DATUK PROF. ULUNG DR. HARITH BIN AHMAD"
         }
       ]
@@ -187809,6 +187974,29 @@
           "tutor": "ASSOCIATE PROF. DR. RAMESH KASI"
         }
       ]
+    },
+    {
+      "module": "ENERGY MATERIALS AND DEVICES",
+      "course_id": "SQA7026",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 20,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "DKFIZIK",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "ASSOCIATE PROF. DR. RAMESH KASI"
+        }
+      ]
     }
   ],
   "SQA7027": [
@@ -187834,6 +188022,29 @@
           "tutor": "DR. LIM LIAN KUANG"
         }
       ]
+    },
+    {
+      "module": "APPLIED PLASMA",
+      "course_id": "SQA7027",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 20,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "BSFCIS",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "PROF. DR. YAP SEONG LING"
+        }
+      ]
     }
   ],
   "SQA7028": [
@@ -187854,6 +188065,29 @@
           "title": "lecture",
           "day": "Wednesday",
           "room": "BS2KDK",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "DR. CHIU WEE SIONG"
+        }
+      ]
+    },
+    {
+      "module": "APPLIED RADIATION PHYSICS",
+      "course_id": "SQA7028",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 20,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BSFCIS",
           "begin_time": "18:00",
           "end_time": "21:00",
           "tutor": "DR. CHIU WEE SIONG"
@@ -187884,6 +188118,29 @@
           "tutor": "PROF. DR. OOI CHONG HENG"
         }
       ]
+    },
+    {
+      "module": "QUANTUM TECHNOLOGY",
+      "course_id": "SQA7030",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 20,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BSFCIS",
+          "begin_time": "19:00",
+          "end_time": "22:00",
+          "tutor": "PROF. DR. OOI CHONG HENG"
+        }
+      ]
     }
   ],
   "SQB7022": [
@@ -187907,6 +188164,39 @@
           "begin_time": "18:00",
           "end_time": "21:00",
           "tutor": "ASSOCIATE PROF. DR. ADRIANA IRAWATI NUR BINTI IBRAHIM"
+        }
+      ]
+    }
+  ],
+  "SQB7024": [
+    {
+      "module": "STATISTICAL INFERENCE",
+      "course_id": "SQB7024",
+      "credits": 4,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "DKM1ISM",
+          "begin_time": "18:00",
+          "end_time": "20:00",
+          "tutor": "DR. NG CHOUNG MIN"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "DKM1ISM",
+          "begin_time": "20:00",
+          "end_time": "21:00",
+          "tutor": "DR. NG CHOUNG MIN"
         }
       ]
     }
@@ -188271,6 +188561,72 @@
       ]
     }
   ],
+  "SQC7006": [
+    {
+      "module": "MOLECULAR SPECTROSCOPIC ANALYSIS",
+      "course_id": "SQC7006",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 40,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BSD129",
+          "begin_time": "17:00",
+          "end_time": "20:00",
+          "tutor": "DR. LEONG SZE WEI"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BSD129",
+          "begin_time": "17:00",
+          "end_time": "20:00",
+          "tutor": "DR. MUHAMAD AQMAL BIN OTHMAN"
+        }
+      ]
+    }
+  ],
+  "SQC7007": [
+    {
+      "module": "MASS SPECTROMETRY AND RELATED TECHNIQUES",
+      "course_id": "SQC7007",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 40,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BSD129",
+          "begin_time": "17:00",
+          "end_time": "20:00",
+          "tutor": "ASSOCIATE PROF. DR. LOW YUN YEE"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BSD129",
+          "begin_time": "17:00",
+          "end_time": "20:00",
+          "tutor": "ASSOCIATE PROF. DR. TAY KHENG SOO"
+        }
+      ]
+    }
+  ],
   "SQC7008": [
     {
       "module": "ADVANCED LABORATORY SKILLS I",
@@ -188292,6 +188648,64 @@
           "begin_time": "10:00",
           "end_time": "17:00",
           "tutor": "ASSOCIATE PROF. DR. LOW KAH HIN"
+        }
+      ]
+    }
+  ],
+  "SQC7009": [
+    {
+      "module": "ADVANCED LABORATORY SKILLS II",
+      "course_id": "SQC7009",
+      "credits": 2,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 40,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lab",
+          "day": "Friday",
+          "room": "MKIMIAANAII",
+          "begin_time": "10:00",
+          "end_time": "17:00",
+          "tutor": "ASSOCIATE PROF. DR. KHOR SOOK MEI"
+        }
+      ]
+    }
+  ],
+  "SQC7010": [
+    {
+      "module": "ELECTROANALYTICAL CHEMISTRY AND BIOSENSOR",
+      "course_id": "SQC7010",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 40,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BKD320",
+          "begin_time": "17:00",
+          "end_time": "20:00",
+          "tutor": "CHM. DR. MUHAMMAD AMEERULLAH BIN SAHUDIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BKD320",
+          "begin_time": "17:00",
+          "end_time": "20:00",
+          "tutor": "ASSOCIATE PROF. DR. KHOR SOOK MEI"
         }
       ]
     }
@@ -188321,6 +188735,39 @@
       ]
     }
   ],
+  "SQC7013": [
+    {
+      "module": "CHEMOMETRIC",
+      "course_id": "SQC7013",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 40,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BSD129",
+          "begin_time": "17:00",
+          "end_time": "20:00",
+          "tutor": "ASSOCIATE PROF. DR. LOW KAH HIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BSD129",
+          "begin_time": "17:00",
+          "end_time": "20:00",
+          "tutor": "DR. ARNIZA KHAIRANI BINTI MOHD JAMIL"
+        }
+      ]
+    }
+  ],
   "SQC7014": [
     {
       "module": "ENVIRONMENTAL CHEMICAL ANALYSIS",
@@ -188342,6 +188789,72 @@
           "begin_time": "14:00",
           "end_time": "17:00",
           "tutor": "ASSOCIATE PROF. DR. NOR KARTINI BINTI ABU BAKAR"
+        }
+      ]
+    }
+  ],
+  "SQC7015": [
+    {
+      "module": "FOOD ANALYSIS",
+      "course_id": "SQC7015",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 40,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "BSD129",
+          "begin_time": "17:00",
+          "end_time": "20:00",
+          "tutor": "ASSOCIATE PROF. DR. MUGGUNDHA RAOOV A/L RAMACHANDRAN"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "BSD129",
+          "begin_time": "17:00",
+          "end_time": "20:00",
+          "tutor": "ASSOCIATE PROF. DR. NOR KARTINI BINTI ABU BAKAR"
+        }
+      ]
+    }
+  ],
+  "SQC7016": [
+    {
+      "module": "PARTICULATE AND SURFACE ANALYSIS",
+      "course_id": "SQC7016",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 40,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "BSD129",
+          "begin_time": "17:00",
+          "end_time": "20:00",
+          "tutor": "ASSOCIATE PROF. DR. TEO YIN YIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "BSD129",
+          "begin_time": "17:00",
+          "end_time": "20:00",
+          "tutor": "DR. SHAMEER BIN HISHAM"
         }
       ]
     }
@@ -188388,6 +188901,56 @@
         {
           "title": "lecture",
           "day": "Wednesday",
+          "room": "MRNDGEO",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "ASSOCIATE PROF. DR. KHAIRUL AZLAN BIN MUSTAPHA"
+        }
+      ]
+    }
+  ],
+  "SQD7006": [
+    {
+      "module": "PETROPHYSICS AND WELL LOG ANALYSIS",
+      "course_id": "SQD7006",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 36,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "MRNDGEO",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "DR. HIJAZ KAMAL BIN HASNAN"
+        }
+      ]
+    }
+  ],
+  "SQD7007": [
+    {
+      "module": "PETROLEUM GEOCHEMISTRY",
+      "course_id": "SQD7007",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 36,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Thursday",
           "room": "MRNDGEO",
           "begin_time": "15:00",
           "end_time": "18:00",
@@ -188446,6 +189009,31 @@
       ]
     }
   ],
+  "SQD7015": [
+    {
+      "module": "GEOLOGY AND GEOPHYSICS OF PETROLEUM DEVELOPMENT",
+      "course_id": "SQD7015",
+      "credits": 4,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 36,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "MRNDGEO",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "DR. HARRY TELAJAN ANAK LINANG"
+        }
+      ]
+    }
+  ],
   "SQD7016": [
     {
       "module": "BASIN ANALYSIS AND PETROLEUM SYSTEMS",
@@ -188494,6 +189082,28 @@
           "tutor": "CHM. DR. ARCHINA A/P BUTHIYAPPAN"
         }
       ]
+    },
+    {
+      "module": "RESEARCH METHODOLOGY",
+      "course_id": "SQE7015",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 200,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "DKVANDAKDK",
+          "begin_time": "18:00",
+          "end_time": "21:00"
+        }
+      ]
     }
   ],
   "SQE7016": [
@@ -188517,6 +189127,29 @@
           "begin_time": "14:00",
           "end_time": "17:00",
           "tutor": "DR. MAISARAH BINTI HASBULLAH"
+        }
+      ]
+    },
+    {
+      "module": "SOCIOLOGY OF SCIENCE",
+      "course_id": "SQE7016",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 200,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "DKVANDAKDK",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "DR. MOHD ZUFRI BIN MAMAT"
         }
       ]
     }
@@ -188544,6 +189177,29 @@
           "tutor": "ASSOCIATE PROF. DR. ZEEDA FATIMAH BINTI MOHAMAD"
         }
       ]
+    },
+    {
+      "module": "SUSTAINABILITY AND STRATEGIC THINKING",
+      "course_id": "SQE7017",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 200,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "DKMELORKDK",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "CHM. DR. ARCHINA A/P BUTHIYAPPAN"
+        }
+      ]
     }
   ],
   "SQE7018": [
@@ -188569,6 +189225,29 @@
           "tutor": "DR. SUZANA ARIFF BINTI AZIZAN"
         }
       ]
+    },
+    {
+      "module": "POLICY AND MANAGEMENT OF SCIENCE FOR SUSTAINABLE DEVELOPMENT",
+      "course_id": "SQE7018",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 200,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "DK3",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "DR. NURZATIL SHARLEEZA BINTI MAT JALALUDDIN"
+        }
+      ]
     }
   ],
   "SQE7019": [
@@ -188591,6 +189270,29 @@
           "room": "DKMELORKDK",
           "begin_time": "18:00",
           "end_time": "21:00",
+          "tutor": "DR. MOHD SALIM BIN MOHAMED"
+        }
+      ]
+    },
+    {
+      "module": "ETHICS IN SCIENCE AND TECHNOLOGY",
+      "course_id": "SQE7019",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 200,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "DK3",
+          "begin_time": "14:00",
+          "end_time": "17:00",
           "tutor": "DR. MOHD SALIM BIN MOHAMED"
         }
       ]
@@ -188849,6 +189551,31 @@
       ]
     }
   ],
+  "SQF7007": [
+    {
+      "module": "APPLICATION OF PROGRAMMING IN BIOINFORMATICS",
+      "course_id": "SQF7007",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BLOKDISB",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "DR. ARPAH BINTI ABU"
+        }
+      ]
+    }
+  ],
   "SQF7016": [
     {
       "module": "OMICS INFORMATICS",
@@ -188924,6 +189651,56 @@
       ]
     }
   ],
+  "SQF7019": [
+    {
+      "module": "ADVANCED ROLES OF BIOINFORMATICS IN PROPELLING RESEARCH",
+      "course_id": "SQF7019",
+      "credits": 2,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BLOKDISB",
+          "begin_time": "14:00",
+          "end_time": "16:00",
+          "tutor": "ASSOCIATE PROF. DR. TEOH TEOW CHONG"
+        }
+      ]
+    }
+  ],
+  "SQF7020": [
+    {
+      "module": "SYSTEMS BIOLOGY AND BIOLOGICAL NETWORKS",
+      "course_id": "SQF7020",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "BLOKDISB",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. FARAHANIZA BINTI SUPANDI"
+        }
+      ]
+    }
+  ],
   "SQF7021": [
     {
       "module": "BIOMEDICAL INFORMATICS",
@@ -188974,6 +189751,31 @@
       ]
     }
   ],
+  "SQF7023": [
+    {
+      "module": "ADVANCED DATABASE AND BIG DATA IN BIOINFORMATICS",
+      "course_id": "SQF7023",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "BLOKDISB",
+          "begin_time": "09:00",
+          "end_time": "12:00",
+          "tutor": "ASSOCIATE PROF. DR. SARINDER KAUR A/P KASHMIR SINGH"
+        }
+      ]
+    }
+  ],
   "SQF7024": [
     {
       "module": "ADVANCED COMPUTING IN BIOINFORMATICS",
@@ -188999,6 +189801,31 @@
       ]
     }
   ],
+  "SQF7025": [
+    {
+      "module": "INFORMATION SYSTEM",
+      "course_id": "SQF7025",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BLOKDISB",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "ASSOCIATE PROF. DR. SORAYYA BIBI MALEK BINTI MALEK ABD RASHID"
+        }
+      ]
+    }
+  ],
   "SQG7001": [
     {
       "module": "RESEARCH METHODOLOGY IN CROP PROTECTION",
@@ -189020,6 +189847,28 @@
           "begin_time": "14:00",
           "end_time": "17:00",
           "tutor": "ASSOCIATE PROF. DR. AMY THEN YEE HUI"
+        }
+      ]
+    },
+    {
+      "module": "RESEARCH METHODOLOGY IN CROP PROTECTION",
+      "course_id": "SQG7001",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 20,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "BTSA2ISB",
+          "begin_time": "14:00",
+          "end_time": "17:00"
         }
       ]
     }
@@ -189096,6 +189945,104 @@
       ]
     }
   ],
+  "SQG7006": [
+    {
+      "module": "TROPICAL CROP DISEASE",
+      "course_id": "SQG7006",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 20,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BTSA2ISB",
+          "begin_time": "17:00",
+          "end_time": "20:00",
+          "tutor": "DR. PURABI MAZUMDAR"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BTSA2ISB",
+          "begin_time": "17:00",
+          "end_time": "20:00",
+          "tutor": "DR. NURUL SHAMSINAH BINTI MOHD SUHAIMI"
+        }
+      ]
+    }
+  ],
+  "SQG7007": [
+    {
+      "module": "PESTICIDE MANAGEMENT AND APPLICATION",
+      "course_id": "SQG7007",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 20,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BTSA2ISB",
+          "begin_time": "17:00",
+          "end_time": "20:00",
+          "tutor": "DR. NURUL AMALINA BT MOHD ZAIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BTSA2ISB",
+          "begin_time": "17:00",
+          "end_time": "20:00"
+        }
+      ]
+    }
+  ],
+  "SQG7008": [
+    {
+      "module": "INDUSTRIAL CROPS",
+      "course_id": "SQG7008",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 20,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "BTSA2ISB",
+          "begin_time": "17:00",
+          "end_time": "20:00",
+          "tutor": "DR. NURUL AMALINA BT MOHD ZAIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "BTSA2ISB",
+          "begin_time": "17:00",
+          "end_time": "20:00",
+          "tutor": "ASSOCIATE PROF. DR. MUHAMAD SHAKIRIN BIN MISPAN"
+        }
+      ]
+    }
+  ],
   "SQG7009": [
     {
       "module": "HORTICULTURAL CROPS",
@@ -189133,6 +190080,38 @@
       "levelCode": 4,
       "occurence": "1M",
       "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "BTSA2ISB",
+          "begin_time": "17:00",
+          "end_time": "20:00",
+          "tutor": "DR. SARAH BINTI ABDUL RAZAK"
+        }
+      ]
+    }
+  ],
+  "SQG7010": [
+    {
+      "module": "TROPICAL CROP MANAGEMENT",
+      "course_id": "SQG7010",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 20,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "BTSA2ISB",
+          "begin_time": "17:00",
+          "end_time": "20:00"
+        },
         {
           "title": "lecture",
           "day": "Friday",
@@ -189211,6 +190190,39 @@
           "begin_time": "17:00",
           "end_time": "20:00",
           "tutor": "DR. MOHD ZUWAIRI BIN SAIMAN"
+        }
+      ]
+    }
+  ],
+  "SQG7013": [
+    {
+      "module": "PEST MANAGEMENT IN ORGANIC FARMING",
+      "course_id": "SQG7013",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 20,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BTSA2ISB",
+          "begin_time": "17:00",
+          "end_time": "20:00",
+          "tutor": "DR. GOPINATH VENKATRAMAN"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BTSA2ISB",
+          "begin_time": "17:00",
+          "end_time": "20:00",
+          "tutor": "ASSOCIATE PROF. DR. MUHAMAD SHAKIRIN BIN MISPAN"
         }
       ]
     }
@@ -189347,6 +190359,121 @@
       ]
     }
   ],
+  "SQH7006": [
+    {
+      "module": "WATER, AIR, SOIL AND NOISE POLLUTION CONTROL TECHNOLOGIES",
+      "course_id": "SQH7006",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 10800,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BTSA1ISB",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "ASSOCIATE PROF. DR. GHUFRAN BIN REDZWAN"
+        }
+      ]
+    }
+  ],
+  "SQH7007": [
+    {
+      "module": "CLEANER TECHNOLOGY AND SUSTAINABLE WASTE MANAGEMENT",
+      "course_id": "SQH7007",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BTSA1ISB",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "ASSOCIATE PROF. DR. FAUZIAH BINTI SHAHUL HAMID"
+        }
+      ]
+    }
+  ],
+  "SQH7008": [
+    {
+      "module": "ENVIRONMENT HEALTH AND SAFETY",
+      "course_id": "SQH7008",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "BTSA1ISB",
+          "begin_time": "18:00",
+          "end_time": "21:00"
+        }
+      ]
+    }
+  ],
+  "SQH7009": [
+    {
+      "module": "ENVIRONMENTAL IMPACT ASSESSMENT",
+      "course_id": "SQH7009",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BTSA1ISB",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "PROF. DR. NORMANIZA BINTI OSMAN"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BTSA1ISB",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "DR. POZI ANAK MILOW"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BTSA1ISB",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "ASSOCIATE PROF. DR. GHUFRAN BIN REDZWAN"
+        }
+      ]
+    }
+  ],
   "SQH7010": [
     {
       "module": "ENVIRONMENTAL MULTIMEDIA TECHNOLOGY",
@@ -189368,6 +190495,81 @@
           "begin_time": "18:00",
           "end_time": "21:00",
           "tutor": "DR. POZI ANAK MILOW"
+        }
+      ]
+    }
+  ],
+  "SQH7012": [
+    {
+      "module": "BIOTECHNOLOGY FOR ENVIRONMENTAL MANAGEMENT",
+      "course_id": "SQH7012",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BTSA1ISB",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "DR. LAU BENG FYE"
+        }
+      ]
+    }
+  ],
+  "SQH7013": [
+    {
+      "module": "SUSTAINABLE AGRICULTURE MANAGEMENT",
+      "course_id": "SQH7013",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BTSA3ISB",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "ASSOCIATE PROF. DR. ROSAZLIN BINTI ABDULLAH"
+        }
+      ]
+    }
+  ],
+  "SQH7014": [
+    {
+      "module": "PLANNING AND MANAGEMENT OF SUSTAINABLE CITIES",
+      "course_id": "SQH7014",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": null,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BTSA1ISB",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "ASSOCIATE PROF. DR. FAUZIAH BINTI SHAHUL HAMID"
         }
       ]
     }
@@ -190668,7 +191870,7 @@
         {
           "title": "lecture",
           "day": "Tuesday",
-          "room": "BSMERANTI",
+          "room": "MKMERBATU",
           "begin_time": "14:00",
           "end_time": "16:00",
           "tutor": "DR. MOHAMAD BIN HUSSIN"
@@ -191856,7 +193058,7 @@
           "day": "Monday",
           "room": "BSMERTAJAM",
           "begin_time": "10:00",
-          "end_time": "13:00",
+          "end_time": "12:00",
           "tutor": "DR. WOO WAI SHENG"
         }
       ]
@@ -201264,6 +202466,30 @@
       ]
     }
   ],
+  "TIX3006": [
+    {
+      "module": "FIGURES OF SPEECH IN WRITING",
+      "course_id": "TIX3006",
+      "credits": 3,
+      "yearPeriod": null,
+      "overallTargetStudent": 0,
+      "level": null,
+      "faculty": null,
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "1",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ONLINE",
+          "begin_time": "10:00",
+          "end_time": "13:00"
+        }
+      ]
+    }
+  ],
   "TIX3008": [
     {
       "module": "ARABIC LANGUAGE FOR DIPLOMATIC AND INTERNATIONAL RELATION",
@@ -205126,17 +206352,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBL 1",
-          "begin_time": "10:00",
-          "end_time": "12:00"
-        },
-        {
-          "title": "lecture",
           "day": "Thursday",
           "room": "ABBL 1",
           "begin_time": "14:00",
           "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBL 1",
+          "begin_time": "10:00",
+          "end_time": "12:00"
         }
       ]
     },
@@ -205242,17 +206468,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 17",
-          "begin_time": "10:00",
-          "end_time": "12:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "ABBK 17",
           "begin_time": "08:00",
           "end_time": "10:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBK 17",
+          "begin_time": "10:00",
+          "end_time": "12:00"
         }
       ]
     },
@@ -205329,17 +206555,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 17",
-          "begin_time": "14:00",
-          "end_time": "16:00"
-        },
-        {
-          "title": "lecture",
           "day": "Thursday",
           "room": "ABBK 18",
           "begin_time": "10:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBK 17",
+          "begin_time": "14:00",
+          "end_time": "16:00"
         }
       ]
     },
@@ -205387,17 +206613,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 17",
-          "begin_time": "08:00",
-          "end_time": "10:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "ABBK 16",
           "begin_time": "10:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBK 17",
+          "begin_time": "08:00",
+          "end_time": "10:00"
         }
       ]
     },
@@ -205594,17 +206820,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 26",
-          "begin_time": "10:00",
-          "end_time": "12:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "ABBS 2",
           "begin_time": "12:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBK 26",
+          "begin_time": "10:00",
+          "end_time": "12:00"
         }
       ]
     },
@@ -205623,15 +206849,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 22",
+          "day": "Thursday",
+          "room": "ABBL 2",
           "begin_time": "08:00",
           "end_time": "10:00"
         },
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBL 2",
+          "day": "Wednesday",
+          "room": "ABBK 22",
           "begin_time": "08:00",
           "end_time": "10:00"
         }
@@ -205741,14 +206967,14 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "ABBK 27",
           "begin_time": "10:00",
           "end_time": "12:00"
         },
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "ABBK 27",
           "begin_time": "10:00",
           "end_time": "12:00"
@@ -205801,17 +207027,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBL 1",
-          "begin_time": "14:00",
-          "end_time": "16:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "ABBL 1",
           "begin_time": "15:00",
           "end_time": "17:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBL 1",
+          "begin_time": "14:00",
+          "end_time": "16:00"
         }
       ]
     },
@@ -205859,17 +207085,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 18",
-          "begin_time": "10:00",
-          "end_time": "12:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "ABBK 26",
           "begin_time": "14:00",
           "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBK 18",
+          "begin_time": "10:00",
+          "end_time": "12:00"
         }
       ]
     },
@@ -205888,15 +207114,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 18",
+          "day": "Monday",
+          "room": "ABBK 26",
           "begin_time": "12:00",
           "end_time": "14:00"
         },
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBK 26",
+          "day": "Wednesday",
+          "room": "ABBK 18",
           "begin_time": "12:00",
           "end_time": "14:00"
         }
@@ -205917,17 +207143,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 23",
-          "begin_time": "14:00",
-          "end_time": "16:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "ABBK 23",
           "begin_time": "10:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBK 23",
+          "begin_time": "14:00",
+          "end_time": "16:00"
         }
       ]
     },
@@ -205946,15 +207172,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBS 2",
+          "day": "Monday",
+          "room": "GAUDI JHB",
           "begin_time": "12:00",
           "end_time": "14:00"
         },
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "GAUDI JHB",
+          "day": "Wednesday",
+          "room": "ABBS 2",
           "begin_time": "12:00",
           "end_time": "14:00"
         }
@@ -205975,17 +207201,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 18",
-          "begin_time": "14:00",
-          "end_time": "16:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "ABBK 18",
           "begin_time": "08:00",
           "end_time": "10:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBK 18",
+          "begin_time": "14:00",
+          "end_time": "16:00"
         }
       ]
     },
@@ -206062,17 +207288,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBL 4",
-          "begin_time": "12:00",
-          "end_time": "14:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "ABBL 1",
           "begin_time": "10:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBL 4",
+          "begin_time": "12:00",
+          "end_time": "14:00"
         }
       ]
     },
@@ -206318,17 +207544,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBS 2",
-          "begin_time": "14:00",
-          "end_time": "15:00"
-        },
-        {
-          "title": "lecture",
           "day": "Thursday",
           "room": "ABBS 2",
           "begin_time": "12:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBS 2",
+          "begin_time": "14:00",
+          "end_time": "15:00"
         }
       ]
     },
@@ -206347,16 +207573,16 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "ABBK 17",
-          "begin_time": "13:00",
+          "begin_time": "12:00",
           "end_time": "14:00"
         },
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "ABBK 17",
-          "begin_time": "12:00",
+          "begin_time": "13:00",
           "end_time": "14:00"
         }
       ]
@@ -206376,17 +207602,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 26",
-          "begin_time": "12:00",
-          "end_time": "14:00"
-        },
-        {
-          "title": "lecture",
           "day": "Thursday",
           "room": "ABBK 18",
           "begin_time": "17:00",
           "end_time": "18:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBK 26",
+          "begin_time": "12:00",
+          "end_time": "14:00"
         }
       ]
     },
@@ -206434,17 +207660,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBL 2",
-          "begin_time": "14:00",
-          "end_time": "15:00"
-        },
-        {
-          "title": "lecture",
           "day": "Thursday",
           "room": "ABBL 4",
           "begin_time": "14:00",
           "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBL 2",
+          "begin_time": "14:00",
+          "end_time": "15:00"
         }
       ]
     }
@@ -206552,15 +207778,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 20",
+          "day": "Monday",
+          "room": "ABBK 19",
           "begin_time": "12:00",
           "end_time": "14:00"
         },
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBK 19",
+          "day": "Wednesday",
+          "room": "ABBK 20",
           "begin_time": "12:00",
           "end_time": "14:00"
         }
@@ -206639,15 +207865,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 23",
+          "day": "Monday",
+          "room": "ABBK 24",
           "begin_time": "10:00",
           "end_time": "12:00"
         },
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBK 24",
+          "day": "Wednesday",
+          "room": "ABBK 23",
           "begin_time": "10:00",
           "end_time": "12:00"
         }
@@ -206670,17 +207896,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 26",
-          "begin_time": "14:00",
-          "end_time": "16:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "ABAUDI",
           "begin_time": "16:00",
           "end_time": "18:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBK 26",
+          "begin_time": "14:00",
+          "end_time": "16:00"
         }
       ]
     },
@@ -206728,17 +207954,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 27",
-          "begin_time": "12:00",
-          "end_time": "14:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "ABBK 27",
           "begin_time": "14:00",
           "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBK 27",
+          "begin_time": "12:00",
+          "end_time": "14:00"
         }
       ]
     },
@@ -206846,15 +208072,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 22",
+          "day": "Monday",
+          "room": "ABBL 2",
           "begin_time": "10:00",
           "end_time": "12:00"
         },
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBL 2",
+          "day": "Wednesday",
+          "room": "ABBK 22",
           "begin_time": "10:00",
           "end_time": "12:00"
         }
@@ -206904,15 +208130,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 20",
+          "day": "Monday",
+          "room": "ABBK 19",
           "begin_time": "10:00",
           "end_time": "12:00"
         },
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBK 19",
+          "day": "Wednesday",
+          "room": "ABBK 20",
           "begin_time": "10:00",
           "end_time": "12:00"
         }
@@ -206933,17 +208159,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 18",
-          "begin_time": "08:00",
-          "end_time": "10:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "ABBK 18",
           "begin_time": "12:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBK 18",
+          "begin_time": "08:00",
+          "end_time": "10:00"
         }
       ]
     },
@@ -207020,15 +208246,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 22",
+          "day": "Monday",
+          "room": "ABBL 2",
           "begin_time": "12:00",
           "end_time": "14:00"
         },
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBL 2",
+          "day": "Wednesday",
+          "room": "ABBK 22",
           "begin_time": "12:00",
           "end_time": "14:00"
         }
@@ -207049,15 +208275,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBL 4",
+          "day": "Monday",
+          "room": "ABBL 2",
           "begin_time": "14:00",
           "end_time": "16:00"
         },
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBL 2",
+          "day": "Wednesday",
+          "room": "ABBL 4",
           "begin_time": "14:00",
           "end_time": "16:00"
         }
@@ -207109,14 +208335,14 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "ABBK 16",
           "begin_time": "08:00",
           "end_time": "10:00"
         },
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "ABBK 16",
           "begin_time": "08:00",
           "end_time": "10:00"
@@ -207169,17 +208395,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBL 2",
-          "begin_time": "10:00",
-          "end_time": "12:00"
-        },
-        {
-          "title": "lecture",
           "day": "Thursday",
           "room": "ABBL 4",
           "begin_time": "12:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBL 2",
+          "begin_time": "10:00",
+          "end_time": "12:00"
         }
       ]
     },
@@ -207198,17 +208424,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBL 2",
-          "begin_time": "12:00",
-          "end_time": "14:00"
-        },
-        {
-          "title": "lecture",
           "day": "Thursday",
           "room": "ABBL 4",
           "begin_time": "10:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBL 2",
+          "begin_time": "12:00",
+          "end_time": "14:00"
         }
       ]
     }
