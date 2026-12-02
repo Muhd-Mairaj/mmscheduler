@@ -48065,14 +48065,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "STSBT4",
-          "begin_time": "09:00",
-          "end_time": "18:00",
-          "tutor": "MADAM ATI ROSEMARY BINTI MOHD ARIFFIN"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "STSBT4",
           "begin_time": "09:00",
@@ -48085,14 +48077,6 @@
           "room": "STSBT4",
           "begin_time": "09:00",
           "end_time": "17:00",
-          "tutor": "MADAM ATI ROSEMARY BINTI MOHD ARIFFIN"
-        },
-        {
-          "title": "tutorial",
-          "day": "Wednesday",
-          "room": "STSBT4",
-          "begin_time": "18:00",
-          "end_time": "19:00",
           "tutor": "MADAM ATI ROSEMARY BINTI MOHD ARIFFIN"
         },
         {
@@ -123307,6 +123291,657 @@
       ]
     }
   ],
+  "MIC2022": [
+    {
+      "module": "CANCER BIOLOGY",
+      "course_id": "MIC2022",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF MEDICINE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "seminar",
+          "day": "Wednesday",
+          "room": "MAKBIOMED",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. THAMIL SELVEE A/P RAMASAMY"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ONLINE",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. CHAI HWA CHIA"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ONLINE",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. KAMARIAH BINTI IBRAHIM"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "LT2",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. KAMARIAH BINTI IBRAHIM"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "LT2",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. CHAI HWA CHIA"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "LT2",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. THAMIL SELVEE A/P RAMASAMY"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "LT2",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "ASSOCIATE PROF. DR. CHEN YENG"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "LT2",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "ASSOCIATE PROF. DR. SUZITA BINTI MOHD NOOR"
+        },
+        {
+          "title": "tutorial",
+          "day": "Wednesday",
+          "room": "LT2",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. CHAI HWA CHIA"
+        },
+        {
+          "title": "tutorial",
+          "day": "Wednesday",
+          "room": "MAKBIOMED",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. CHAI HWA CHIA"
+        },
+        {
+          "title": "practical",
+          "day": "Wednesday",
+          "room": "ONLINE",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. CHAI HWA CHIA"
+        },
+        {
+          "title": "practical",
+          "day": "Wednesday",
+          "room": "MAKBIOMED",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. CHAI HWA CHIA"
+        }
+      ]
+    }
+  ],
+  "MIC2023": [
+    {
+      "module": "BLOOD TRANSFUSION TECHNOLOGY",
+      "course_id": "MIC2023",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF MEDICINE",
+      "continuousAssessmentWeightage": "70~30",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ONLINE",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "DR. KAMARIAH BINTI IBRAHIM"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ONLINE",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. KAMARIAH BINTI IBRAHIM"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ONLINE",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "DR. NUR AIN BINTI SALEHEN"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "LT1",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "DR. KAMARIAH BINTI IBRAHIM"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "MAKBIOMED",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. KAMARIAH BINTI IBRAHIM"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "LT1",
+          "begin_time": "11:00",
+          "end_time": "12:00",
+          "tutor": "DR. KAMARIAH BINTI IBRAHIM"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "LT1",
+          "begin_time": "12:00",
+          "end_time": "13:00",
+          "tutor": "DR. KAMARIAH BINTI IBRAHIM"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "MAKBIOMED",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. NUR AIN BINTI SALEHEN"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "LT1",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "DR. CHRISTINA LEE LAI LING"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "MAKBIOMED",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. CHRISTINA LEE LAI LING"
+        },
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "LT1",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "DR. KAMARIAH BINTI IBRAHIM"
+        },
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "ONLINE",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "DR. KAMARIAH BINTI IBRAHIM"
+        }
+      ]
+    }
+  ],
+  "MIC2024": [
+    {
+      "module": "PRINCIPLES OF BIOMEDICAL IMAGING",
+      "course_id": "MIC2024",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF MEDICINE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "ASSOCIATE PROF. DR. ANWAR BIN NORAZIT"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "LT2",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "DR. TAN SIK LOO"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "LT2",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "ASSOCIATE PROF. DR. ANWAR BIN NORAZIT"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "LT2",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "DR. AZLAN BIN CHE AHMAD"
+        },
+        {
+          "title": "practical",
+          "day": "Wednesday",
+          "room": "ONLINE",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "ASSOCIATE PROF. DR. ANWAR BIN NORAZIT"
+        },
+        {
+          "title": "practical",
+          "day": "Monday",
+          "room": "LT2",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "ASSOCIATE PROF. DR. ANWAR BIN NORAZIT"
+        },
+        {
+          "title": "practical",
+          "day": "Wednesday",
+          "room": "LT2",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "ASSOCIATE PROF. DR. ANWAR BIN NORAZIT"
+        },
+        {
+          "title": "practical",
+          "day": "Wednesday",
+          "room": "LT2",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "DR. TAN SIK LOO"
+        },
+        {
+          "title": "practical",
+          "day": "Wednesday",
+          "room": "LT2",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "DR. AZLAN BIN CHE AHMAD"
+        }
+      ]
+    }
+  ],
+  "MIC2026": [
+    {
+      "module": "DIAGNOSTIC PARASITOLOGY AND ENTOMOLOGY",
+      "course_id": "MIC2026",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF MEDICINE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "DR. TAN TIONG KAI"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "10:00",
+          "end_time": "11:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "SROOM2BMED",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. TAN TIONG KAI"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "DR. ARUTCHELVAN A/L RAJAMANIKAM"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. TAN TIONG KAI"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "ONLINE",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. TAN TIONG KAI"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "DR. ARUTCHELVAN A/L RAJAMANIKAM"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. ARUTCHELVAN A/L RAJAMANIKAM"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "DR. KARSHINI A/P JEYA PIRATHABA"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. KARSHINI A/P JEYA PIRATHABA"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "DR. LAI MENG YEE"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "PROF. DR. LAU YEE LING"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "DR. CHEONG FEI WEN"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. CHEONG FEI WEN"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "PROF. HESHAM MAHYOUB SARHAN AL-MEKHLAFI"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "PROF. HESHAM MAHYOUB SARHAN AL-MEKHLAFI"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "DR. AIDA SYAFINAZ BINTI MOKHTAR"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. WAHIB MOHAMMED MOHSEN ATROOSH"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "DR. LEE WENN CHYAU"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. LEE WENN CHYAU"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "PROF. HESHAM MAHYOUB SARHAN AL-MEKHLAFI"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. WAHIB MOHAMMED MOHSEN ATROOSH"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "DR. JUNAID OLAWALE QUAZIM"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. JUNAID OLAWALE QUAZIM"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "DR. LEE WENN CHYAU"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. LEE WENN CHYAU"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "ONLINE",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. CHEONG FEI WEN"
+        },
+        {
+          "title": "tutorial",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "DR. ARUTCHELVAN A/L RAJAMANIKAM"
+        },
+        {
+          "title": "tutorial",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "DR. WAHIB MOHAMMED MOHSEN ATROOSH"
+        },
+        {
+          "title": "tutorial",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. JUNAID OLAWALE QUAZIM"
+        },
+        {
+          "title": "practical",
+          "day": "Tuesday",
+          "room": "SROOM2BMED",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. TAN TIONG KAI"
+        },
+        {
+          "title": "practical",
+          "day": "Tuesday",
+          "room": "SROOM2BMED",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. KARSHINI A/P JEYA PIRATHABA"
+        },
+        {
+          "title": "practical",
+          "day": "Tuesday",
+          "room": "SROOM2BMED",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "PROF. DR. LAU YEE LING"
+        },
+        {
+          "title": "practical",
+          "day": "Tuesday",
+          "room": "SROOM2BMED",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. CHEONG FEI WEN"
+        },
+        {
+          "title": "practical",
+          "day": "Tuesday",
+          "room": "ONLINE",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "PROF. DR. LAU YEE LING"
+        },
+        {
+          "title": "practical",
+          "day": "Tuesday",
+          "room": "SROOM2BMED",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. LAI MENG YEE"
+        },
+        {
+          "title": "practical",
+          "day": "Tuesday",
+          "room": "SROOM2BMED",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. AIDA SYAFINAZ BINTI MOKHTAR"
+        },
+        {
+          "title": "practical",
+          "day": "Tuesday",
+          "room": "MD2",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. WAHIB MOHAMMED MOHSEN ATROOSH"
+        },
+        {
+          "title": "practical",
+          "day": "Tuesday",
+          "room": "MD2",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. CHEONG FEI WEN"
+        },
+        {
+          "title": "practical",
+          "day": "Tuesday",
+          "room": "ONLINE",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. LEE WENN CHYAU"
+        }
+      ]
+    }
+  ],
   "MIC2027": [
     {
       "module": "HUMAN PATHOLOGY",
@@ -126608,15 +127243,15 @@
           "day": "Wednesday",
           "room": "DK8",
           "begin_time": "18:00",
-          "end_time": "21:00"
+          "end_time": "21:00",
+          "tutor": "ASSOCIATE PROF. DR. NIK DALIANA BINTI NIK FARID"
         },
         {
           "title": "lecture",
           "day": "Wednesday",
           "room": "DK8",
           "begin_time": "18:00",
-          "end_time": "21:00",
-          "tutor": "ASSOCIATE PROF. DR. NIK DALIANA BINTI NIK FARID"
+          "end_time": "21:00"
         }
       ]
     }
@@ -189321,6 +189956,29 @@
           "tutor": "DR. MAISARAH BINTI HASBULLAH"
         }
       ]
+    },
+    {
+      "module": "PHILOSOPHY OF SCIENCE",
+      "course_id": "SQE7020",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 200,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "DK4",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. MOHD ZUFRI BIN MAMAT"
+        }
+      ]
     }
   ],
   "SQE7021": [
@@ -189348,6 +190006,31 @@
       ]
     }
   ],
+  "SQE7022": [
+    {
+      "module": "EVIDENCE BASED POLICY MAKING",
+      "course_id": "SQE7022",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 100,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "DK4",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. MUHAMMAD AIDIL BIN ROSLAN"
+        }
+      ]
+    }
+  ],
   "SQE7023": [
     {
       "module": "INNOVATION STRATEGY AND ENTREPRENEURSHIP",
@@ -189368,6 +190051,29 @@
           "room": "DKCEMPAKAKDK",
           "begin_time": "11:00",
           "end_time": "14:00",
+          "tutor": "ASSOCIATE PROF. DR. NG BOON KWEE"
+        }
+      ]
+    },
+    {
+      "module": "INNOVATION STRATEGY AND ENTREPRENEURSHIP",
+      "course_id": "SQE7023",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 100,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "DKVANDAKDK",
+          "begin_time": "18:00",
+          "end_time": "21:00",
           "tutor": "ASSOCIATE PROF. DR. NG BOON KWEE"
         }
       ]
@@ -189421,6 +190127,31 @@
       ]
     }
   ],
+  "SQE7025": [
+    {
+      "module": "BIOETHICS AND SOCIETY",
+      "course_id": "SQE7025",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 100,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "DKMELATIKDK",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "DR. MOHD SALIM BIN MOHAMED"
+        }
+      ]
+    }
+  ],
   "SQE7026": [
     {
       "module": "SCIENCE, TECHNOLOGY AND MODERNISATION",
@@ -189442,6 +190173,31 @@
           "begin_time": "18:00",
           "end_time": "21:00",
           "tutor": "DR. MOHD ZUFRI BIN MAMAT"
+        }
+      ]
+    }
+  ],
+  "SQE7027": [
+    {
+      "module": "CRITICAL THINKING FOR SUSTAINABILITY",
+      "course_id": "SQE7027",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 100,
+      "level": "MASTER",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "DK4",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. NOR AISHAH BINTI ABDULLAH"
         }
       ]
     }
@@ -207631,17 +208387,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 17",
-          "begin_time": "16:00",
-          "end_time": "17:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBK 17",
           "begin_time": "14:00",
           "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBK 17",
+          "begin_time": "16:00",
+          "end_time": "17:00"
         }
       ]
     },
@@ -207925,17 +208681,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 26",
-          "begin_time": "16:00",
-          "end_time": "18:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "ABAUDI",
           "begin_time": "12:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBK 26",
+          "begin_time": "16:00",
+          "end_time": "18:00"
         }
       ]
     },
@@ -208364,17 +209120,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBS 2",
-          "begin_time": "15:00",
-          "end_time": "17:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "ABBK 17",
           "begin_time": "10:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBS 2",
+          "begin_time": "15:00",
+          "end_time": "17:00"
         }
       ]
     }
