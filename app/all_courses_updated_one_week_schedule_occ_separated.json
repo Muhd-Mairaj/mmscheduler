@@ -48216,23 +48216,7 @@
           "day": "Thursday",
           "room": "SKARYAWAN",
           "begin_time": "14:00",
-          "end_time": "17:00",
-          "tutor": "MADAM ATI ROSEMARY BINTI MOHD ARIFFIN"
-        },
-        {
-          "title": "lecture",
-          "day": "Thursday",
-          "room": "SKARYAWAN",
-          "begin_time": "14:00",
           "end_time": "16:00",
-          "tutor": "MADAM ATI ROSEMARY BINTI MOHD ARIFFIN"
-        },
-        {
-          "title": "tutorial",
-          "day": "Thursday",
-          "room": "SKARYAWAN",
-          "begin_time": "17:00",
-          "end_time": "18:00",
           "tutor": "MADAM ATI ROSEMARY BINTI MOHD ARIFFIN"
         },
         {
@@ -197680,8 +197664,7 @@
           "day": "Tuesday",
           "room": "MKSAC",
           "begin_time": "10:00",
-          "end_time": "12:00",
-          "tutor": "MADAM NURFATIN SYAHIDA BINTI MUHAMMAD"
+          "end_time": "12:00"
         }
       ]
     }
@@ -197804,7 +197787,7 @@
           "room": "BSSEPANGGIL",
           "begin_time": "10:00",
           "end_time": "13:00",
-          "tutor": "MADAM NURFATIN SYAHIDA BINTI MUHAMMAD"
+          "tutor": "DR. YAP LENG LEE"
         }
       ]
     },
@@ -197850,8 +197833,7 @@
           "day": "Wednesday",
           "room": "BSSELASIH",
           "begin_time": "14:00",
-          "end_time": "16:00",
-          "tutor": "MADAM NURFATIN SYAHIDA BINTI MUHAMMAD"
+          "end_time": "16:00"
         }
       ]
     }
@@ -207453,17 +207435,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 17",
-          "begin_time": "16:00",
-          "end_time": "18:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "ABBK 17",
           "begin_time": "14:00",
           "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBK 17",
+          "begin_time": "16:00",
+          "end_time": "18:00"
         }
       ]
     },
@@ -208500,17 +208482,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBS 2",
-          "begin_time": "16:00",
-          "end_time": "17:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBK 18",
           "begin_time": "10:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBS 2",
+          "begin_time": "16:00",
+          "end_time": "17:00"
         }
       ]
     },
@@ -208645,17 +208627,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 18",
-          "begin_time": "17:00",
-          "end_time": "18:00"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "ABBK 26",
           "begin_time": "12:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBK 18",
+          "begin_time": "17:00",
+          "end_time": "18:00"
         }
       ]
     },
@@ -209026,15 +209008,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBL 2",
+          "day": "Tuesday",
+          "room": "ABBL 4",
           "begin_time": "16:00",
           "end_time": "18:00"
         },
         {
           "title": "lecture",
-          "day": "Tuesday",
-          "room": "ABBL 4",
+          "day": "Thursday",
+          "room": "ABBL 2",
           "begin_time": "16:00",
           "end_time": "18:00"
         }
