@@ -48148,25 +48148,9 @@
         {
           "title": "lecture",
           "day": "Thursday",
-          "room": "STSBT4",
-          "begin_time": "10:00",
-          "end_time": "12:00",
-          "tutor": "ASSOCIATE PROF. AR ZURAINA LEILY AWALUDDIN"
-        },
-        {
-          "title": "lecture",
-          "day": "Thursday",
           "room": "STSBT5",
           "begin_time": "10:00",
           "end_time": "12:00",
-          "tutor": "ASSOCIATE PROF. AR ZURAINA LEILY AWALUDDIN"
-        },
-        {
-          "title": "tutorial",
-          "day": "Thursday",
-          "room": "STSBT4",
-          "begin_time": "12:00",
-          "end_time": "13:00",
           "tutor": "ASSOCIATE PROF. AR ZURAINA LEILY AWALUDDIN"
         },
         {
@@ -123606,6 +123590,133 @@
       ]
     }
   ],
+  "MIC2025": [
+    {
+      "module": "BIOINFORMATICS FOR BIOMEDICAL SCIENCE",
+      "course_id": "MIC2025",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF MEDICINE",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "11:00",
+          "end_time": "12:00",
+          "tutor": "DR. FARAHANIZA BINTI SUPANDI"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "DR. KAMARIAH BINTI IBRAHIM"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "DR. M VIJAYAN A/L MANICKAM ACHARI"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "11:00",
+          "end_time": "13:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "DR. KAMARIAH BINTI IBRAHIM"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "11:00",
+          "end_time": "12:00",
+          "tutor": "DR. FARAHANIZA BINTI SUPANDI"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "DR. WAN IZLINA BINTI WAN IBRAHIM"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SROOM2BMED",
+          "begin_time": "11:00",
+          "end_time": "12:00",
+          "tutor": "DR. M VIJAYAN A/L MANICKAM ACHARI"
+        },
+        {
+          "title": "practical",
+          "day": "Wednesday",
+          "room": "ONLINE",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "DR. FARAHANIZA BINTI SUPANDI"
+        },
+        {
+          "title": "practical",
+          "day": "Wednesday",
+          "room": "ONLINE",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "DR. KAMARIAH BINTI IBRAHIM"
+        },
+        {
+          "title": "practical",
+          "day": "Wednesday",
+          "room": "SROOM2BMED",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "DR. M VIJAYAN A/L MANICKAM ACHARI"
+        },
+        {
+          "title": "practical",
+          "day": "Wednesday",
+          "room": "SROOM2BMED",
+          "begin_time": "10:00",
+          "end_time": "13:00"
+        },
+        {
+          "title": "practical",
+          "day": "Wednesday",
+          "room": "SROOM2BMED",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "DR. KAMARIAH BINTI IBRAHIM"
+        },
+        {
+          "title": "practical",
+          "day": "Wednesday",
+          "room": "SROOM2BMED",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "DR. FARAHANIZA BINTI SUPANDI"
+        }
+      ]
+    }
+  ],
   "MIC2026": [
     {
       "module": "DIAGNOSTIC PARASITOLOGY AND ENTOMOLOGY",
@@ -126070,6 +126181,61 @@
       "continuousAssessmentWeightage": "40~60",
       "examDuration": 10800,
       "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SEMROOM2",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "DR. THALWATHTHE GEDARA NADEEKA SHAYAMALIE GUNARATHNE"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "SEMROOM2",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. THALWATHTHE GEDARA NADEEKA SHAYAMALIE GUNARATHNE"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "SEMROOM2",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "DR. THALWATHTHE GEDARA NADEEKA SHAYAMALIE GUNARATHNE"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "SEMROOM2",
+          "begin_time": "15:00",
+          "end_time": "17:00",
+          "tutor": "DR. THALWATHTHE GEDARA NADEEKA SHAYAMALIE GUNARATHNE"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "SEMROOM2",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. THALWATHTHE GEDARA NADEEKA SHAYAMALIE GUNARATHNE"
+        }
+      ]
+    },
+    {
+      "module": "ORTHOPAEDIC, OPHTHALMOLOGY, OTORHINOLARYNGOLOGY AND GERONTOLOGY NURSING",
+      "course_id": "MID3023",
+      "credits": 4,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF MEDICINE",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 10800,
+      "levelCode": 3,
       "occurence": "002",
       "activities": [
         {
@@ -126110,6 +126276,150 @@
           "room": "SEMROOM2",
           "begin_time": "08:00",
           "end_time": "10:00",
+          "tutor": "DR. THALWATHTHE GEDARA NADEEKA SHAYAMALIE GUNARATHNE"
+        }
+      ]
+    }
+  ],
+  "MID4009": [
+    {
+      "module": "ETHICS, LAW AND PROFESSIONALISM IN NURSING",
+      "course_id": "MID4009",
+      "credits": 4,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF MEDICINE",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 10800,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "DK7",
+          "begin_time": "08:00",
+          "end_time": "11:00",
+          "tutor": "DR. THALWATHTHE GEDARA NADEEKA SHAYAMALIE GUNARATHNE"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "DK7",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "DR. THALWATHTHE GEDARA NADEEKA SHAYAMALIE GUNARATHNE"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "DK7",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. THALWATHTHE GEDARA NADEEKA SHAYAMALIE GUNARATHNE"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "DK7",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. THALWATHTHE GEDARA NADEEKA SHAYAMALIE GUNARATHNE"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "DK7",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. THALWATHTHE GEDARA NADEEKA SHAYAMALIE GUNARATHNE"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "DK7",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "DR. THALWATHTHE GEDARA NADEEKA SHAYAMALIE GUNARATHNE"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "DK7",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. THALWATHTHE GEDARA NADEEKA SHAYAMALIE GUNARATHNE"
+        }
+      ]
+    },
+    {
+      "module": "ETHICS, LAW AND PROFESSIONALISM IN NURSING",
+      "course_id": "MID4009",
+      "credits": 4,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF MEDICINE",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 10800,
+      "levelCode": 3,
+      "occurence": "002",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "DK7",
+          "begin_time": "08:00",
+          "end_time": "11:00",
+          "tutor": "DR. THALWATHTHE GEDARA NADEEKA SHAYAMALIE GUNARATHNE"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "DK7",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "DR. THALWATHTHE GEDARA NADEEKA SHAYAMALIE GUNARATHNE"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "DK7",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. THALWATHTHE GEDARA NADEEKA SHAYAMALIE GUNARATHNE"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "DK7",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. THALWATHTHE GEDARA NADEEKA SHAYAMALIE GUNARATHNE"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "DK7",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. THALWATHTHE GEDARA NADEEKA SHAYAMALIE GUNARATHNE"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "DK7",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "DR. THALWATHTHE GEDARA NADEEKA SHAYAMALIE GUNARATHNE"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "DK7",
+          "begin_time": "14:00",
+          "end_time": "17:00",
           "tutor": "DR. THALWATHTHE GEDARA NADEEKA SHAYAMALIE GUNARATHNE"
         }
       ]
@@ -171256,29 +171566,6 @@
       "continuousAssessmentWeightage": "100~0",
       "examDuration": null,
       "levelCode": 3,
-      "occurence": "P1",
-      "activities": [
-        {
-          "title": "lab",
-          "day": "Friday",
-          "room": "DKGEOLOGI",
-          "begin_time": "13:00",
-          "end_time": "15:00",
-          "tutor": "PROF. DR. AZMAN BIN ABD GHANI"
-        }
-      ]
-    },
-    {
-      "module": "GEOLOGY RESEARCH PROJECT",
-      "course_id": "SII3010",
-      "credits": 8,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 60,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF SCIENCE",
-      "continuousAssessmentWeightage": "100~0",
-      "examDuration": null,
-      "levelCode": 3,
       "occurence": "P2",
       "activities": [
         {
@@ -174036,8 +174323,8 @@
           "title": "lecture",
           "day": "Wednesday",
           "room": "BTSA1ISB",
-          "begin_time": "15:00",
-          "end_time": "16:00",
+          "begin_time": "08:00",
+          "end_time": "09:00",
           "tutor": "ASSOCIATE PROF. DR. YUSMIN BINTI MOHD YUSUF"
         },
         {
@@ -174059,8 +174346,8 @@
           "title": "lecture",
           "day": "Wednesday",
           "room": "BTSA1ISB",
-          "begin_time": "15:00",
-          "end_time": "16:00"
+          "begin_time": "08:00",
+          "end_time": "09:00"
         },
         {
           "title": "lecture",
@@ -180702,7 +180989,7 @@
         {
           "title": "lecture",
           "day": "Tuesday",
-          "room": "IBS30",
+          "room": "IBS3",
           "begin_time": "14:00",
           "end_time": "15:00",
           "tutor": "DR. RAIHAN BINTI ISMIL"
@@ -180710,9 +180997,9 @@
         {
           "title": "lecture",
           "day": "Thursday",
-          "room": "IBS30",
-          "begin_time": "17:00",
-          "end_time": "19:00",
+          "room": "IBS3",
+          "begin_time": "11:00",
+          "end_time": "13:00",
           "tutor": "DR. RAIHAN BINTI ISMIL"
         }
       ]
@@ -207079,17 +207366,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBL 1",
-          "begin_time": "12:00",
-          "end_time": "14:00"
-        },
-        {
-          "title": "lecture",
           "day": "Friday",
           "room": "ABBL 1",
           "begin_time": "22:00",
           "end_time": "00:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBL 1",
+          "begin_time": "12:00",
+          "end_time": "14:00"
         }
       ]
     },
@@ -207108,17 +207395,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBL 1",
-          "begin_time": "14:00",
-          "end_time": "16:00"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "ABBL 1",
           "begin_time": "10:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBL 1",
+          "begin_time": "14:00",
+          "end_time": "16:00"
         }
       ]
     },
@@ -207137,17 +207424,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 17",
-          "begin_time": "14:00",
-          "end_time": "16:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "ABBK 17",
           "begin_time": "16:00",
           "end_time": "18:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBK 17",
+          "begin_time": "14:00",
+          "end_time": "16:00"
         }
       ]
     },
@@ -207195,15 +207482,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 21",
+          "day": "Monday",
+          "room": "ABBK 22",
           "begin_time": "12:00",
           "end_time": "14:00"
         },
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABBK 22",
+          "day": "Thursday",
+          "room": "ABBK 21",
           "begin_time": "12:00",
           "end_time": "14:00"
         }
@@ -207253,14 +207540,14 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
+          "day": "Tuesday",
           "room": "ABBK 17",
           "begin_time": "08:00",
           "end_time": "10:00"
         },
         {
           "title": "lecture",
-          "day": "Tuesday",
+          "day": "Thursday",
           "room": "ABBK 17",
           "begin_time": "08:00",
           "end_time": "10:00"
@@ -207282,17 +207569,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 17",
-          "begin_time": "12:00",
-          "end_time": "14:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBK 17",
           "begin_time": "10:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBK 17",
+          "begin_time": "12:00",
+          "end_time": "14:00"
         }
       ]
     },
@@ -207311,17 +207598,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 18",
-          "begin_time": "10:00",
-          "end_time": "12:00"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "ABBK 17",
           "begin_time": "14:00",
           "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBK 18",
+          "begin_time": "10:00",
+          "end_time": "12:00"
         }
       ]
     },
@@ -207398,17 +207685,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 17",
-          "begin_time": "10:00",
-          "end_time": "12:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBK 17",
           "begin_time": "12:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBK 17",
+          "begin_time": "10:00",
+          "end_time": "12:00"
         }
       ]
     },
@@ -207487,15 +207774,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABAUDI",
+          "day": "Tuesday",
+          "room": "ABBK 18",
           "begin_time": "14:00",
           "end_time": "16:00"
         },
         {
           "title": "lecture",
-          "day": "Tuesday",
-          "room": "ABBK 18",
+          "day": "Thursday",
+          "room": "ABAUDI",
           "begin_time": "14:00",
           "end_time": "16:00"
         }
@@ -207516,15 +207803,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABAUDI",
+          "day": "Tuesday",
+          "room": "ABBK 18",
           "begin_time": "12:00",
           "end_time": "14:00"
         },
         {
           "title": "lecture",
-          "day": "Tuesday",
-          "room": "ABBK 18",
+          "day": "Thursday",
+          "room": "ABAUDI",
           "begin_time": "12:00",
           "end_time": "14:00"
         }
@@ -207605,15 +207892,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBL 2",
+          "day": "Wednesday",
+          "room": "ABBK 22",
           "begin_time": "08:00",
           "end_time": "10:00"
         },
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 22",
+          "day": "Thursday",
+          "room": "ABBL 2",
           "begin_time": "08:00",
           "end_time": "10:00"
         }
@@ -207634,17 +207921,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 27",
-          "begin_time": "12:00",
-          "end_time": "14:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBK 22",
           "begin_time": "08:00",
           "end_time": "10:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBK 27",
+          "begin_time": "12:00",
+          "end_time": "14:00"
         }
       ]
     },
@@ -207663,15 +207950,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBL 2",
+          "day": "Tuesday",
+          "room": "ABBK 22",
           "begin_time": "10:00",
           "end_time": "12:00"
         },
         {
           "title": "lecture",
-          "day": "Tuesday",
-          "room": "ABBK 22",
+          "day": "Thursday",
+          "room": "ABBL 2",
           "begin_time": "10:00",
           "end_time": "12:00"
         }
@@ -207694,17 +207981,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 22",
-          "begin_time": "14:00",
-          "end_time": "16:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBK 22",
           "begin_time": "12:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBK 22",
+          "begin_time": "14:00",
+          "end_time": "16:00"
         }
       ]
     },
@@ -207752,17 +208039,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 19",
-          "begin_time": "12:00",
-          "end_time": "14:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBK 19",
           "begin_time": "14:00",
           "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBK 19",
+          "begin_time": "12:00",
+          "end_time": "14:00"
         }
       ]
     }
@@ -207812,15 +208099,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBL 2",
+          "day": "Tuesday",
+          "room": "ABBL 4",
           "begin_time": "12:00",
           "end_time": "14:00"
         },
         {
           "title": "lecture",
-          "day": "Tuesday",
-          "room": "ABBL 4",
+          "day": "Thursday",
+          "room": "ABBL 2",
           "begin_time": "12:00",
           "end_time": "14:00"
         }
@@ -207986,15 +208273,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 18",
+          "day": "Tuesday",
+          "room": "ABBS 2",
           "begin_time": "14:00",
           "end_time": "16:00"
         },
         {
           "title": "lecture",
-          "day": "Tuesday",
-          "room": "ABBS 2",
+          "day": "Thursday",
+          "room": "ABBK 18",
           "begin_time": "14:00",
           "end_time": "16:00"
         }
@@ -208015,15 +208302,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 18",
+          "day": "Tuesday",
+          "room": "ABBS 2",
           "begin_time": "12:00",
           "end_time": "14:00"
         },
         {
           "title": "lecture",
-          "day": "Tuesday",
-          "room": "ABBS 2",
+          "day": "Thursday",
+          "room": "ABBK 18",
           "begin_time": "12:00",
           "end_time": "14:00"
         }
@@ -208073,14 +208360,14 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
+          "day": "Tuesday",
           "room": "ABBK 16",
           "begin_time": "12:00",
           "end_time": "14:00"
         },
         {
           "title": "lecture",
-          "day": "Tuesday",
+          "day": "Thursday",
           "room": "ABBK 16",
           "begin_time": "12:00",
           "end_time": "14:00"
@@ -208102,17 +208389,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 16",
-          "begin_time": "14:00",
-          "end_time": "16:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBK 16",
           "begin_time": "10:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBK 16",
+          "begin_time": "14:00",
+          "end_time": "16:00"
         }
       ]
     },
@@ -208131,17 +208418,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 16",
-          "begin_time": "10:00",
-          "end_time": "12:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBK 16",
           "begin_time": "14:00",
           "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBK 16",
+          "begin_time": "10:00",
+          "end_time": "12:00"
         }
       ]
     }
@@ -208184,16 +208471,16 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBS 2",
-          "begin_time": "11:00",
+          "day": "Tuesday",
+          "room": "ABBL 1",
+          "begin_time": "10:00",
           "end_time": "12:00"
         },
         {
           "title": "lecture",
-          "day": "Tuesday",
-          "room": "ABBL 1",
-          "begin_time": "10:00",
+          "day": "Thursday",
+          "room": "ABBS 2",
+          "begin_time": "11:00",
           "end_time": "12:00"
         }
       ]
@@ -208242,17 +208529,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBS 2",
-          "begin_time": "14:00",
-          "end_time": "15:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBK 26",
           "begin_time": "14:00",
           "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBS 2",
+          "begin_time": "14:00",
+          "end_time": "15:00"
         }
       ]
     },
@@ -208271,17 +208558,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBS 2",
-          "begin_time": "15:00",
-          "end_time": "16:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBK 23",
           "begin_time": "12:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBS 2",
+          "begin_time": "15:00",
+          "end_time": "16:00"
         }
       ]
     },
@@ -208300,17 +208587,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBS 2",
-          "begin_time": "12:00",
-          "end_time": "14:00"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "ABBS 2",
           "begin_time": "14:00",
           "end_time": "15:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBS 2",
+          "begin_time": "12:00",
+          "end_time": "14:00"
         }
       ]
     },
@@ -208416,17 +208703,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBL 4",
-          "begin_time": "14:00",
-          "end_time": "16:00"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "ABBL 2",
           "begin_time": "14:00",
           "end_time": "15:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBL 4",
+          "begin_time": "14:00",
+          "end_time": "16:00"
         }
       ]
     }
@@ -208447,17 +208734,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 26",
-          "begin_time": "10:00",
-          "end_time": "12:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBK 26",
           "begin_time": "12:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBK 26",
+          "begin_time": "10:00",
+          "end_time": "12:00"
         }
       ]
     },
@@ -208476,17 +208763,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 22",
-          "begin_time": "12:00",
-          "end_time": "14:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBK 27",
           "begin_time": "10:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBK 22",
+          "begin_time": "12:00",
+          "end_time": "14:00"
         }
       ]
     },
@@ -208505,17 +208792,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 22",
-          "begin_time": "08:00",
-          "end_time": "10:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBK 22",
           "begin_time": "14:00",
           "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBK 22",
+          "begin_time": "08:00",
+          "end_time": "10:00"
         }
       ]
     },
@@ -208563,15 +208850,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABAUDI",
+          "day": "Tuesday",
+          "room": "ABBS 2",
           "begin_time": "10:00",
           "end_time": "12:00"
         },
         {
           "title": "lecture",
-          "day": "Tuesday",
-          "room": "ABBS 2",
+          "day": "Thursday",
+          "room": "ABAUDI",
           "begin_time": "10:00",
           "end_time": "12:00"
         }
@@ -208592,15 +208879,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 26",
+          "day": "Monday",
+          "room": "ABAUDI",
           "begin_time": "14:00",
           "end_time": "16:00"
         },
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "ABAUDI",
+          "day": "Thursday",
+          "room": "ABBK 26",
           "begin_time": "14:00",
           "end_time": "16:00"
         }
@@ -208768,15 +209055,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBL 2",
+          "day": "Tuesday",
+          "room": "ABBL 4",
           "begin_time": "14:00",
           "end_time": "16:00"
         },
         {
           "title": "lecture",
-          "day": "Tuesday",
-          "room": "ABBL 4",
+          "day": "Thursday",
+          "room": "ABBL 2",
           "begin_time": "14:00",
           "end_time": "16:00"
         }
@@ -208799,17 +209086,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 26",
-          "begin_time": "12:00",
-          "end_time": "14:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBK 26",
           "begin_time": "10:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBK 26",
+          "begin_time": "12:00",
+          "end_time": "14:00"
         }
       ]
     },
@@ -208857,17 +209144,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 27",
-          "begin_time": "14:00",
-          "end_time": "16:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBK 27",
           "begin_time": "12:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBK 27",
+          "begin_time": "14:00",
+          "end_time": "16:00"
         }
       ]
     },
@@ -208944,14 +209231,14 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
+          "day": "Tuesday",
           "room": "ABBK 18",
           "begin_time": "08:00",
           "end_time": "10:00"
         },
         {
           "title": "lecture",
-          "day": "Tuesday",
+          "day": "Thursday",
           "room": "ABBK 18",
           "begin_time": "08:00",
           "end_time": "10:00"
@@ -208973,15 +209260,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBK 22",
+          "day": "Tuesday",
+          "room": "ABBK 24",
           "begin_time": "10:00",
           "end_time": "12:00"
         },
         {
           "title": "lecture",
-          "day": "Tuesday",
-          "room": "ABBK 24",
+          "day": "Thursday",
+          "room": "ABBK 22",
           "begin_time": "10:00",
           "end_time": "12:00"
         }
@@ -209062,14 +209349,14 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
+          "day": "Tuesday",
           "room": "ABBK 16",
           "begin_time": "08:00",
           "end_time": "10:00"
         },
         {
           "title": "lecture",
-          "day": "Tuesday",
+          "day": "Thursday",
           "room": "ABBK 16",
           "begin_time": "08:00",
           "end_time": "10:00"
@@ -209151,17 +209438,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBL 4",
-          "begin_time": "12:00",
-          "end_time": "14:00"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "ABBL 2",
           "begin_time": "10:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBL 4",
+          "begin_time": "12:00",
+          "end_time": "14:00"
         }
       ]
     },
@@ -209180,17 +209467,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
-          "room": "ABBL 4",
-          "begin_time": "10:00",
-          "end_time": "12:00"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "ABBL 2",
           "begin_time": "12:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ABBL 4",
+          "begin_time": "10:00",
+          "end_time": "12:00"
         }
       ]
     }
