@@ -207521,17 +207521,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "ABBL 1",
-          "begin_time": "22:00",
-          "end_time": "00:00"
-        },
-        {
-          "title": "lecture",
           "day": "Thursday",
           "room": "ABBL 1",
           "begin_time": "12:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "ABBL 1",
+          "begin_time": "22:00",
+          "end_time": "00:00"
         }
       ]
     },
