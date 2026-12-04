@@ -58738,73 +58738,6 @@
       "continuousAssessmentWeightage": "100~0",
       "examDuration": null,
       "levelCode": 3,
-      "occurence": "004",
-      "activities": [
-        {
-          "title": "online",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "10:00",
-          "end_time": "12:00",
-          "tutor": "ASSOCIATE PROF. DR. HASLINA BINTI MUHAMAD"
-        }
-      ]
-    },
-    {
-      "module": "STRESS MANAGEMENT",
-      "course_id": "GDP0014",
-      "credits": 2,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 250,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF EDUCATION",
-      "continuousAssessmentWeightage": "100~0",
-      "examDuration": null,
-      "levelCode": 3,
-      "occurence": "005",
-      "activities": [
-        {
-          "title": "online",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "10:00",
-          "end_time": "12:00"
-        }
-      ]
-    },
-    {
-      "module": "STRESS MANAGEMENT",
-      "course_id": "GDP0014",
-      "credits": 2,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 250,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF EDUCATION",
-      "continuousAssessmentWeightage": "100~0",
-      "examDuration": null,
-      "levelCode": 3,
-      "occurence": "006",
-      "activities": [
-        {
-          "title": "online",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "10:00",
-          "end_time": "12:00"
-        }
-      ]
-    },
-    {
-      "module": "STRESS MANAGEMENT",
-      "course_id": "GDP0014",
-      "credits": 2,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 250,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF EDUCATION",
-      "continuousAssessmentWeightage": "100~0",
-      "examDuration": null,
-      "levelCode": 3,
       "occurence": "1M",
       "activities": [
         {
@@ -59353,54 +59286,6 @@
           "begin_time": "10:00",
           "end_time": "12:00",
           "tutor": "ASSOCIATE PROF. DR. RAFIZA BINTI ABDUL RAZAK"
-        }
-      ]
-    }
-  ],
-  "GFP0010": [
-    {
-      "module": "EDUCATIONAL TECHNOLOGY FOR ALL",
-      "course_id": "GFP0010",
-      "credits": 2,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 150,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF EDUCATION",
-      "continuousAssessmentWeightage": "100~0",
-      "examDuration": null,
-      "levelCode": 3,
-      "occurence": "001",
-      "activities": [
-        {
-          "title": "online",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "10:00",
-          "end_time": "12:00",
-          "tutor": "HAJI NORHASHIMI BIN SAAD"
-        }
-      ]
-    },
-    {
-      "module": "EDUCATIONAL TECHNOLOGY FOR ALL",
-      "course_id": "GFP0010",
-      "credits": 2,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 150,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF EDUCATION",
-      "continuousAssessmentWeightage": "100~0",
-      "examDuration": null,
-      "levelCode": 3,
-      "occurence": "002",
-      "activities": [
-        {
-          "title": "online",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "10:00",
-          "end_time": "12:00",
-          "tutor": "HAJI NORHASHIMI BIN SAAD"
         }
       ]
     }
@@ -74844,6 +74729,39 @@
       ]
     }
   ],
+  "GQS0023": [
+    {
+      "module": "GEOHERITAGE AND GEOTOURISM",
+      "course_id": "GQS0023",
+      "credits": 2,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 100,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "ONLINE",
+          "begin_time": "17:00",
+          "end_time": "18:00",
+          "tutor": "DR. ROS FATIHAH BINTI HAJI MUHAMMAD"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ONLINE",
+          "begin_time": "17:00",
+          "end_time": "18:00",
+          "tutor": "DR. ROS FATIHAH BINTI HAJI MUHAMMAD"
+        }
+      ]
+    }
+  ],
   "GQS0045": [
     {
       "module": "GEOSPHERE",
@@ -74872,6 +74790,37 @@
           "room": "ONLINE",
           "begin_time": "17:00",
           "end_time": "18:00",
+          "tutor": "DR. ARINDAM CHAKRABORTY"
+        }
+      ]
+    },
+    {
+      "module": "GEOSPHERE",
+      "course_id": "GQS0045",
+      "credits": 2,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 100,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "ONLINE",
+          "begin_time": "18:00",
+          "end_time": "19:00",
+          "tutor": "DR. ARINDAM CHAKRABORTY"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ONLINE",
+          "begin_time": "18:00",
+          "end_time": "19:00",
           "tutor": "DR. ARINDAM CHAKRABORTY"
         }
       ]
@@ -81090,6 +81039,72 @@
       ]
     }
   ],
+  "IIM1003": [
+    {
+      "module": "ADMINISTRATION OF ISLAMIC LAW IN MALAYSIA",
+      "course_id": "IIM1003",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 55,
+      "level": "BACHELOR",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BS5",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. SITI AISYAH BINTI SAMUDIN"
+        },
+        {
+          "title": "tutorial",
+          "day": "Monday",
+          "room": "BS5",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. SITI AISYAH BINTI SAMUDIN"
+        }
+      ]
+    }
+  ],
+  "IIM1004": [
+    {
+      "module": "CONSTITUTIONAL LAW DAN ADMINISTRATION",
+      "course_id": "IIM1004",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 55,
+      "level": "BACHELOR",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BS10",
+          "begin_time": "09:00",
+          "end_time": "11:00",
+          "tutor": "DR. HANIRA BINTI HANAFI"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "BS10",
+          "begin_time": "11:00",
+          "end_time": "12:00",
+          "tutor": "DR. HANIRA BINTI HANAFI"
+        }
+      ]
+    }
+  ],
   "IIM1005": [
     {
       "module": "PRINCIPLES OF ISLAMIC JURISPRUDENCE I",
@@ -81185,6 +81200,80 @@
           "begin_time": "14:00",
           "end_time": "15:00",
           "tutor": "ASSOCIATE PROF. DR. MOHD NORHUSAIRI BIN MAT HUSSIN"
+        }
+      ]
+    }
+  ],
+  "IIM2004": [
+    {
+      "module": "ISLAMIC LAW OF WILLS AND GIFT",
+      "course_id": "IIM2004",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "BACHELOR",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BS11",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. MOHD ZAIDI BIN DAUD"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "BS11",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. MOHD ZAIDI BIN DAUD"
+        }
+      ]
+    }
+  ],
+  "IIM2005": [
+    {
+      "module": "PRINCIPLES OF ISLAMIC JURISPRUDENCE II",
+      "course_id": "IIM2005",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "BACHELOR",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BS12",
+          "begin_time": "14:00",
+          "end_time": "16:00",
+          "tutor": "DR. MOHD HAFIZ BIN JAMALUDIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BS12",
+          "begin_time": "14:00",
+          "end_time": "16:00",
+          "tutor": "DR. MAHAMATAYUDING SAMAH"
+        },
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "BS12",
+          "begin_time": "08:00",
+          "end_time": "09:00",
+          "tutor": "DR. MAHAMATAYUDING SAMAH"
         }
       ]
     }
@@ -81416,6 +81505,39 @@
           "begin_time": "10:00",
           "end_time": "11:00",
           "tutor": "ASSOCIATE PROF. DR. SITI ZUBAIDAH BINTI ISMAIL"
+        }
+      ]
+    }
+  ],
+  "IIM3012": [
+    {
+      "module": "CONSUMER LAW",
+      "course_id": "IIM3012",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "BACHELOR",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BS13",
+          "begin_time": "14:00",
+          "end_time": "16:00",
+          "tutor": "ASSOCIATE PROF. DR. ZALINA BINTI ZAKARIA"
+        },
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "BS13",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "ASSOCIATE PROF. DR. ZALINA BINTI ZAKARIA"
         }
       ]
     }
@@ -85532,10 +85654,10 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
+          "day": "Wednesday",
           "room": "BS9",
-          "begin_time": "08:00",
-          "end_time": "10:00",
+          "begin_time": "13:00",
+          "end_time": "15:00",
           "tutor": "MR. MUHD SUFILLAH BIN MOHD SOYONG"
         }
       ]
@@ -113530,10 +113652,10 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Tuesday",
+          "day": "Thursday",
           "room": "RLEG",
-          "begin_time": "08:00",
-          "end_time": "11:00",
+          "begin_time": "11:00",
+          "end_time": "14:00",
           "tutor": "DR. SIK CHENG PENG"
         }
       ]
@@ -113553,10 +113675,10 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
+          "day": "Tuesday",
           "room": "RLEG",
-          "begin_time": "11:00",
-          "end_time": "14:00",
+          "begin_time": "08:00",
+          "end_time": "11:00",
           "tutor": "DR. SIK CHENG PENG"
         }
       ]
@@ -113576,10 +113698,10 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Thursday",
+          "day": "Tuesday",
           "room": "RLEG",
-          "begin_time": "11:00",
-          "end_time": "14:00",
+          "begin_time": "08:00",
+          "end_time": "11:00",
           "tutor": "DR. SIK CHENG PENG"
         }
       ]
@@ -121915,38 +122037,6 @@
         {
           "title": "practical",
           "day": "Thursday",
-          "room": "MAKBIOMED",
-          "begin_time": "09:00",
-          "end_time": "12:00",
-          "tutor": "ASSOCIATE PROF. DR. PUAH SUAT MOI"
-        },
-        {
-          "title": "practical",
-          "day": "Thursday",
-          "room": "MAKBIOMED",
-          "begin_time": "08:00",
-          "end_time": "11:00",
-          "tutor": "ASSOCIATE PROF. DR. ANWAR BIN NORAZIT"
-        },
-        {
-          "title": "practical",
-          "day": "Thursday",
-          "room": "MAKBIOMED",
-          "begin_time": "11:00",
-          "end_time": "14:00",
-          "tutor": "ASSOCIATE PROF. DR. PUAH SUAT MOI"
-        },
-        {
-          "title": "practical",
-          "day": "Thursday",
-          "room": "ONLINE",
-          "begin_time": "09:00",
-          "end_time": "12:00",
-          "tutor": "ASSOCIATE PROF. DR. PUAH SUAT MOI"
-        },
-        {
-          "title": "practical",
-          "day": "Thursday",
           "room": "ONLINE",
           "begin_time": "14:00",
           "end_time": "17:00",
@@ -122061,8 +122151,16 @@
           "title": "lecture",
           "day": "Tuesday",
           "room": "MD1",
-          "begin_time": "11:00",
-          "end_time": "12:00",
+          "begin_time": "14:00",
+          "end_time": "15:00",
+          "tutor": "DR. RASHEEDA BINTI MOHD ZAMIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "MD1",
+          "begin_time": "15:00",
+          "end_time": "16:00",
           "tutor": "DR. RAJA ELINA AFZAN BINTI RAJA AHMAD"
         },
         {
@@ -122165,6 +122263,14 @@
           "title": "tutorial",
           "day": "Tuesday",
           "room": "MD1",
+          "begin_time": "11:00",
+          "end_time": "12:00",
+          "tutor": "DR. RAJA ELINA AFZAN BINTI RAJA AHMAD"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "MD1",
           "begin_time": "12:00",
           "end_time": "13:00",
           "tutor": "DR. RAJA ELINA AFZAN BINTI RAJA AHMAD"
@@ -122256,22 +122362,6 @@
           "begin_time": "14:00",
           "end_time": "17:00",
           "tutor": "DR. TAN SOON HAO"
-        },
-        {
-          "title": "practical",
-          "day": "Tuesday",
-          "room": "MD1",
-          "begin_time": "14:00",
-          "end_time": "15:00",
-          "tutor": "DR. RASHEEDA BINTI MOHD ZAMIN"
-        },
-        {
-          "title": "practical",
-          "day": "Tuesday",
-          "room": "MD1",
-          "begin_time": "15:00",
-          "end_time": "16:00",
-          "tutor": "DR. RAJA ELINA AFZAN BINTI RAJA AHMAD"
         },
         {
           "title": "practical",
@@ -122466,6 +122556,38 @@
           "begin_time": "11:00",
           "end_time": "14:00",
           "tutor": "ASSOCIATE PROF. DR. ANWAR BIN NORAZIT"
+        },
+        {
+          "title": "practical",
+          "day": "Thursday",
+          "room": "MAKBIOMED",
+          "begin_time": "08:00",
+          "end_time": "11:00",
+          "tutor": "ASSOCIATE PROF. DR. ANWAR BIN NORAZIT"
+        },
+        {
+          "title": "practical",
+          "day": "Thursday",
+          "room": "MAKBIOMED",
+          "begin_time": "11:00",
+          "end_time": "14:00",
+          "tutor": "DR. TAN SOON HAO"
+        },
+        {
+          "title": "practical",
+          "day": "Thursday",
+          "room": "MAKBIOMED",
+          "begin_time": "09:00",
+          "end_time": "12:00",
+          "tutor": "DR. TAN SOON HAO"
+        },
+        {
+          "title": "practical",
+          "day": "Thursday",
+          "room": "ONLINE",
+          "begin_time": "09:00",
+          "end_time": "12:00",
+          "tutor": "DR. TAN SOON HAO"
         }
       ]
     }
@@ -122484,6 +122606,54 @@
       "levelCode": 3,
       "occurence": "001",
       "activities": [
+        {
+          "title": "seminar",
+          "day": "Wednesday",
+          "room": "ONLINE",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. WAHIB MOHAMMED MOHSEN ATROOSH"
+        },
+        {
+          "title": "seminar",
+          "day": "Wednesday",
+          "room": "ONLINE",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. ARUTCHELVAN A/L RAJAMANIKAM"
+        },
+        {
+          "title": "seminar",
+          "day": "Wednesday",
+          "room": "SROOM2BMED",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. TAN TIONG KAI"
+        },
+        {
+          "title": "seminar",
+          "day": "Wednesday",
+          "room": "SROOM2BMED",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. CHEONG FEI WEN"
+        },
+        {
+          "title": "seminar",
+          "day": "Wednesday",
+          "room": "ONLINE",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "PROF. HESHAM MAHYOUB SARHAN AL-MEKHLAFI"
+        },
+        {
+          "title": "seminar",
+          "day": "Wednesday",
+          "room": "ONLINE",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. AIDA SYAFINAZ BINTI MOKHTAR"
+        },
         {
           "title": "lecture",
           "day": "Wednesday",
@@ -122544,8 +122714,24 @@
           "title": "lecture",
           "day": "Wednesday",
           "room": "LT1",
+          "begin_time": "14:00",
+          "end_time": "16:00",
+          "tutor": "DR. JUNAID OLAWALE QUAZIM"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "LT1",
           "begin_time": "10:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "LT1",
+          "begin_time": "10:00",
+          "end_time": "12:00",
+          "tutor": "DR. RAJIV A/L RAVI"
         },
         {
           "title": "lecture",
@@ -122574,7 +122760,7 @@
         {
           "title": "lecture",
           "day": "Wednesday",
-          "room": "LT1",
+          "room": "ONLINE",
           "begin_time": "10:00",
           "end_time": "11:00"
         },
@@ -122629,7 +122815,7 @@
         {
           "title": "tutorial",
           "day": "Wednesday",
-          "room": "SROOM2BMED",
+          "room": "LT1",
           "begin_time": "16:00",
           "end_time": "17:00",
           "tutor": "DR. TAN TIONG KAI"
@@ -122641,14 +122827,6 @@
           "begin_time": "10:00",
           "end_time": "12:00",
           "tutor": "DR. WAHIB MOHAMMED MOHSEN ATROOSH"
-        },
-        {
-          "title": "tutorial",
-          "day": "Wednesday",
-          "room": "SROOM2BMED",
-          "begin_time": "14:00",
-          "end_time": "17:00",
-          "tutor": "PROF. HESHAM MAHYOUB SARHAN AL-MEKHLAFI"
         },
         {
           "title": "tutorial",
@@ -122685,58 +122863,10 @@
         {
           "title": "practical",
           "day": "Wednesday",
-          "room": "ONLINE",
-          "begin_time": "14:00",
-          "end_time": "17:00",
-          "tutor": "DR. WAHIB MOHAMMED MOHSEN ATROOSH"
-        },
-        {
-          "title": "practical",
-          "day": "Wednesday",
-          "room": "SROOM2BMED",
-          "begin_time": "14:00",
-          "end_time": "17:00",
-          "tutor": "DR. ARUTCHELVAN A/L RAJAMANIKAM"
-        },
-        {
-          "title": "practical",
-          "day": "Wednesday",
-          "room": "SROOM2BMED",
-          "begin_time": "14:00",
-          "end_time": "17:00",
-          "tutor": "DR. TAN TIONG KAI"
-        },
-        {
-          "title": "practical",
-          "day": "Wednesday",
-          "room": "SROOM2BMED",
-          "begin_time": "14:00",
-          "end_time": "17:00",
-          "tutor": "DR. CHEONG FEI WEN"
-        },
-        {
-          "title": "practical",
-          "day": "Wednesday",
-          "room": "SROOM2BMED",
-          "begin_time": "14:00",
-          "end_time": "16:00",
-          "tutor": "DR. JUNAID OLAWALE QUAZIM"
-        },
-        {
-          "title": "practical",
-          "day": "Wednesday",
           "room": "SROOM2BMED",
           "begin_time": "14:00",
           "end_time": "17:00",
           "tutor": "DR. WAHIB MOHAMMED MOHSEN ATROOSH"
-        },
-        {
-          "title": "practical",
-          "day": "Wednesday",
-          "room": "SROOM2BMED",
-          "begin_time": "14:00",
-          "end_time": "17:00",
-          "tutor": "DR. AIDA SYAFINAZ BINTI MOKHTAR"
         }
       ]
     }
@@ -123196,26 +123326,18 @@
         {
           "title": "lecture",
           "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. BAVANI A/P ARUMUGAM"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
           "room": "LT2",
           "begin_time": "14:00",
           "end_time": "17:00",
           "tutor": "DR. BAVANI A/P ARUMUGAM"
-        },
-        {
-          "title": "lecture",
-          "day": "Monday",
-          "room": "ONLINE",
-          "begin_time": "14:00",
-          "end_time": "17:00",
-          "tutor": "DR. BAVANI A/P ARUMUGAM"
-        },
-        {
-          "title": "lecture",
-          "day": "Monday",
-          "room": "ONLINE",
-          "begin_time": "14:00",
-          "end_time": "17:00",
-          "tutor": "ASSOCIATE PROF. DR. SUZITA BINTI MOHD NOOR"
         },
         {
           "title": "lecture",
@@ -155427,18 +155549,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "BS3BS4KDK",
-          "begin_time": "09:00",
-          "end_time": "10:00",
-          "tutor": "PROF. DR. AZHAR BIN ARIFFIN"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "BS3BS4KDK",
           "begin_time": "09:00",
           "end_time": "11:00",
+          "tutor": "PROF. DR. AZHAR BIN ARIFFIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BS3BS4KDK",
+          "begin_time": "17:00",
+          "end_time": "18:00",
           "tutor": "PROF. DR. AZHAR BIN ARIFFIN"
         },
         {
@@ -155466,18 +155588,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "BS3BS4KDK",
-          "begin_time": "09:00",
-          "end_time": "10:00",
-          "tutor": "PROF. DR. AZHAR BIN ARIFFIN"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "BS3BS4KDK",
           "begin_time": "09:00",
           "end_time": "11:00",
+          "tutor": "PROF. DR. AZHAR BIN ARIFFIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BS3BS4KDK",
+          "begin_time": "17:00",
+          "end_time": "18:00",
           "tutor": "PROF. DR. AZHAR BIN ARIFFIN"
         },
         {
@@ -155754,8 +155876,8 @@
           "title": "lecture",
           "day": "Monday",
           "room": "BS5BS6KDK",
-          "begin_time": "17:00",
-          "end_time": "18:00",
+          "begin_time": "09:00",
+          "end_time": "10:00",
           "tutor": "ASSOCIATE PROF. DR. TAN KONG WAI"
         },
         {
@@ -155785,8 +155907,8 @@
           "title": "lecture",
           "day": "Monday",
           "room": "BS5BS6KDK",
-          "begin_time": "17:00",
-          "end_time": "18:00",
+          "begin_time": "09:00",
+          "end_time": "10:00",
           "tutor": "ASSOCIATE PROF. DR. TAN KONG WAI"
         },
         {
@@ -155847,18 +155969,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "BS3BS4KDK",
-          "begin_time": "09:00",
-          "end_time": "10:00",
-          "tutor": "PROF. DR. AZHAR BIN ARIFFIN"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "BS3BS4KDK",
           "begin_time": "09:00",
           "end_time": "11:00",
+          "tutor": "PROF. DR. AZHAR BIN ARIFFIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BS3BS4KDK",
+          "begin_time": "17:00",
+          "end_time": "18:00",
           "tutor": "PROF. DR. AZHAR BIN ARIFFIN"
         }
       ]
@@ -155878,18 +156000,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "BS3BS4KDK",
-          "begin_time": "09:00",
-          "end_time": "10:00",
-          "tutor": "PROF. DR. AZHAR BIN ARIFFIN"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "BS3BS4KDK",
           "begin_time": "09:00",
           "end_time": "11:00",
+          "tutor": "PROF. DR. AZHAR BIN ARIFFIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BS3BS4KDK",
+          "begin_time": "17:00",
+          "end_time": "18:00",
           "tutor": "PROF. DR. AZHAR BIN ARIFFIN"
         }
       ]
@@ -164886,7 +165008,15 @@
           "room": "MFT1FIZIK",
           "begin_time": "10:00",
           "end_time": "13:00",
-          "tutor": "DR. SYED BAHARI RAMADZAN SYED ADNAN"
+          "tutor": "ASSOCIATE PROF. DR. ZUL HAZRIN BIN ZAINAL ABIDIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "MFT1FIZIK",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "ASSOCIATE PROF. DR. ZUL HAZRIN BIN ZAINAL ABIDIN"
         }
       ]
     }
@@ -167512,16 +167642,16 @@
           "title": "lecture",
           "day": "Tuesday",
           "room": "BSFB",
-          "begin_time": "09:00",
-          "end_time": "10:00",
+          "begin_time": "10:00",
+          "end_time": "11:00",
           "tutor": "ASSOCIATE PROF. DR. ZUL HAZRIN BIN ZAINAL ABIDIN"
         },
         {
           "title": "lecture",
           "day": "Thursday",
           "room": "BSFB",
-          "begin_time": "09:00",
-          "end_time": "11:00",
+          "begin_time": "11:00",
+          "end_time": "13:00",
           "tutor": "ASSOCIATE PROF. DR. ZUL HAZRIN BIN ZAINAL ABIDIN"
         }
       ]
@@ -167543,16 +167673,16 @@
           "title": "lecture",
           "day": "Tuesday",
           "room": "BSFB",
-          "begin_time": "09:00",
-          "end_time": "10:00",
+          "begin_time": "10:00",
+          "end_time": "11:00",
           "tutor": "ASSOCIATE PROF. DR. ZUL HAZRIN BIN ZAINAL ABIDIN"
         },
         {
           "title": "lecture",
           "day": "Thursday",
           "room": "BSFB",
-          "begin_time": "09:00",
-          "end_time": "11:00",
+          "begin_time": "11:00",
+          "end_time": "13:00",
           "tutor": "ASSOCIATE PROF. DR. ZUL HAZRIN BIN ZAINAL ABIDIN"
         }
       ]
@@ -167763,16 +167893,14 @@
           "day": "Monday",
           "room": "BS9BS10KDK",
           "begin_time": "11:00",
-          "end_time": "12:00",
-          "tutor": "ASSOCIATE PROF. DR. ZUL HAZRIN BIN ZAINAL ABIDIN"
+          "end_time": "12:00"
         },
         {
           "title": "lecture",
           "day": "Wednesday",
           "room": "DK3",
           "begin_time": "10:00",
-          "end_time": "12:00",
-          "tutor": "ASSOCIATE PROF. DR. ZUL HAZRIN BIN ZAINAL ABIDIN"
+          "end_time": "12:00"
         }
       ]
     },
@@ -167794,16 +167922,14 @@
           "day": "Monday",
           "room": "BS9BS10KDK",
           "begin_time": "11:00",
-          "end_time": "12:00",
-          "tutor": "ASSOCIATE PROF. DR. ZUL HAZRIN BIN ZAINAL ABIDIN"
+          "end_time": "12:00"
         },
         {
           "title": "lecture",
           "day": "Wednesday",
           "room": "DK3",
           "begin_time": "10:00",
-          "end_time": "12:00",
-          "tutor": "ASSOCIATE PROF. DR. ZUL HAZRIN BIN ZAINAL ABIDIN"
+          "end_time": "12:00"
         }
       ]
     }
@@ -167961,6 +168087,39 @@
           "begin_time": "14:00",
           "end_time": "16:00",
           "tutor": "DR. JUAN CARLOS ALGABA MARCOS"
+        }
+      ]
+    }
+  ],
+  "SIF3018": [
+    {
+      "module": "PHYSICS FOR WORK",
+      "course_id": "SIF3018",
+      "credits": 2,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 70,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "DKFIZIK",
+          "begin_time": "13:00",
+          "end_time": "14:00",
+          "tutor": "DATIN DR. NORAZLIN BINTI ZAINAL"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "DKFIZIK",
+          "begin_time": "13:00",
+          "end_time": "14:00",
+          "tutor": "DATIN DR. NORAZLIN BINTI ZAINAL"
         }
       ]
     }
@@ -169427,7 +169586,7 @@
           "title": "lecture",
           "day": "Monday",
           "room": "BTSA3ISB",
-          "begin_time": "09:00",
+          "begin_time": "08:00",
           "end_time": "10:00",
           "tutor": "DR. POZI ANAK MILOW"
         },
@@ -169436,7 +169595,7 @@
           "day": "Wednesday",
           "room": "BTSA3ISB",
           "begin_time": "08:00",
-          "end_time": "10:00",
+          "end_time": "09:00",
           "tutor": "DR. POZI ANAK MILOW"
         }
       ]
@@ -169771,7 +169930,7 @@
           "title": "lecture",
           "day": "Monday",
           "room": "BTSA3ISB",
-          "begin_time": "09:00",
+          "begin_time": "08:00",
           "end_time": "10:00",
           "tutor": "DR. POZI ANAK MILOW"
         },
@@ -169780,7 +169939,7 @@
           "day": "Wednesday",
           "room": "BTSA3ISB",
           "begin_time": "08:00",
-          "end_time": "10:00",
+          "end_time": "09:00",
           "tutor": "DR. POZI ANAK MILOW"
         }
       ]
@@ -169851,8 +170010,8 @@
         },
         {
           "title": "lab",
-          "day": "Thursday",
-          "room": "MSPAS2ISB",
+          "day": "Monday",
+          "room": "MPPEBISB",
           "begin_time": "14:00",
           "end_time": "17:00",
           "tutor": "ASSOCIATE PROF. DR. GHUFRAN BIN REDZWAN"
@@ -174663,8 +174822,8 @@
           "title": "lecture",
           "day": "Wednesday",
           "room": "MBIOKESIHATAN1",
-          "begin_time": "10:00",
-          "end_time": "12:00",
+          "begin_time": "09:00",
+          "end_time": "11:00",
           "tutor": "DR. TIONG YIN XIN SHEENA"
         },
         {
@@ -174937,64 +175096,6 @@
           "room": "ONLINE",
           "begin_time": "15:00",
           "end_time": "16:00"
-        }
-      ]
-    },
-    {
-      "module": "BASIC MATHEMATICS",
-      "course_id": "SIM1001",
-      "credits": 4,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 65,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF SCIENCE",
-      "continuousAssessmentWeightage": "40~60",
-      "examDuration": 10800,
-      "levelCode": 3,
-      "occurence": "001",
-      "activities": [
-        {
-          "title": "lecture",
-          "day": "Tuesday",
-          "room": "DK1",
-          "begin_time": "11:00",
-          "end_time": "13:00"
-        },
-        {
-          "title": "lecture",
-          "day": "Thursday",
-          "room": "DK1",
-          "begin_time": "11:00",
-          "end_time": "13:00"
-        }
-      ]
-    },
-    {
-      "module": "BASIC MATHEMATICS",
-      "course_id": "SIM1001",
-      "credits": 4,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 65,
-      "level": "BACHELOR",
-      "faculty": "FACULTY OF SCIENCE",
-      "continuousAssessmentWeightage": "40~60",
-      "examDuration": 10800,
-      "levelCode": 3,
-      "occurence": "001M",
-      "activities": [
-        {
-          "title": "lecture",
-          "day": "Tuesday",
-          "room": "DK1",
-          "begin_time": "11:00",
-          "end_time": "13:00"
-        },
-        {
-          "title": "lecture",
-          "day": "Thursday",
-          "room": "DK1",
-          "begin_time": "11:00",
-          "end_time": "13:00"
         }
       ]
     },
@@ -180141,6 +180242,22 @@
       "occurence": "001",
       "activities": [
         {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "MBT1BIOISB",
+          "begin_time": "11:00",
+          "end_time": "12:00",
+          "tutor": "ASSOCIATE PROF. DR. TAN YEE SHIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "MBT1BIOISB",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "ASSOCIATE PROF. DR. TAN YEE SHIN"
+        },
+        {
           "title": "lab",
           "day": "Monday",
           "room": "MBT2BIOISB",
@@ -180455,9 +180572,9 @@
         {
           "title": "lecture",
           "day": "Wednesday",
-          "room": "MBT1BIOISB",
-          "begin_time": "09:00",
-          "end_time": "11:00",
+          "room": "MBT2BIOISB",
+          "begin_time": "11:00",
+          "end_time": "13:00",
           "tutor": "DR. MOHD ZUWAIRI BIN SAIMAN"
         }
       ]
@@ -181733,9 +181850,9 @@
         {
           "title": "lecture",
           "day": "Monday",
-          "room": "PBT4",
-          "begin_time": "09:00",
-          "end_time": "11:00",
+          "room": "PMAKMATH",
+          "begin_time": "14:00",
+          "end_time": "16:00",
           "tutor": "DR. SUZIELEEZ SYRENE BT ABDUL RAHIM"
         }
       ]
@@ -187297,10 +187414,26 @@
           "day": "Wednesday",
           "room": "ONLINE",
           "begin_time": "12:00",
+          "end_time": "14:00",
+          "tutor": "DR. MOHD FAIZAL BIN HAMZAH"
+        },
+        {
+          "title": "tutorial",
+          "day": "Wednesday",
+          "room": "ONLINE",
+          "begin_time": "12:00",
           "end_time": "14:00"
         },
         {
-          "title": "lecture",
+          "title": "tutorial",
+          "day": "Wednesday",
+          "room": "ONLINE",
+          "begin_time": "14:00",
+          "end_time": "15:00",
+          "tutor": "DR. UNGKU FERWANI SALWA BINTI UNGKU IBRAHIM"
+        },
+        {
+          "title": "tutorial",
           "day": "Wednesday",
           "room": "ONLINE",
           "begin_time": "12:00",
@@ -187308,7 +187441,7 @@
           "tutor": "PROF. DR. CHENG SIT FOON"
         },
         {
-          "title": "lecture",
+          "title": "tutorial",
           "day": "Wednesday",
           "room": "ONLINE",
           "begin_time": "12:00",
@@ -187316,20 +187449,12 @@
           "tutor": "DR. UNGKU FERWANI SALWA BINTI UNGKU IBRAHIM"
         },
         {
-          "title": "lecture",
+          "title": "tutorial",
           "day": "Wednesday",
           "room": "ONLINE",
           "begin_time": "12:00",
           "end_time": "14:00",
           "tutor": "ASSOCIATE PROF. DR. NOOR HASHIDA BINTI HASHIM"
-        },
-        {
-          "title": "lecture",
-          "day": "Wednesday",
-          "room": "ONLINE",
-          "begin_time": "12:00",
-          "end_time": "14:00",
-          "tutor": "DR. MOHD FAIZAL BIN HAMZAH"
         }
       ]
     }
@@ -187358,25 +187483,11 @@
         },
         {
           "title": "lecture",
-          "day": "Tuesday",
-          "room": "DK1",
-          "begin_time": "11:00",
-          "end_time": "13:00"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "DKIXORAKDK",
           "begin_time": "15:00",
           "end_time": "17:00",
           "tutor": "DR. LAU BENG FYE"
-        },
-        {
-          "title": "lecture",
-          "day": "Thursday",
-          "room": "DK1",
-          "begin_time": "11:00",
-          "end_time": "13:00"
         },
         {
           "title": "lecture",
@@ -187714,6 +187825,37 @@
           "room": "ONLINE",
           "begin_time": "17:00",
           "end_time": "18:00",
+          "tutor": "DR. ARINDAM CHAKRABORTY"
+        }
+      ]
+    },
+    {
+      "module": "EARTHS ECOSYSTEM",
+      "course_id": "SIX1010",
+      "credits": 2,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 20,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF SCIENCE",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "ONLINE",
+          "begin_time": "18:00",
+          "end_time": "19:00",
+          "tutor": "DR. ARINDAM CHAKRABORTY"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "ONLINE",
+          "begin_time": "18:00",
+          "end_time": "19:00",
           "tutor": "DR. ARINDAM CHAKRABORTY"
         }
       ]
@@ -207640,17 +207782,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "ABBK 17",
-          "begin_time": "10:00",
-          "end_time": "12:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBL 1",
           "begin_time": "14:00",
           "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "ABBK 17",
+          "begin_time": "10:00",
+          "end_time": "12:00"
         }
       ]
     },
@@ -207727,17 +207869,41 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "ABBL 1",
-          "begin_time": "08:00",
-          "end_time": "10:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBL 1",
           "begin_time": "16:00",
           "end_time": "18:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "ABBL 1",
+          "begin_time": "08:00",
+          "end_time": "10:00"
+        }
+      ]
+    }
+  ],
+  "UDA2002": [
+    {
+      "module": "QUALITY MANAGEMENT",
+      "course_id": "UDA2002",
+      "credits": 4,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": null,
+      "faculty": null,
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": null,
+      "levelCode": 2,
+      "occurence": "1",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "ABBK 29",
+          "begin_time": "12:00",
+          "end_time": "14:00"
         }
       ]
     }
