@@ -187297,6 +187297,37 @@
           "day": "Wednesday",
           "room": "ONLINE",
           "begin_time": "12:00",
+          "end_time": "14:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ONLINE",
+          "begin_time": "12:00",
+          "end_time": "14:00",
+          "tutor": "PROF. DR. CHENG SIT FOON"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ONLINE",
+          "begin_time": "12:00",
+          "end_time": "14:00",
+          "tutor": "DR. UNGKU FERWANI SALWA BINTI UNGKU IBRAHIM"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ONLINE",
+          "begin_time": "12:00",
+          "end_time": "14:00",
+          "tutor": "ASSOCIATE PROF. DR. NOOR HASHIDA BINTI HASHIM"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ONLINE",
+          "begin_time": "12:00",
           "end_time": "14:00",
           "tutor": "DR. MOHD FAIZAL BIN HAMZAH"
         }
