@@ -56388,6 +56388,29 @@
           "tutor": "DR. ISSA KHAN"
         }
       ]
+    },
+    {
+      "module": "PRINCIPLES OF MUAMALAT AND ISLAMIC MANAGEMENT",
+      "course_id": "GBI0001",
+      "credits": 2,
+      "yearPeriod": "2026/S1",
+      "overallTargetStudent": 25,
+      "level": "BACHELOR",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "ONLINE",
+          "begin_time": "15:00",
+          "end_time": "17:00",
+          "tutor": "DR. ISSA KHAN"
+        }
+      ]
     }
   ],
   "GBI0013": [
@@ -56662,6 +56685,29 @@
       "examDuration": null,
       "levelCode": 3,
       "occurence": "1",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "ONLINE",
+          "begin_time": "15:00",
+          "end_time": "17:00",
+          "tutor": "PROF. DR. ZAMRI BIN CHIK"
+        }
+      ]
+    },
+    {
+      "module": "FACTS AND MYTHS ABOUT YOUR MEDICINES",
+      "course_id": "GBM0044",
+      "credits": 2,
+      "yearPeriod": "2026/S1",
+      "overallTargetStudent": 40,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF MEDICINE",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001",
       "activities": [
         {
           "title": "lecture",
@@ -57664,8 +57710,8 @@
           "title": "lecture",
           "day": "Friday",
           "room": "ONLINE",
-          "begin_time": "15:00",
-          "end_time": "17:00",
+          "begin_time": "10:00",
+          "end_time": "12:00",
           "tutor": "DR. ELIZA BINTI HAFIZ"
         }
       ]
@@ -58459,6 +58505,29 @@
           "begin_time": "15:00",
           "end_time": "17:00",
           "tutor": "DR. SYIREEN BINTI ALWI"
+        }
+      ]
+    },
+    {
+      "module": "HEALTH SUPPLEMENT",
+      "course_id": "GDO0017",
+      "credits": 2,
+      "yearPeriod": "2026/S1",
+      "overallTargetStudent": 55,
+      "level": "BACHELOR",
+      "faculty": "FACULTY OF PHARMACY",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "NLINE",
+          "begin_time": "15:00",
+          "end_time": "17:00",
+          "tutor": "DR. NOORASYIKIN BINTI SHAMSUDDIN"
         }
       ]
     },
