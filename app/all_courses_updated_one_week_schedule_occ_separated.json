@@ -78897,6 +78897,70 @@
       ]
     }
   ],
+  "IIE2001": [
+    {
+      "module": "FUNDAMENTAL OF ACCOUNTING",
+      "course_id": "IIE2001",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 75,
+      "level": "BACHELOR",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BS21",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "DR. MOHD RIZAL BIN MUWAZIR @ MUKHAZIR"
+        },
+        {
+          "title": "tutorial",
+          "day": "Wednesday",
+          "room": "BS6",
+          "begin_time": "12:00",
+          "end_time": "13:00",
+          "tutor": "DR. MOHD RIZAL BIN MUWAZIR @ MUKHAZIR"
+        }
+      ]
+    },
+    {
+      "module": "FUNDAMENTAL OF ACCOUNTING",
+      "course_id": "IIE2001",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 75,
+      "level": "BACHELOR",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "002",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BS21",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "DR. MOHD RIZAL BIN MUWAZIR @ MUKHAZIR"
+        },
+        {
+          "title": "tutorial",
+          "day": "Wednesday",
+          "room": "BS6",
+          "begin_time": "14:00",
+          "end_time": "15:00",
+          "tutor": "DR. MOHD RIZAL BIN MUWAZIR @ MUKHAZIR"
+        }
+      ]
+    }
+  ],
   "IIE2002": [
     {
       "module": "ISLAMIC MARKETING MANAGEMENT",
@@ -78988,6 +79052,109 @@
           "begin_time": "09:00",
           "end_time": "10:00",
           "tutor": "ASSOCIATE PROF. DR. ILHAAMIE BINTI ABDUL GHANI AZMI"
+        }
+      ]
+    }
+  ],
+  "IIE2006": [
+    {
+      "module": "ISLAMIC BANKING AND FINANCE PRACTICE",
+      "course_id": "IIE2006",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 85,
+      "level": "BACHELOR",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BS21",
+          "begin_time": "14:00",
+          "end_time": "16:00",
+          "tutor": "DR. AHMAD SUFIAN BIN CHE ABDULLAH"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "BS21",
+          "begin_time": "12:00",
+          "end_time": "13:00",
+          "tutor": "DR. ISSA KHAN"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "BS6",
+          "begin_time": "14:00",
+          "end_time": "15:00",
+          "tutor": "DR. ISSA KHAN"
+        }
+      ]
+    },
+    {
+      "module": "ISLAMIC BANKING AND FINANCE PRACTICE",
+      "course_id": "IIE2006",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 85,
+      "level": "BACHELOR",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BS21",
+          "begin_time": "14:00",
+          "end_time": "16:00",
+          "tutor": "DR. AHMAD SUFIAN BIN CHE ABDULLAH"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "BS21",
+          "begin_time": "12:00",
+          "end_time": "13:00",
+          "tutor": "DR. ISSA KHAN"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "BS6",
+          "begin_time": "14:00",
+          "end_time": "15:00",
+          "tutor": "DR. ISSA KHAN"
+        }
+      ]
+    },
+    {
+      "module": "ISLAMIC BANKING AND FINANCE PRACTICE",
+      "course_id": "IIE2006",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 85,
+      "level": "BACHELOR",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "002",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BS21",
+          "begin_time": "14:00",
+          "end_time": "16:00",
+          "tutor": "DR. AHMAD SUFIAN BIN CHE ABDULLAH"
         }
       ]
     }
@@ -83152,6 +83319,39 @@
       ]
     }
   ],
+  "IIP2013": [
+    {
+      "module": "ASTRONOMY IN THE LIGHT OF AL-QURAN AND AL-SUNNAH",
+      "course_id": "IIP2013",
+      "credits": 2,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 150,
+      "level": "BACHELOR",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BS12",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. RAIHANA BINTI ABDUL WAHAB"
+        },
+        {
+          "title": "tutorial",
+          "day": "Monday",
+          "room": "BS12",
+          "begin_time": "16:00",
+          "end_time": "17:00",
+          "tutor": "DR. RAIHANA BINTI ABDUL WAHAB"
+        }
+      ]
+    }
+  ],
   "IIP2016": [
     {
       "module": "DIRASAH AL-IJMA  WA AL-QIYAS",
@@ -83590,6 +83790,98 @@
           "begin_time": "15:00",
           "end_time": "16:00",
           "tutor": "DR. BAHIYAH BINTI AHMAD"
+        }
+      ]
+    },
+    {
+      "module": "AL-`URF WA AL-MASLAHAH",
+      "course_id": "IIP3005",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 200,
+      "level": "BACHELOR",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "DK1",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. RIDZWAN BIN AHMAD"
+        }
+      ]
+    },
+    {
+      "module": "AL-`URF WA AL-MASLAHAH",
+      "course_id": "IIP3005",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 200,
+      "level": "BACHELOR",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "002",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "DK1",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. RIDZWAN BIN AHMAD"
+        }
+      ]
+    },
+    {
+      "module": "AL-`URF WA AL-MASLAHAH",
+      "course_id": "IIP3005",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 200,
+      "level": "BACHELOR",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "003",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "DK1",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. RIDZWAN BIN AHMAD"
+        }
+      ]
+    },
+    {
+      "module": "AL-`URF WA AL-MASLAHAH",
+      "course_id": "IIP3005",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 200,
+      "level": "BACHELOR",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "004",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "DK1",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. RIDZWAN BIN AHMAD"
         }
       ]
     }
@@ -85829,6 +86121,37 @@
           "tutor": "DR. ABDUL HALIM BIN IBRAHIM"
         }
       ]
+    },
+    {
+      "module": "ISLAMIC PHILOSOPHY OF SCIENCE",
+      "course_id": "IIU3001",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 30,
+      "level": "BACHELOR",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BS11",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "tutor": "DR. FATIN NUR MAJDINA BINTI NORDIN"
+        },
+        {
+          "title": "tutorial",
+          "day": "Wednesday",
+          "room": "BS11",
+          "begin_time": "16:00",
+          "end_time": "17:00",
+          "tutor": "DR. FATIN NUR MAJDINA BINTI NORDIN"
+        }
+      ]
     }
   ],
   "IIU3002": [
@@ -85862,6 +86185,37 @@
           "tutor": "DR. ABDUL HALIM BIN IBRAHIM"
         }
       ]
+    },
+    {
+      "module": "ISLAMIC ETHICS OF SCIENCE AND TECHNOLOGY",
+      "course_id": "IIU3002",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 30,
+      "level": "BACHELOR",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "BS6",
+          "begin_time": "15:00",
+          "end_time": "17:00",
+          "tutor": "DR. MADIHA BINTI BAHARUDDIN"
+        },
+        {
+          "title": "tutorial",
+          "day": "Friday",
+          "room": "BS6",
+          "begin_time": "17:00",
+          "end_time": "18:00",
+          "tutor": "DR. MADIHA BINTI BAHARUDDIN"
+        }
+      ]
     }
   ],
   "IIU3003": [
@@ -85893,6 +86247,39 @@
           "begin_time": "09:00",
           "end_time": "10:00",
           "tutor": "DR. RAIHAN BINTI ISMIL"
+        }
+      ]
+    }
+  ],
+  "IIU4001": [
+    {
+      "module": "IJTIHAD IN SCIENCE AND TECHNOLOGY",
+      "course_id": "IIU4001",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 33,
+      "level": "BACHELOR",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 3,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BS10",
+          "begin_time": "17:00",
+          "end_time": "19:00",
+          "tutor": "DR. ASMAWATI BINTI MUHAMAD"
+        },
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "BS10",
+          "begin_time": "08:00",
+          "end_time": "09:00",
+          "tutor": "DR. ASMAWATI BINTI MUHAMAD"
         }
       ]
     }
