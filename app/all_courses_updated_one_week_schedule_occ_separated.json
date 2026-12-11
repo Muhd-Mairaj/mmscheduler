@@ -1969,14 +1969,6 @@
           "room": "CPSR02",
           "begin_time": "18:00",
           "end_time": "21:00",
-          "tutor": "DR. YAZKHIRUNI BINTI YAHYA"
-        },
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "CPSR02",
-          "begin_time": "18:00",
-          "end_time": "21:00",
           "tutor": "DR. SURIA BINTI ZAINUDDIN"
         },
         {
@@ -21879,14 +21871,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "PUSTAKAY",
-          "begin_time": "15:00",
-          "end_time": "17:00",
-          "tutor": "MISS CHIN SZE YUIN"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "HIMAWARI",
           "begin_time": "09:00",
@@ -21899,6 +21883,14 @@
           "room": "BILIKSEP1",
           "begin_time": "09:00",
           "end_time": "11:00",
+          "tutor": "MISS CHIN SZE YUIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "PUSTAKAY",
+          "begin_time": "15:00",
+          "end_time": "17:00",
           "tutor": "MISS CHIN SZE YUIN"
         }
       ]
@@ -59029,14 +59021,6 @@
           "begin_time": "15:00",
           "end_time": "17:00",
           "tutor": "DR. NOORASYIKIN BINTI SHAMSUDDIN"
-        },
-        {
-          "title": "tutorial",
-          "day": "Friday",
-          "room": "NLINE",
-          "begin_time": "15:00",
-          "end_time": "17:00",
-          "tutor": "DR. SYIREEN BINTI ALWI"
         }
       ]
     },
@@ -59083,14 +59067,6 @@
           "begin_time": "15:00",
           "end_time": "17:00",
           "tutor": "DR. NOORASYIKIN BINTI SHAMSUDDIN"
-        },
-        {
-          "title": "tutorial",
-          "day": "Friday",
-          "room": "NLINE",
-          "begin_time": "15:00",
-          "end_time": "17:00",
-          "tutor": "DR. SYIREEN BINTI ALWI"
         }
       ]
     }
@@ -96969,13 +96945,6 @@
           "day": "Friday",
           "room": "BSJSP",
           "begin_time": "15:00",
-          "end_time": "18:00"
-        },
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "BSJSP",
-          "begin_time": "15:00",
           "end_time": "18:00",
           "tutor": "ASSOCIATE PROF. DR. SUHAILI BIN SARIF"
         },
@@ -96994,6 +96963,13 @@
           "begin_time": "15:00",
           "end_time": "18:00",
           "tutor": "ASSOCIATE PROF. DR. ILHAAMIE BINTI ABDUL GHANI AZMI"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "BSJSP",
+          "begin_time": "15:00",
+          "end_time": "18:00"
         },
         {
           "title": "lecture",
@@ -105333,15 +105309,15 @@
           "title": "lecture",
           "day": "Friday",
           "room": "BK102",
-          "begin_time": "17:00",
-          "end_time": "18:00"
+          "begin_time": "10:00",
+          "end_time": "12:00"
         },
         {
           "title": "lecture",
           "day": "Friday",
           "room": "BK102",
-          "begin_time": "10:00",
-          "end_time": "12:00"
+          "begin_time": "17:00",
+          "end_time": "18:00"
         }
       ]
     },
@@ -132397,14 +132373,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "DK1",
-          "begin_time": "08:00",
-          "end_time": "17:00",
-          "tutor": "DR. LEE WAN LING"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "DK1",
           "begin_time": "08:00",
@@ -132430,6 +132398,14 @@
         {
           "title": "lecture",
           "day": "Thursday",
+          "room": "DK1",
+          "begin_time": "08:00",
+          "end_time": "17:00",
+          "tutor": "DR. LEE WAN LING"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
           "room": "DK1",
           "begin_time": "08:00",
           "end_time": "17:00",
@@ -132692,14 +132668,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "DK1",
-          "begin_time": "08:00",
-          "end_time": "17:00",
-          "tutor": "DR. CHUI PING LEI"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "DK1",
           "begin_time": "08:00",
@@ -132725,6 +132693,14 @@
         {
           "title": "lecture",
           "day": "Thursday",
+          "room": "DK1",
+          "begin_time": "08:00",
+          "end_time": "17:00",
+          "tutor": "DR. CHUI PING LEI"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
           "room": "DK1",
           "begin_time": "08:00",
           "end_time": "17:00",
@@ -150296,18 +150272,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "BSD",
-          "begin_time": "18:00",
-          "end_time": "21:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "BSEC306",
           "begin_time": "15:00",
           "end_time": "18:00",
           "tutor": "DR. NORFARIZA BINTI MOHD RADZI"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "BSD",
+          "begin_time": "18:00",
+          "end_time": "21:00"
         }
       ]
     },
@@ -154824,17 +154800,17 @@
         {
           "title": "lecture",
           "day": "Friday",
-          "room": "BS1BCL",
-          "begin_time": "14:00",
-          "end_time": "17:00",
+          "room": "BS2BCL",
+          "begin_time": "10:00",
+          "end_time": "13:00",
           "tutor": "DR. WANG I TA"
         },
         {
           "title": "lecture",
           "day": "Friday",
-          "room": "BS2BCL",
-          "begin_time": "10:00",
-          "end_time": "13:00",
+          "room": "BS1BCL",
+          "begin_time": "14:00",
+          "end_time": "17:00",
           "tutor": "DR. WANG I TA"
         }
       ]
@@ -155144,17 +155120,17 @@
         {
           "title": "lecture",
           "day": "Friday",
-          "room": "BS1BCL",
-          "begin_time": "14:00",
-          "end_time": "17:00",
+          "room": "BS2BCL",
+          "begin_time": "10:00",
+          "end_time": "13:00",
           "tutor": "DR. WANG I TA"
         },
         {
           "title": "lecture",
           "day": "Friday",
-          "room": "BS2BCL",
-          "begin_time": "10:00",
-          "end_time": "13:00",
+          "room": "BS1BCL",
+          "begin_time": "14:00",
+          "end_time": "17:00",
           "tutor": "DR. WANG I TA"
         }
       ]
@@ -155200,17 +155176,17 @@
         {
           "title": "lecture",
           "day": "Friday",
-          "room": "BS1BCL",
-          "begin_time": "14:00",
-          "end_time": "17:00",
+          "room": "BS2BCL",
+          "begin_time": "10:00",
+          "end_time": "13:00",
           "tutor": "DR. WANG I TA"
         },
         {
           "title": "lecture",
           "day": "Friday",
-          "room": "BS2BCL",
-          "begin_time": "10:00",
-          "end_time": "13:00",
+          "room": "BS1BCL",
+          "begin_time": "14:00",
+          "end_time": "17:00",
           "tutor": "DR. WANG I TA"
         }
       ]
@@ -160658,15 +160634,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "STBPE",
+          "day": "Tuesday",
+          "room": "BBOXPE",
           "begin_time": "15:00",
           "end_time": "17:00"
         },
         {
           "title": "lecture",
-          "day": "Tuesday",
-          "room": "BBOXPE",
+          "day": "Friday",
+          "room": "STBPE",
           "begin_time": "15:00",
           "end_time": "17:00"
         }
@@ -168033,14 +168009,6 @@
       "levelCode": 3,
       "occurence": "1",
       "activities": [
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "DK1",
-          "begin_time": "15:00",
-          "end_time": "17:00",
-          "tutor": "ASSOCIATE PROF. DR. NOOR HASHIDA BINTI HASHIM"
-        },
         {
           "title": "lecture",
           "day": "Friday",
@@ -212380,14 +212348,6 @@
           "room": "DMENGKULA",
           "begin_time": "18:00",
           "end_time": "21:00",
-          "tutor": "DR. SELVAJOTHI @ PILLAI A/L RAMALINGAM"
-        },
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "DMENGKULA",
-          "begin_time": "18:00",
-          "end_time": "21:00",
           "tutor": "DR. ANG PEI SOO"
         },
         {
@@ -212404,6 +212364,14 @@
           "room": "DMENGKULA",
           "begin_time": "18:00",
           "end_time": "21:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "DMENGKULA",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "DR. SELVAJOTHI @ PILLAI A/L RAMALINGAM"
         },
         {
           "title": "lecture",
@@ -212720,17 +212688,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "ABBL 1",
-          "begin_time": "22:00",
-          "end_time": "00:00"
-        },
-        {
-          "title": "lecture",
           "day": "Thursday",
           "room": "ABBL 1",
           "begin_time": "12:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "ABBL 1",
+          "begin_time": "22:00",
+          "end_time": "00:00"
         }
       ]
     },
