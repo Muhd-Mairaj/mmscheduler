@@ -79095,6 +79095,14 @@
           "begin_time": "14:00",
           "end_time": "15:00",
           "tutor": "DR. MAHYUDIN BIN DAUD"
+        },
+        {
+          "title": "tutorial",
+          "day": "Sunday",
+          "room": "DUMMY",
+          "begin_time": "16:00",
+          "end_time": "17:00",
+          "tutor": "MRS THURAYA BT MOHD SAID@HASHIM"
         }
       ]
     },
@@ -79118,6 +79126,14 @@
           "begin_time": "14:00",
           "end_time": "15:00",
           "tutor": "DR. MAHYUDIN BIN DAUD"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "DUMMY",
+          "begin_time": "16:00",
+          "end_time": "17:00",
+          "tutor": "MRS THURAYA BT MOHD SAID@HASHIM"
         }
       ]
     },
@@ -79187,6 +79203,427 @@
           "begin_time": "14:00",
           "end_time": "15:00",
           "tutor": "DR. MAHYUDIN BIN DAUD"
+        }
+      ]
+    }
+  ],
+  "IAD1005": [
+    {
+      "module": "PRATIKAL IBADAT",
+      "course_id": "IAD1005",
+      "credits": 2,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 9,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "DUMMY",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "MR. ZAMRI BIN GHAZALI"
+        }
+      ]
+    },
+    {
+      "module": "PRATIKAL IBADAT",
+      "course_id": "IAD1005",
+      "credits": 2,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 9,
+      "occurence": "002",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "DUMMY",
+          "begin_time": "12:00",
+          "end_time": "13:00",
+          "tutor": "MR. ZAMRI BIN GHAZALI"
+        }
+      ]
+    },
+    {
+      "module": "PRATIKAL IBADAT",
+      "course_id": "IAD1005",
+      "credits": 2,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 9,
+      "occurence": "003",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Monday",
+          "room": "DUMMY",
+          "begin_time": "16:00",
+          "end_time": "17:00",
+          "tutor": "MR. ZAMRI BIN GHAZALI"
+        }
+      ]
+    },
+    {
+      "module": "PRATIKAL IBADAT",
+      "course_id": "IAD1005",
+      "credits": 2,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 9,
+      "occurence": "004",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "DUMMY",
+          "begin_time": "16:00",
+          "end_time": "17:00",
+          "tutor": "MR. ZAMRI BIN GHAZALI"
+        }
+      ]
+    },
+    {
+      "module": "PRATIKAL IBADAT",
+      "course_id": "IAD1005",
+      "credits": 2,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 9,
+      "occurence": "005",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "DUMMY",
+          "begin_time": "14:00",
+          "end_time": "15:00",
+          "tutor": "MR. ZAMRI BIN GHAZALI"
+        }
+      ]
+    },
+    {
+      "module": "PRATIKAL IBADAT",
+      "course_id": "IAD1005",
+      "credits": 2,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 9,
+      "occurence": "007",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Monday",
+          "room": "DUMMY",
+          "begin_time": "16:00",
+          "end_time": "17:00",
+          "tutor": "MR. AZAHAR B. SEMAN"
+        }
+      ]
+    },
+    {
+      "module": "PRATIKAL IBADAT",
+      "course_id": "IAD1005",
+      "credits": 2,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 9,
+      "occurence": "008",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Monday",
+          "room": "DUMMY",
+          "begin_time": "15:00",
+          "end_time": "16:00",
+          "tutor": "MR. ZAMRI BIN GHAZALI"
+        }
+      ]
+    },
+    {
+      "module": "PRATIKAL IBADAT",
+      "course_id": "IAD1005",
+      "credits": 2,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 9,
+      "occurence": "009",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "DUMMY",
+          "begin_time": "14:00",
+          "end_time": "15:00"
+        }
+      ]
+    },
+    {
+      "module": "PRATIKAL IBADAT",
+      "course_id": "IAD1005",
+      "credits": 2,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 9,
+      "occurence": "010",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "DUMMY",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "MR. ZAMRI BIN GHAZALI"
+        }
+      ]
+    }
+  ],
+  "IAD1009": [
+    {
+      "module": "NAHU II",
+      "course_id": "IAD1009",
+      "credits": 2,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 9,
+      "occurence": "006",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "ABBAU1",
+          "begin_time": "12:00",
+          "end_time": "13:00",
+          "tutor": "DR. WAN ROHANI WAN MOKHTAR"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "ABBDKUL 2-1",
+          "begin_time": "14:00",
+          "end_time": "15:00",
+          "tutor": "DR. WAN ROHANI WAN MOKHTAR"
+        }
+      ]
+    }
+  ],
+  "IAD1015": [
+    {
+      "module": "BALAGHAH II",
+      "course_id": "IAD1015",
+      "credits": 2,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 9,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Monday",
+          "room": "DUMMY",
+          "begin_time": "08:00",
+          "end_time": "09:00"
+        }
+      ]
+    },
+    {
+      "module": "BALAGHAH II",
+      "course_id": "IAD1015",
+      "credits": 2,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 9,
+      "occurence": "002",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "DUMMY",
+          "begin_time": "11:00",
+          "end_time": "12:00"
+        }
+      ]
+    },
+    {
+      "module": "BALAGHAH II",
+      "course_id": "IAD1015",
+      "credits": 2,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 9,
+      "occurence": "005",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Monday",
+          "room": "ABBDKUL 2-1",
+          "begin_time": "16:00",
+          "end_time": "17:00",
+          "tutor": "DR. NOR HAZRUL MOHD SALLEH"
+        }
+      ]
+    },
+    {
+      "module": "BALAGHAH II",
+      "course_id": "IAD1015",
+      "credits": 2,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 9,
+      "occurence": "006",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "ABBAU1",
+          "begin_time": "14:00",
+          "end_time": "15:00"
+        }
+      ]
+    },
+    {
+      "module": "BALAGHAH II",
+      "course_id": "IAD1015",
+      "credits": 2,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 9,
+      "occurence": "007",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "DUMMY",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "DR. NOR HAZRUL MOHD SALLEH"
+        }
+      ]
+    },
+    {
+      "module": "BALAGHAH II",
+      "course_id": "IAD1015",
+      "credits": 2,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 9,
+      "occurence": "008",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Sunday",
+          "room": "DUMMY",
+          "begin_time": "09:00",
+          "end_time": "10:00"
+        }
+      ]
+    },
+    {
+      "module": "BALAGHAH II",
+      "course_id": "IAD1015",
+      "credits": 2,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 9,
+      "occurence": "009",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Monday",
+          "room": "DUMMY",
+          "begin_time": "15:00",
+          "end_time": "16:00"
+        }
+      ]
+    },
+    {
+      "module": "BALAGHAH II",
+      "course_id": "IAD1015",
+      "credits": 2,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 9,
+      "occurence": "010",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Wednesday",
+          "room": "DUMMY",
+          "begin_time": "16:00",
+          "end_time": "17:00"
         }
       ]
     }
@@ -79279,6 +79716,14 @@
           "begin_time": "10:00",
           "end_time": "11:00",
           "tutor": "DR. MOHD KHAIRULNAZRIN BIN MOHD NASIR"
+        },
+        {
+          "title": "tutorial",
+          "day": "Sunday",
+          "room": "DUMMY",
+          "begin_time": "16:00",
+          "end_time": "18:00",
+          "tutor": "MR. AZAHAR B. SEMAN"
         }
       ]
     },
@@ -79302,6 +79747,14 @@
           "begin_time": "10:00",
           "end_time": "11:00",
           "tutor": "DR. MOHD KHAIRULNAZRIN BIN MOHD NASIR"
+        },
+        {
+          "title": "tutorial",
+          "day": "Wednesday",
+          "room": "DUMMY",
+          "begin_time": "16:00",
+          "end_time": "18:00",
+          "tutor": "MR. AZAHAR B. SEMAN"
         }
       ]
     },
@@ -79325,6 +79778,14 @@
           "begin_time": "10:00",
           "end_time": "11:00",
           "tutor": "DR. MOHD KHAIRULNAZRIN BIN MOHD NASIR"
+        },
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "DUMMY",
+          "begin_time": "11:00",
+          "end_time": "13:00",
+          "tutor": "MR. AZAHAR B. SEMAN"
         }
       ]
     },
@@ -79348,6 +79809,14 @@
           "begin_time": "10:00",
           "end_time": "11:00",
           "tutor": "DR. MOHD KHAIRULNAZRIN BIN MOHD NASIR"
+        },
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "DUMMY",
+          "begin_time": "14:00",
+          "end_time": "16:00",
+          "tutor": "MR. ZAMRI BIN GHAZALI"
         }
       ]
     },
@@ -79371,6 +79840,14 @@
           "begin_time": "10:00",
           "end_time": "11:00",
           "tutor": "DR. MOHD KHAIRULNAZRIN BIN MOHD NASIR"
+        },
+        {
+          "title": "tutorial",
+          "day": "Sunday",
+          "room": "DUMMY",
+          "begin_time": "16:00",
+          "end_time": "18:00",
+          "tutor": "MR. ZAMRI BIN GHAZALI"
         }
       ]
     },
@@ -79448,6 +79925,167 @@
           "begin_time": "10:00",
           "end_time": "11:00",
           "tutor": "DR. MOHD KHAIRULNAZRIN BIN MOHD NASIR"
+        }
+      ]
+    }
+  ],
+  "IAD1033": [
+    {
+      "module": "SARAF II",
+      "course_id": "IAD1033",
+      "credits": 2,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "40~60",
+      "examDuration": 7200,
+      "levelCode": 9,
+      "occurence": "003",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Sunday",
+          "room": "DUMMY",
+          "begin_time": "08:00",
+          "end_time": "10:00"
+        }
+      ]
+    }
+  ],
+  "IAD1035": [
+    {
+      "module": "MAHARAT LUGHAWIYYAH II",
+      "course_id": "IAD1035",
+      "credits": 4,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 9,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "DUMMY",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "MRS THURAYA BT MOHD SAID@HASHIM"
+        }
+      ]
+    },
+    {
+      "module": "MAHARAT LUGHAWIYYAH II",
+      "course_id": "IAD1035",
+      "credits": 4,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 9,
+      "occurence": "003",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "DUMMY",
+          "begin_time": "14:00",
+          "end_time": "17:00"
+        }
+      ]
+    },
+    {
+      "module": "MAHARAT LUGHAWIYYAH II",
+      "course_id": "IAD1035",
+      "credits": 4,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 9,
+      "occurence": "004",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "DUMMY",
+          "begin_time": "14:00",
+          "end_time": "17:00"
+        }
+      ]
+    },
+    {
+      "module": "MAHARAT LUGHAWIYYAH II",
+      "course_id": "IAD1035",
+      "credits": 4,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 9,
+      "occurence": "006",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "ABBAU1",
+          "begin_time": "08:00",
+          "end_time": "11:00"
+        }
+      ]
+    },
+    {
+      "module": "MAHARAT LUGHAWIYYAH II",
+      "course_id": "IAD1035",
+      "credits": 4,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 9,
+      "occurence": "007",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Thursday",
+          "room": "ABBDKUL 2-1",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. WAN ROHANI WAN MOKHTAR"
+        }
+      ]
+    },
+    {
+      "module": "MAHARAT LUGHAWIYYAH II",
+      "course_id": "IAD1035",
+      "credits": 4,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MATRICULATION",
+      "faculty": "ACADEMY OF ISLAMIC STUDIES",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 9,
+      "occurence": "008",
+      "activities": [
+        {
+          "title": "tutorial",
+          "day": "Tuesday",
+          "room": "DUMMY",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DR. NOR HAZRUL MOHD SALLEH"
         }
       ]
     }
@@ -79550,6 +80188,14 @@
           "begin_time": "09:00",
           "end_time": "11:00",
           "tutor": "DR. MOHD KHAIRULNAZRIN BIN MOHD NASIR"
+        },
+        {
+          "title": "tutorial",
+          "day": "Sunday",
+          "room": "DUMMY",
+          "begin_time": "17:00",
+          "end_time": "18:00",
+          "tutor": "MRS THURAYA BT MOHD SAID@HASHIM"
         }
       ]
     },
@@ -79573,6 +80219,14 @@
           "begin_time": "09:00",
           "end_time": "11:00",
           "tutor": "DR. MOHD KHAIRULNAZRIN BIN MOHD NASIR"
+        },
+        {
+          "title": "tutorial",
+          "day": "Monday",
+          "room": "DUMMY",
+          "begin_time": "15:00",
+          "end_time": "16:00",
+          "tutor": "MRS THURAYA BT MOHD SAID@HASHIM"
         }
       ]
     },
@@ -79596,6 +80250,14 @@
           "begin_time": "09:00",
           "end_time": "11:00",
           "tutor": "DR. MOHD KHAIRULNAZRIN BIN MOHD NASIR"
+        },
+        {
+          "title": "tutorial",
+          "day": "Sunday",
+          "room": "DUMMY",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "MR. AZAHAR B. SEMAN"
         }
       ]
     },
@@ -79642,6 +80304,14 @@
           "begin_time": "09:00",
           "end_time": "11:00",
           "tutor": "DR. MOHD KHAIRULNAZRIN BIN MOHD NASIR"
+        },
+        {
+          "title": "tutorial",
+          "day": "Monday",
+          "room": "DUMMY",
+          "begin_time": "16:00",
+          "end_time": "17:00",
+          "tutor": "MRS THURAYA BT MOHD SAID@HASHIM"
         }
       ]
     },
@@ -79665,6 +80335,14 @@
           "begin_time": "09:00",
           "end_time": "11:00",
           "tutor": "DR. MOHD KHAIRULNAZRIN BIN MOHD NASIR"
+        },
+        {
+          "title": "tutorial",
+          "day": "Wednesday",
+          "room": "ABBKUL4",
+          "begin_time": "16:00",
+          "end_time": "17:00",
+          "tutor": "MR. ZAMRI BIN GHAZALI"
         }
       ]
     },
