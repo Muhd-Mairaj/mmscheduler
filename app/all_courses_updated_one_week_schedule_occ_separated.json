@@ -2098,7 +2098,7 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Saturday",
+          "day": "Sunday",
           "room": "CBS7",
           "begin_time": "09:00",
           "end_time": "17:00",
@@ -2106,7 +2106,7 @@
         },
         {
           "title": "lecture",
-          "day": "Sunday",
+          "day": "Saturday",
           "room": "CBS7",
           "begin_time": "09:00",
           "end_time": "17:00",
@@ -52960,7 +52960,7 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Saturday",
+          "day": "Sunday",
           "room": "CBS1112",
           "begin_time": "09:00",
           "end_time": "18:00",
@@ -52968,7 +52968,7 @@
         },
         {
           "title": "lecture",
-          "day": "Sunday",
+          "day": "Saturday",
           "room": "CBS1112",
           "begin_time": "09:00",
           "end_time": "18:00",
@@ -113791,6 +113791,102 @@
       ]
     }
   ],
+  "KQB7005": [
+    {
+      "module": "MEDICAL IMAGING",
+      "course_id": "KQB7005",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 35,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "REDCUBE1",
+          "begin_time": "11:00",
+          "end_time": "14:00",
+          "tutor": "ASSOCIATE PROF. IR. DR. LIEW YIH MIIN"
+        }
+      ]
+    },
+    {
+      "module": "MEDICAL IMAGING",
+      "course_id": "KQB7005",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 35,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "REDCUBE1",
+          "begin_time": "11:00",
+          "end_time": "14:00",
+          "tutor": "ASSOCIATE PROF. IR. DR. LIEW YIH MIIN"
+        }
+      ]
+    }
+  ],
+  "KQB7006": [
+    {
+      "module": "TISSUE ENGINEERING",
+      "course_id": "KQB7006",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 35,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "REDCUBE1",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "MADAM NURULASYIKIN BINTI ABD MAJID"
+        }
+      ]
+    },
+    {
+      "module": "TISSUE ENGINEERING",
+      "course_id": "KQB7006",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 35,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "REDCUBE1",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "MADAM NURULASYIKIN BINTI ABD MAJID"
+        }
+      ]
+    }
+  ],
   "KQB7008": [
     {
       "module": "ARTIFICIAL INTELLIGENCE IN MEDICINE",
@@ -113835,6 +113931,102 @@
           "begin_time": "12:00",
           "end_time": "15:00",
           "tutor": "ASSOCIATE PROF. IR. DR. AHMAD KHAIRI BIN ABDUL WAHAB"
+        }
+      ]
+    }
+  ],
+  "KQB7009": [
+    {
+      "module": "REHABILITATION ENGINEERING",
+      "course_id": "KQB7009",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 35,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "REDCUBE1",
+          "begin_time": "09:00",
+          "end_time": "12:00",
+          "tutor": "DR. NUR AFIQAH BINTI HASHIM"
+        }
+      ]
+    },
+    {
+      "module": "REHABILITATION ENGINEERING",
+      "course_id": "KQB7009",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 35,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "REDCUBE1",
+          "begin_time": "09:00",
+          "end_time": "12:00",
+          "tutor": "DR. NUR AFIQAH BINTI HASHIM"
+        }
+      ]
+    }
+  ],
+  "KQB7010": [
+    {
+      "module": "TELEMEDICINE",
+      "course_id": "KQB7010",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 35,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "REDCUBE1",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DATO  PROF. IR. DR. MOHAMMED RAFIQ BIN DATO  ABDUL KADIR"
+        }
+      ]
+    },
+    {
+      "module": "TELEMEDICINE",
+      "course_id": "KQB7010",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 35,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "REDCUBE1",
+          "begin_time": "14:00",
+          "end_time": "17:00",
+          "tutor": "DATO  PROF. IR. DR. MOHAMMED RAFIQ BIN DATO  ABDUL KADIR"
         }
       ]
     }
@@ -114847,6 +115039,77 @@
       ]
     }
   ],
+  "KQD7002": [
+    {
+      "module": "SAFETY, HEALTH AND ENVIRONMENTAL LEGISLATION IN MALAYSIA",
+      "course_id": "KQD7002",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 90,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "BKKK3",
+          "begin_time": "12:00",
+          "end_time": "15:00",
+          "tutor": "IR. DR. JEGALAKSHIMI A/P JEWARATNAM"
+        }
+      ]
+    },
+    {
+      "module": "SAFETY, HEALTH AND ENVIRONMENTAL LEGISLATION IN MALAYSIA",
+      "course_id": "KQD7002",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 90,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "BKKK3",
+          "begin_time": "12:00",
+          "end_time": "15:00",
+          "tutor": "IR. DR. JEGALAKSHIMI A/P JEWARATNAM"
+        }
+      ]
+    },
+    {
+      "module": "SAFETY, HEALTH AND ENVIRONMENTAL LEGISLATION IN MALAYSIA",
+      "course_id": "KQD7002",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 90,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "002-UG",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "BKKK3",
+          "begin_time": "12:00",
+          "end_time": "15:00",
+          "tutor": "IR. DR. JEGALAKSHIMI A/P JEWARATNAM"
+        }
+      ]
+    }
+  ],
   "KQD7003": [
     {
       "module": "OCCUPATIONAL AND ENVIRONMENTAL HEALTH IN ENGINEERING",
@@ -114943,6 +115206,77 @@
       ]
     }
   ],
+  "KQD7005": [
+    {
+      "module": "QUANTITATIVE RISK ASSESSMENT",
+      "course_id": "KQD7005",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 90,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "BKKK3",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "IR. DR. JEGALAKSHIMI A/P JEWARATNAM"
+        }
+      ]
+    },
+    {
+      "module": "QUANTITATIVE RISK ASSESSMENT",
+      "course_id": "KQD7005",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 90,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "BKKK3",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "IR. DR. JEGALAKSHIMI A/P JEWARATNAM"
+        }
+      ]
+    },
+    {
+      "module": "QUANTITATIVE RISK ASSESSMENT",
+      "course_id": "KQD7005",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 90,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "002-UG",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "BKKK3",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "IR. DR. JEGALAKSHIMI A/P JEWARATNAM"
+        }
+      ]
+    }
+  ],
   "KQD7006": [
     {
       "module": "HAZARD IDENTIFICATION AND EVALUATION",
@@ -115004,6 +115338,29 @@
       "examDuration": 7200,
       "levelCode": 4,
       "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "BKKK3",
+          "begin_time": "09:00",
+          "end_time": "12:00",
+          "tutor": "DR. FATHIAH BINTI MOHAMED ZUKI"
+        }
+      ]
+    },
+    {
+      "module": "ENVIRONMENTAL MONITORING AND ASSESSMENT",
+      "course_id": "KQD7007",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 90,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
       "activities": [
         {
           "title": "lecture",
@@ -115077,6 +115434,52 @@
       "examDuration": 7200,
       "levelCode": 4,
       "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "BKKK3",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "DR. MOHD IZZUDIN IZZAT BIN ZAINAL ABIDIN"
+        }
+      ]
+    },
+    {
+      "module": "HAZARDOUS WASTE CONTROL",
+      "course_id": "KQD7009",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 90,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "BKKK3",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "DR. MOHD IZZUDIN IZZAT BIN ZAINAL ABIDIN"
+        }
+      ]
+    },
+    {
+      "module": "HAZARDOUS WASTE CONTROL",
+      "course_id": "KQD7009",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 90,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "002-UG",
       "activities": [
         {
           "title": "lecture",
@@ -115534,6 +115937,52 @@
       "examDuration": null,
       "levelCode": 4,
       "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "BKKK3",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "DR. MOHD IZZUDIN IZZAT BIN ZAINAL ABIDIN"
+        }
+      ]
+    },
+    {
+      "module": "HAZARDOUS WASTE MANAGEMENT AND MINIMIZATION: INDUSTRIAL APPROACHES",
+      "course_id": "KQD7023",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 80,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "BKKK3",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "DR. MOHD IZZUDIN IZZAT BIN ZAINAL ABIDIN"
+        }
+      ]
+    },
+    {
+      "module": "HAZARDOUS WASTE MANAGEMENT AND MINIMIZATION: INDUSTRIAL APPROACHES",
+      "course_id": "KQD7023",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 80,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 4,
+      "occurence": "002-UG",
       "activities": [
         {
           "title": "lecture",
@@ -125470,15 +125919,15 @@
           "title": "lecture",
           "day": "Saturday",
           "room": "DK1",
-          "begin_time": "14:00",
-          "end_time": "17:00"
+          "begin_time": "09:00",
+          "end_time": "12:00"
         },
         {
           "title": "lecture",
           "day": "Saturday",
           "room": "DK1",
-          "begin_time": "09:00",
-          "end_time": "12:00"
+          "begin_time": "14:00",
+          "end_time": "17:00"
         }
       ]
     },
@@ -125499,15 +125948,15 @@
           "title": "lecture",
           "day": "Saturday",
           "room": "DK1",
-          "begin_time": "14:00",
-          "end_time": "17:00"
+          "begin_time": "09:00",
+          "end_time": "12:00"
         },
         {
           "title": "lecture",
           "day": "Saturday",
           "room": "DK1",
-          "begin_time": "09:00",
-          "end_time": "12:00"
+          "begin_time": "14:00",
+          "end_time": "17:00"
         }
       ]
     }
