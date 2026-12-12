@@ -113993,6 +113993,29 @@
       "continuousAssessmentWeightage": "50~50",
       "examDuration": 7200,
       "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "DK8",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "ASSOCIATE PROF. IR. DR. CHOW CHEE ONN"
+        }
+      ]
+    },
+    {
+      "module": "DATA  ANALYTICS",
+      "course_id": "KQC7016",
+      "credits": 3,
+      "yearPeriod": "2026/S1",
+      "overallTargetStudent": 60,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
       "occurence": "1M",
       "activities": [
         {
@@ -114173,6 +114196,29 @@
           "tutor": "DR. AZIMAH BINTI OMAR"
         }
       ]
+    },
+    {
+      "module": "POWER QUALITY",
+      "course_id": "KQC7022",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 60,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "DK7",
+          "begin_time": "12:00",
+          "end_time": "15:00",
+          "tutor": "DR. AZIMAH BINTI OMAR"
+        }
+      ]
     }
   ],
   "KQC7023": [
@@ -114271,6 +114317,54 @@
       ]
     }
   ],
+  "KQC7025": [
+    {
+      "module": "WIRELESS COMMUNICATION SYSTEMS",
+      "course_id": "KQC7025",
+      "credits": 3,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "DK7",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "DR. NORAISYAH BINTI MOHAMED SHAH"
+        }
+      ]
+    },
+    {
+      "module": "WIRELESS COMMUNICATION SYSTEMS",
+      "course_id": "KQC7025",
+      "credits": 3,
+      "yearPeriod": null,
+      "overallTargetStudent": null,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "DK7",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "DR. NORAISYAH BINTI MOHAMED SHAH"
+        }
+      ]
+    }
+  ],
   "KQC7026": [
     {
       "module": "ANTENNA AND PROPAGATION",
@@ -114309,6 +114403,29 @@
       "examDuration": 7200,
       "levelCode": 4,
       "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "DK7",
+          "begin_time": "09:00",
+          "end_time": "12:00",
+          "tutor": "PROF. DR. SULAIMAN WADI HARUN"
+        }
+      ]
+    },
+    {
+      "module": "OPTICAL DEVICES",
+      "course_id": "KQC7027",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 60,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
       "activities": [
         {
           "title": "lecture",
@@ -114392,6 +114509,29 @@
           "tutor": "ASSOCIATE PROF. IR. DR. JEEVAN A/L KANESAN"
         }
       ]
+    },
+    {
+      "module": "EMBEDDED SYSTEMS",
+      "course_id": "KQC7029",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 60,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "DK7",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "ASSOCIATE PROF. IR. DR. JEEVAN A/L KANESAN"
+        }
+      ]
     }
   ],
   "KQC7030": [
@@ -114407,6 +114547,29 @@
       "examDuration": 7200,
       "levelCode": 4,
       "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "ECC 7",
+          "begin_time": "12:00",
+          "end_time": "15:00",
+          "tutor": "PROFESSOR IR. DR. HARIKRISHNAN A/L RAMIAH"
+        }
+      ]
+    },
+    {
+      "module": "IC DESIGN",
+      "course_id": "KQC7030",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
       "activities": [
         {
           "title": "lecture",
@@ -114442,6 +114605,29 @@
           "tutor": "ASSOCIATE PROF. IR. DR. MAHIDZAL BIN DAHARI"
         }
       ]
+    },
+    {
+      "module": "INDUSTRIAL AUTOMATION AND ROBOTICS",
+      "course_id": "KQC7031",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 60,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "DK9",
+          "begin_time": "09:00",
+          "end_time": "12:00",
+          "tutor": "ASSOCIATE PROF. IR. DR. MAHIDZAL BIN DAHARI"
+        }
+      ]
     }
   ],
   "KQC7032": [
@@ -114457,6 +114643,29 @@
       "examDuration": 7200,
       "levelCode": 4,
       "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "DK7",
+          "begin_time": "12:00",
+          "end_time": "15:00",
+          "tutor": "MR. NORHAFIZAN BIN AHMAD"
+        }
+      ]
+    },
+    {
+      "module": "HUMAN FACTOR AND WORK MANAGEMENT",
+      "course_id": "KQC7032",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 40,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
       "activities": [
         {
           "title": "lecture",
@@ -114609,6 +114818,31 @@
           "begin_time": "15:00",
           "end_time": "18:00",
           "tutor": "ASSOCIATE PROF. IR. DR. JEEVAN A/L KANESAN"
+        }
+      ]
+    }
+  ],
+  "KQC7041": [
+    {
+      "module": "MODERN ANTENNA DESIGN AND PROPAGATION",
+      "course_id": "KQC7041",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 60,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": null,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "DK9",
+          "begin_time": "12:00",
+          "end_time": "15:00",
+          "tutor": "DR. MOHAMADARIFF BIN OTHMAN"
         }
       ]
     }
@@ -114964,6 +115198,29 @@
       "examDuration": 7200,
       "levelCode": 4,
       "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "DK7",
+          "begin_time": "12:00",
+          "end_time": "15:00",
+          "tutor": "MR. NORHAFIZAN BIN AHMAD"
+        }
+      ]
+    },
+    {
+      "module": "HUMAN FACTOR AND MANAGEMENT AT WORK PLACE",
+      "course_id": "KQD7014",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 90,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
       "activities": [
         {
           "title": "lecture",
@@ -115525,6 +115782,52 @@
           "tutor": "PROFESSOR IR. DR. NIK NAZRI BIN NIK GHAZALI"
         }
       ]
+    },
+    {
+      "module": "APPLIED MECHANICS",
+      "course_id": "KQK7005",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 130,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "DK4",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "PROFESSOR IR. DR. NIK NAZRI BIN NIK GHAZALI"
+        }
+      ]
+    },
+    {
+      "module": "APPLIED MECHANICS",
+      "course_id": "KQK7005",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 130,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "002-UG",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "DK4",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "PROFESSOR IR. DR. NIK NAZRI BIN NIK GHAZALI"
+        }
+      ]
     }
   ],
   "KQK7006": [
@@ -115540,6 +115843,52 @@
       "examDuration": 7200,
       "levelCode": 4,
       "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "DK4",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "PROF. DR. ANDRI ANDRIYANA"
+        }
+      ]
+    },
+    {
+      "module": "FATIGUE AND FRACTURE MECHANICS",
+      "course_id": "KQK7006",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 130,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "DK4",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "PROF. DR. ANDRI ANDRIYANA"
+        }
+      ]
+    },
+    {
+      "module": "FATIGUE AND FRACTURE MECHANICS",
+      "course_id": "KQK7006",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 130,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "002-UG",
       "activities": [
         {
           "title": "lecture",
@@ -115669,6 +116018,29 @@
           "tutor": "TS. DR. SOONG MING FOONG"
         }
       ]
+    },
+    {
+      "module": "SENSORS AND ACTUATORS",
+      "course_id": "KQK7009",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 60,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "DK4",
+          "begin_time": "08:00",
+          "end_time": "11:00",
+          "tutor": "TS. DR. SOONG MING FOONG"
+        }
+      ]
     }
   ],
   "KQK7011": [
@@ -115684,6 +116056,29 @@
       "examDuration": 7200,
       "levelCode": 4,
       "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "DK4",
+          "begin_time": "12:00",
+          "end_time": "15:00",
+          "tutor": "DR. MEOR MOHD FAISAL BIN MEOR ZULKIFLI"
+        }
+      ]
+    },
+    {
+      "module": "POWER PLANT ENGINEERING",
+      "course_id": "KQK7011",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 60,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
       "activities": [
         {
           "title": "lecture",
@@ -115719,6 +116114,29 @@
           "tutor": "DR. MUHAMMAD KHAIRI FAIZ BIN AHMAD HAIRUDDIN"
         }
       ]
+    },
+    {
+      "module": "SUSTAINABILITY ENERGY TECHNOLOGY",
+      "course_id": "KQK7012",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 60,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "DK5",
+          "begin_time": "08:00",
+          "end_time": "11:00",
+          "tutor": "DR. MUHAMMAD KHAIRI FAIZ BIN AHMAD HAIRUDDIN"
+        }
+      ]
     }
   ],
   "KQK7013": [
@@ -115734,6 +116152,29 @@
       "examDuration": 7200,
       "levelCode": 4,
       "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "ECC 8",
+          "begin_time": "12:00",
+          "end_time": "15:00",
+          "tutor": "DR. SIOW PEI YI"
+        }
+      ]
+    },
+    {
+      "module": "FINITE ELEMENT ANALYSIS",
+      "course_id": "KQK7013",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 60,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
       "activities": [
         {
           "title": "lecture",
@@ -115817,6 +116258,29 @@
           "tutor": "ASSOCIATE PROF. IR. DR. MOHD SAYUTI BIN AB KARIM"
         }
       ]
+    },
+    {
+      "module": "ADVANCED MANUFACTURING TECHNOLOGY",
+      "course_id": "KQK7015",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 60,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "DK5",
+          "begin_time": "12:00",
+          "end_time": "15:00",
+          "tutor": "ASSOCIATE PROF. IR. DR. MOHD SAYUTI BIN AB KARIM"
+        }
+      ]
     }
   ],
   "KQK7016": [
@@ -115880,6 +116344,29 @@
       "examDuration": 7200,
       "levelCode": 4,
       "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "DK6",
+          "begin_time": "12:00",
+          "end_time": "15:00",
+          "tutor": "PROFESSOR IR. DR. POO BALAN A/L GANESAN"
+        }
+      ]
+    },
+    {
+      "module": "PUMP CHARACTERISTICS AND APPLICATIONS",
+      "course_id": "KQK7017",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 60,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
       "activities": [
         {
           "title": "lecture",
@@ -115963,6 +116450,29 @@
           "tutor": "IR. TS. DR. YUEN CHOON WAH"
         }
       ]
+    },
+    {
+      "module": "ROAD SAFETY MANAGEMENT",
+      "course_id": "KQL7002",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "ORANGECUBE1",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "IR. TS. DR. YUEN CHOON WAH"
+        }
+      ]
     }
   ],
   "KQL7003": [
@@ -115988,6 +116498,29 @@
           "tutor": "DR. SUHANA BINTI KOTING"
         }
       ]
+    },
+    {
+      "module": "DATA ANALYTIC APPLICATIONS IN ROAD SAFETY",
+      "course_id": "KQL7003",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "ORANGECUBE1",
+          "begin_time": "15:00",
+          "end_time": "18:00",
+          "tutor": "DR. SUHANA BINTI KOTING"
+        }
+      ]
     }
   ],
   "KQL7004": [
@@ -116003,6 +116536,29 @@
       "examDuration": 7200,
       "levelCode": 4,
       "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "ORANGECUBE1",
+          "begin_time": "12:00",
+          "end_time": "15:00",
+          "tutor": "IR. DR. MOHD RASDAN BIN IBRAHIM"
+        }
+      ]
+    },
+    {
+      "module": "ROAD SAFETY AUDIT AND TRAFFIC RISK ANALYSIS",
+      "course_id": "KQL7004",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
       "activities": [
         {
           "title": "lecture",
@@ -116132,6 +116688,29 @@
           "tutor": "DR. ONN CHIU CHUEN"
         }
       ]
+    },
+    {
+      "module": "SUSTAINABLE TRANSPORT SYSTEM",
+      "course_id": "KQL7009",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 17,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "ORANGECUBE1",
+          "begin_time": "09:00",
+          "end_time": "12:00",
+          "tutor": "DR. ONN CHIU CHUEN"
+        }
+      ]
     }
   ],
   "KQL7010": [
@@ -116147,6 +116726,29 @@
       "examDuration": 7200,
       "levelCode": 4,
       "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "ECC 6",
+          "begin_time": "12:00",
+          "end_time": "15:00",
+          "tutor": "IR. TS. DR. YUEN CHOON WAH"
+        }
+      ]
+    },
+    {
+      "module": "TRAFFIC MODELLING, SIMULATION AND SAFETY",
+      "course_id": "KQL7010",
+      "credits": 3,
+      "yearPeriod": "2025/S2",
+      "overallTargetStudent": 17,
+      "level": "MASTER",
+      "faculty": "FACULTY OF ENGINEERING",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001M",
       "activities": [
         {
           "title": "lecture",
@@ -124868,15 +125470,15 @@
           "title": "lecture",
           "day": "Saturday",
           "room": "DK1",
-          "begin_time": "09:00",
-          "end_time": "12:00"
+          "begin_time": "14:00",
+          "end_time": "17:00"
         },
         {
           "title": "lecture",
           "day": "Saturday",
           "room": "DK1",
-          "begin_time": "14:00",
-          "end_time": "17:00"
+          "begin_time": "09:00",
+          "end_time": "12:00"
         }
       ]
     },
@@ -124897,15 +125499,15 @@
           "title": "lecture",
           "day": "Saturday",
           "room": "DK1",
-          "begin_time": "09:00",
-          "end_time": "12:00"
+          "begin_time": "14:00",
+          "end_time": "17:00"
         },
         {
           "title": "lecture",
           "day": "Saturday",
           "room": "DK1",
-          "begin_time": "14:00",
-          "end_time": "17:00"
+          "begin_time": "09:00",
+          "end_time": "12:00"
         }
       ]
     }
