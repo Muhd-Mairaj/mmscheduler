@@ -43983,14 +43983,14 @@
         {
           "title": "lecture",
           "day": "Tuesday",
-          "room": "STURP2",
+          "room": "STURP1",
           "begin_time": "09:00",
           "end_time": "13:00"
         },
         {
           "title": "lecture",
           "day": "Thursday",
-          "room": "STURP2",
+          "room": "STURP1",
           "begin_time": "09:00",
           "end_time": "13:00"
         }
@@ -44077,18 +44077,10 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "BK7",
-          "begin_time": "14:00",
-          "end_time": "16:00",
-          "tutor": "DR. YONG ADILAH BINTI SHAMSUL HARUMAIN"
-        },
-        {
-          "title": "lecture",
-          "day": "Thursday",
-          "room": "BK7",
-          "begin_time": "14:00",
-          "end_time": "16:00",
+          "day": "Monday",
+          "room": "BK5",
+          "begin_time": "09:00",
+          "end_time": "11:00",
           "tutor": "DR. YONG ADILAH BINTI SHAMSUL HARUMAIN"
         },
         {
@@ -44097,11 +44089,19 @@
           "room": "BK7",
           "begin_time": "14:00",
           "end_time": "16:00",
+          "tutor": "DR. YONG ADILAH BINTI SHAMSUL HARUMAIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BK5",
+          "begin_time": "09:00",
+          "end_time": "11:00",
           "tutor": "DR. TEH BOR TSONG"
         },
         {
           "title": "lecture",
-          "day": "Thursday",
+          "day": "Wednesday",
           "room": "BK7",
           "begin_time": "14:00",
           "end_time": "16:00",
@@ -44124,18 +44124,10 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "BK7",
-          "begin_time": "14:00",
-          "end_time": "16:00",
-          "tutor": "DR. YONG ADILAH BINTI SHAMSUL HARUMAIN"
-        },
-        {
-          "title": "lecture",
-          "day": "Thursday",
-          "room": "BK7",
-          "begin_time": "14:00",
-          "end_time": "16:00",
+          "day": "Monday",
+          "room": "BK5",
+          "begin_time": "09:00",
+          "end_time": "11:00",
           "tutor": "DR. YONG ADILAH BINTI SHAMSUL HARUMAIN"
         },
         {
@@ -44144,11 +44136,19 @@
           "room": "BK7",
           "begin_time": "14:00",
           "end_time": "16:00",
+          "tutor": "DR. YONG ADILAH BINTI SHAMSUL HARUMAIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "BK5",
+          "begin_time": "09:00",
+          "end_time": "11:00",
           "tutor": "DR. TEH BOR TSONG"
         },
         {
           "title": "lecture",
-          "day": "Thursday",
+          "day": "Wednesday",
           "room": "BK7",
           "begin_time": "14:00",
           "end_time": "16:00",
@@ -44173,18 +44173,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "BK3",
-          "begin_time": "11:00",
-          "end_time": "13:00",
+          "day": "Tuesday",
+          "room": "BKP3",
+          "begin_time": "14:00",
+          "end_time": "16:00",
           "tutor": "DR. NIK HAZWANI BINTI HASHIM @ NIK HASHIM"
         },
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "BK3",
-          "begin_time": "11:00",
-          "end_time": "13:00",
+          "day": "Thursday",
+          "room": "BKP3",
+          "begin_time": "14:00",
+          "end_time": "16:00",
           "tutor": "DR. NIK HAZWANI BINTI HASHIM @ NIK HASHIM"
         }
       ]
@@ -44204,18 +44204,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "BK3",
-          "begin_time": "11:00",
-          "end_time": "13:00",
+          "day": "Tuesday",
+          "room": "BKP3",
+          "begin_time": "14:00",
+          "end_time": "16:00",
           "tutor": "DR. NIK HAZWANI BINTI HASHIM @ NIK HASHIM"
         },
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "BK3",
-          "begin_time": "11:00",
-          "end_time": "13:00",
+          "day": "Thursday",
+          "room": "BKP3",
+          "begin_time": "14:00",
+          "end_time": "16:00",
           "tutor": "DR. NIK HAZWANI BINTI HASHIM @ NIK HASHIM"
         }
       ]
@@ -44897,7 +44897,7 @@
         {
           "title": "lecture",
           "day": "Tuesday",
-          "room": "STURP4",
+          "room": "STURP2",
           "begin_time": "09:00",
           "end_time": "13:00",
           "tutor": "DR. NUR AULIA ROSNI"
@@ -44905,7 +44905,7 @@
         {
           "title": "lecture",
           "day": "Thursday",
-          "room": "STURP4",
+          "room": "STURP2",
           "begin_time": "09:00",
           "end_time": "13:00",
           "tutor": "DR. NUR AULIA ROSNI"
