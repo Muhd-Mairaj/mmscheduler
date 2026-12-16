@@ -4182,6 +4182,29 @@
           "tutor": "DR. FARZANA PARVEEN TAJUDEEN"
         }
       ]
+    },
+    {
+      "module": "BUSINESS ANALYTICS FOR MANAGERS",
+      "course_id": "AA117009",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 30,
+      "level": "MASTER",
+      "faculty": "FACULTY OF BUSINESS AND ECONOMICS",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "CBS10",
+          "begin_time": "10:00",
+          "end_time": "13:00",
+          "tutor": "DR. FARZANA PARVEEN TAJUDEEN"
+        }
+      ]
     }
   ],
   "AA117010": [
@@ -4202,6 +4225,29 @@
           "title": "lecture",
           "day": "Wednesday",
           "room": "CBSCL",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "DR. AZMIN AZLIZA BINTI AZIZ"
+        }
+      ]
+    },
+    {
+      "module": "STATISTICAL ANALYSIS",
+      "course_id": "AA117010",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 50,
+      "level": "MASTER",
+      "faculty": "FACULTY OF BUSINESS AND ECONOMICS",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "CBSCL4",
           "begin_time": "18:00",
           "end_time": "21:00",
           "tutor": "DR. AZMIN AZLIZA BINTI AZIZ"
@@ -4231,6 +4277,28 @@
           "end_time": "21:00"
         }
       ]
+    },
+    {
+      "module": "LEADERSHIP IN ORGANISATION",
+      "course_id": "AA117011",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 30,
+      "level": "MASTER",
+      "faculty": "FACULTY OF BUSINESS AND ECONOMICS",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "CDK5",
+          "begin_time": "18:00",
+          "end_time": "21:00"
+        }
+      ]
     }
   ],
   "AA117012": [
@@ -4246,6 +4314,29 @@
       "examDuration": 7200,
       "levelCode": 4,
       "occurence": "1",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "CDK4",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "ASSOCIATE PROF. DR. KANAGI A/P KANAPATHY"
+        }
+      ]
+    },
+    {
+      "module": "GLOBAL SUPPLY CHAIN MANAGEMENT",
+      "course_id": "AA117012",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 30,
+      "level": "MASTER",
+      "faculty": "FACULTY OF BUSINESS AND ECONOMICS",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
       "activities": [
         {
           "title": "lecture",
@@ -50722,7 +50813,7 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "STSBT4",
           "begin_time": "09:00",
           "end_time": "17:00",
@@ -50730,7 +50821,7 @@
         },
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "STSBT4",
           "begin_time": "09:00",
           "end_time": "17:00",
@@ -50738,7 +50829,7 @@
         },
         {
           "title": "tutorial",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "STSBT4",
           "begin_time": "17:00",
           "end_time": "18:00",
@@ -50746,7 +50837,7 @@
         },
         {
           "title": "tutorial",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "STSBT4",
           "begin_time": "17:00",
           "end_time": "18:00",
@@ -56125,6 +56216,29 @@
           "tutor": "DR. ONG LIN DAR"
         }
       ]
+    },
+    {
+      "module": "HUMAN CAPITAL MANAGEMENT",
+      "course_id": "CQC7006",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 80,
+      "level": "MASTER",
+      "faculty": "FACULTY OF BUSINESS AND ECONOMICS",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "EDK3",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "DR. LEE SU TENG"
+        }
+      ]
     }
   ],
   "CQC7007": [
@@ -56252,6 +56366,14 @@
         {
           "title": "lecture",
           "day": "Monday",
+          "room": "CBS1112",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "DR. MUHUMMAD KHAIRUL ISLAM"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
           "room": "CBS1112",
           "begin_time": "18:00",
           "end_time": "21:00",
@@ -57549,6 +57671,28 @@
           "title": "lecture",
           "day": "Friday",
           "room": "CBS45",
+          "begin_time": "18:00",
+          "end_time": "21:00"
+        }
+      ]
+    },
+    {
+      "module": "LEADERSHIP IN ORGANIZATION",
+      "course_id": "CQD7012",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 30,
+      "level": "MASTER",
+      "faculty": "FACULTY OF BUSINESS AND ECONOMICS",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "CDK5",
           "begin_time": "18:00",
           "end_time": "21:00"
         }
@@ -80971,7 +81115,7 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "ONLINE",
           "begin_time": "17:00",
           "end_time": "18:00",
@@ -80979,7 +81123,7 @@
         },
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "ONLINE",
           "begin_time": "17:00",
           "end_time": "18:00",
@@ -103005,13 +103149,6 @@
           "day": "Wednesday",
           "room": "BS25",
           "begin_time": "15:00",
-          "end_time": "18:00"
-        },
-        {
-          "title": "lecture",
-          "day": "Wednesday",
-          "room": "BS25",
-          "begin_time": "15:00",
           "end_time": "18:00",
           "tutor": "DR. MOHAMMAD ABDELHAMID SALEM QATAWNEH"
         },
@@ -103046,13 +103183,6 @@
       "levelCode": 4,
       "occurence": "2",
       "activities": [
-        {
-          "title": "lecture",
-          "day": "Wednesday",
-          "room": "BS29",
-          "begin_time": "15:00",
-          "end_time": "18:00"
-        },
         {
           "title": "lecture",
           "day": "Wednesday",
@@ -146649,14 +146779,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "DK1",
-          "begin_time": "08:00",
-          "end_time": "17:00",
-          "tutor": "DR. LEE WAN LING"
-        },
-        {
-          "title": "lecture",
           "day": "Thursday",
           "room": "DK1",
           "begin_time": "08:00",
@@ -146682,6 +146804,14 @@
         {
           "title": "lecture",
           "day": "Tuesday",
+          "room": "DK1",
+          "begin_time": "08:00",
+          "end_time": "17:00",
+          "tutor": "DR. LEE WAN LING"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
           "room": "DK1",
           "begin_time": "08:00",
           "end_time": "17:00",
@@ -146944,14 +147074,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "DK1",
-          "begin_time": "08:00",
-          "end_time": "17:00",
-          "tutor": "DR. CHUI PING LEI"
-        },
-        {
-          "title": "lecture",
           "day": "Thursday",
           "room": "DK1",
           "begin_time": "08:00",
@@ -146981,31 +147103,14 @@
           "begin_time": "08:00",
           "end_time": "17:00",
           "tutor": "DR. CHUI PING LEI"
-        }
-      ]
-    }
-  ],
-  "MQE7014": [
-    {
-      "module": "ASSESSMENT",
-      "course_id": "MQE7014",
-      "credits": 3,
-      "yearPeriod": "2026/S1",
-      "overallTargetStudent": 55,
-      "level": "MASTER",
-      "faculty": "FACULTY OF MEDICINE",
-      "continuousAssessmentWeightage": "100~0",
-      "examDuration": null,
-      "levelCode": 4,
-      "occurence": "1",
-      "activities": [
+        },
         {
           "title": "lecture",
           "day": "Wednesday",
-          "room": "CUBE",
-          "begin_time": "16:00",
-          "end_time": "19:00",
-          "tutor": "DR. HONG WEI-HAN"
+          "room": "DK1",
+          "begin_time": "08:00",
+          "end_time": "17:00",
+          "tutor": "DR. CHUI PING LEI"
         }
       ]
     }
@@ -147830,7 +147935,7 @@
           "room": "DPSPMFOM",
           "begin_time": "14:00",
           "end_time": "17:00",
-          "tutor": "PROF. DR. NIRMALA A/P BHOO PATHY"
+          "tutor": "PROF. DR. RAFDZAH BINTI AHMAD ZAKI"
         },
         {
           "title": "lecture",
@@ -147838,7 +147943,7 @@
           "room": "DPSPMFOM",
           "begin_time": "14:00",
           "end_time": "17:00",
-          "tutor": "PROF. DR. RAFDZAH BINTI AHMAD ZAKI"
+          "tutor": "PROF. DR. NIRMALA A/P BHOO PATHY"
         }
       ]
     }
@@ -171581,18 +171686,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "BBOXPE",
-          "begin_time": "15:30",
-          "end_time": "17:00",
-          "tutor": "DR. TAN CHAI CHEN"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "BBOXPE",
           "begin_time": "10:30",
           "end_time": "12:00",
+          "tutor": "DR. TAN CHAI CHEN"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BBOXPE",
+          "begin_time": "15:30",
+          "end_time": "17:00",
           "tutor": "DR. TAN CHAI CHEN"
         }
       ]
@@ -173099,18 +173204,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "STBPE",
-          "begin_time": "15:30",
-          "end_time": "17:00",
-          "tutor": "MR. MOHAMMAD KHAIRI MOKTHAR"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "STAPE",
           "begin_time": "10:30",
           "end_time": "12:00",
+          "tutor": "MR. MOHAMMAD KHAIRI MOKTHAR"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "STBPE",
+          "begin_time": "15:30",
+          "end_time": "17:00",
           "tutor": "MR. MOHAMMAD KHAIRI MOKTHAR"
         }
       ]
@@ -180185,18 +180290,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "BKD320",
-          "begin_time": "16:00",
-          "end_time": "17:00",
-          "tutor": "ASSOCIATE PROF. DR. DESMOND ANG TECK CHYE"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "BKD320",
           "begin_time": "16:00",
           "end_time": "18:00",
+          "tutor": "ASSOCIATE PROF. DR. DESMOND ANG TECK CHYE"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BKD320",
+          "begin_time": "16:00",
+          "end_time": "17:00",
           "tutor": "ASSOCIATE PROF. DR. DESMOND ANG TECK CHYE"
         }
       ]
@@ -184015,16 +184120,16 @@
           "title": "lab",
           "day": "Wednesday",
           "room": "MFT1FIZIK",
-          "begin_time": "14:00",
-          "end_time": "17:00",
+          "begin_time": "11:00",
+          "end_time": "14:00",
           "tutor": "PROF. DR. ZURINA BINTI OSMAN"
         },
         {
           "title": "lab",
           "day": "Wednesday",
           "room": "MFT1FIZIK",
-          "begin_time": "11:00",
-          "end_time": "14:00",
+          "begin_time": "14:00",
+          "end_time": "17:00",
           "tutor": "PROF. DR. ZURINA BINTI OSMAN"
         }
       ]
@@ -184172,7 +184277,7 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "BSFA",
           "begin_time": "16:00",
           "end_time": "17:00",
@@ -184180,7 +184285,7 @@
         },
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "BSFA",
           "begin_time": "16:00",
           "end_time": "17:00",
@@ -184265,7 +184370,7 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "BSFA",
           "begin_time": "16:00",
           "end_time": "17:00",
@@ -184273,7 +184378,7 @@
         },
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "BSFA",
           "begin_time": "16:00",
           "end_time": "17:00",
@@ -185576,17 +185681,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "BSFCIS",
-          "begin_time": "15:00",
+          "begin_time": "16:00",
           "end_time": "17:00",
           "tutor": "DR. UNGKU FERWANI SALWA BINTI UNGKU IBRAHIM"
         },
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "BSFCIS",
-          "begin_time": "16:00",
+          "begin_time": "15:00",
           "end_time": "17:00",
           "tutor": "DR. UNGKU FERWANI SALWA BINTI UNGKU IBRAHIM"
         }
@@ -191802,18 +191907,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "DKVANDAKDK",
-          "begin_time": "16:00",
-          "end_time": "17:00",
-          "tutor": "ASSOCIATE PROF. DR. ZAZALI BIN ALIAS"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "DKCEMPAKAKDK",
           "begin_time": "10:00",
           "end_time": "12:00",
+          "tutor": "ASSOCIATE PROF. DR. ZAZALI BIN ALIAS"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "DKVANDAKDK",
+          "begin_time": "16:00",
+          "end_time": "17:00",
           "tutor": "ASSOCIATE PROF. DR. ZAZALI BIN ALIAS"
         }
       ]
@@ -191833,18 +191938,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "DKVANDAKDK",
-          "begin_time": "16:00",
-          "end_time": "17:00",
-          "tutor": "ASSOCIATE PROF. DR. ZAZALI BIN ALIAS"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "DKCEMPAKAKDK",
           "begin_time": "10:00",
           "end_time": "12:00",
+          "tutor": "ASSOCIATE PROF. DR. ZAZALI BIN ALIAS"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "DKVANDAKDK",
+          "begin_time": "16:00",
+          "end_time": "17:00",
           "tutor": "ASSOCIATE PROF. DR. ZAZALI BIN ALIAS"
         }
       ]
@@ -196885,7 +196990,7 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "DKM2ISM",
           "begin_time": "16:00",
           "end_time": "18:00",
@@ -196893,7 +196998,7 @@
         },
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "DKM2ISM",
           "begin_time": "16:00",
           "end_time": "18:00",
@@ -196978,7 +197083,7 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "DKM2ISM",
           "begin_time": "16:00",
           "end_time": "18:00",
@@ -196986,7 +197091,7 @@
         },
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "DKM2ISM",
           "begin_time": "16:00",
           "end_time": "18:00",
@@ -197516,7 +197621,7 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "DKM1ISM",
           "begin_time": "16:00",
           "end_time": "18:00",
@@ -197524,7 +197629,7 @@
         },
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "DKM1ISM",
           "begin_time": "16:00",
           "end_time": "18:00",
@@ -197547,7 +197652,7 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "DKM1ISM",
           "begin_time": "16:00",
           "end_time": "18:00",
@@ -197555,7 +197660,7 @@
         },
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "DKM1ISM",
           "begin_time": "16:00",
           "end_time": "18:00",
@@ -197578,7 +197683,7 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "DKM1ISM",
           "begin_time": "16:00",
           "end_time": "18:00",
@@ -197586,7 +197691,7 @@
         },
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "DKM1ISM",
           "begin_time": "16:00",
           "end_time": "18:00",
@@ -201487,7 +201592,7 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "DKCEMPAKAKDK",
           "begin_time": "16:00",
           "end_time": "18:00",
@@ -201495,7 +201600,7 @@
         },
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "DKCEMPAKAKDK",
           "begin_time": "16:00",
           "end_time": "18:00",
@@ -201518,7 +201623,7 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "DKCEMPAKAKDK",
           "begin_time": "16:00",
           "end_time": "18:00",
@@ -201526,7 +201631,7 @@
         },
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "DKCEMPAKAKDK",
           "begin_time": "16:00",
           "end_time": "18:00",
@@ -201883,14 +201988,14 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "DKM4ISM",
           "begin_time": "18:00",
           "end_time": "20:00"
         },
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "DKM4ISM",
           "begin_time": "18:00",
           "end_time": "20:00"
@@ -204596,14 +204701,6 @@
           "room": "BKBT17ISB",
           "begin_time": "14:00",
           "end_time": "17:00",
-          "tutor": "DR. JASMINE ELANIE BINTI KHAIRAT"
-        },
-        {
-          "title": "lecture",
-          "day": "Wednesday",
-          "room": "BKBT17ISB",
-          "begin_time": "14:00",
-          "end_time": "17:00",
           "tutor": "DR. NUR ARDIYANA BINTI REJAB"
         }
       ]
@@ -206469,7 +206566,7 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "BTSB4ISB",
           "begin_time": "17:00",
           "end_time": "18:00",
@@ -206477,7 +206574,7 @@
         },
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "BTSB4ISB",
           "begin_time": "17:00",
           "end_time": "18:00",
@@ -206661,7 +206758,7 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "ONLINE",
           "begin_time": "17:00",
           "end_time": "18:00",
@@ -206669,7 +206766,7 @@
         },
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "ONLINE",
           "begin_time": "17:00",
           "end_time": "18:00",
@@ -206862,7 +206959,7 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
+          "day": "Monday",
           "room": "DKFIZIK",
           "begin_time": "17:00",
           "end_time": "18:00",
@@ -206870,7 +206967,7 @@
         },
         {
           "title": "lecture",
-          "day": "Monday",
+          "day": "Wednesday",
           "room": "DKFIZIK",
           "begin_time": "17:00",
           "end_time": "18:00",
@@ -217154,13 +217251,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "BSSEPANGGIL",
-          "begin_time": "15:00",
-          "end_time": "17:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "BSMERJAGUNG",
           "begin_time": "10:00",
@@ -217174,6 +217264,13 @@
           "begin_time": "13:00",
           "end_time": "15:00",
           "tutor": "MISS KOH YI CHERN"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BSSEPANGGIL",
+          "begin_time": "15:00",
+          "end_time": "17:00"
         }
       ]
     }
@@ -228315,17 +228412,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 17",
-          "begin_time": "16:00",
-          "end_time": "17:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBK 17",
           "begin_time": "14:00",
           "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBK 17",
+          "begin_time": "16:00",
+          "end_time": "17:00"
         }
       ]
     },
@@ -228609,17 +228706,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBK 26",
-          "begin_time": "16:00",
-          "end_time": "18:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "ABAUDI",
           "begin_time": "12:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBK 26",
+          "begin_time": "16:00",
+          "end_time": "18:00"
         }
       ]
     },
@@ -229048,17 +229145,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "ABBS 2",
-          "begin_time": "15:00",
-          "end_time": "17:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "ABBK 17",
           "begin_time": "10:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "ABBS 2",
+          "begin_time": "15:00",
+          "end_time": "17:00"
         }
       ]
     }
@@ -229951,17 +230048,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "DKB",
-          "begin_time": "16:00",
+          "day": "Monday",
+          "room": "DKA",
+          "begin_time": "15:00",
           "end_time": "17:00",
           "tutor": "ASSOCIATE PROF. DR. NADHRATUL WARDAH BINTI HJ. SALMAN"
         },
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "DKA",
-          "begin_time": "15:00",
+          "day": "Wednesday",
+          "room": "DKB",
+          "begin_time": "16:00",
           "end_time": "17:00",
           "tutor": "ASSOCIATE PROF. DR. NADHRATUL WARDAH BINTI HJ. SALMAN"
         }
@@ -229982,17 +230079,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "DKB",
-          "begin_time": "16:00",
+          "day": "Monday",
+          "room": "DKA",
+          "begin_time": "15:00",
           "end_time": "17:00",
           "tutor": "ASSOCIATE PROF. DR. NADHRATUL WARDAH BINTI HJ. SALMAN"
         },
         {
           "title": "lecture",
-          "day": "Monday",
-          "room": "DKA",
-          "begin_time": "15:00",
+          "day": "Wednesday",
+          "room": "DKB",
+          "begin_time": "16:00",
           "end_time": "17:00",
           "tutor": "ASSOCIATE PROF. DR. NADHRATUL WARDAH BINTI HJ. SALMAN"
         }
@@ -231834,17 +231931,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "BS2",
-          "begin_time": "16:00",
-          "end_time": "17:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "BS1",
           "begin_time": "14:00",
           "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BS2",
+          "begin_time": "16:00",
+          "end_time": "17:00"
         }
       ]
     },
@@ -231863,17 +231960,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "BS2",
-          "begin_time": "16:00",
-          "end_time": "17:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "BS1",
           "begin_time": "14:00",
           "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BS2",
+          "begin_time": "16:00",
+          "end_time": "17:00"
         }
       ]
     }
@@ -233805,17 +233902,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "DKA",
-          "begin_time": "15:00",
-          "end_time": "17:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "DKA",
           "begin_time": "14:00",
           "end_time": "15:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "DKA",
+          "begin_time": "15:00",
+          "end_time": "17:00"
         }
       ]
     },
@@ -233834,17 +233931,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Wednesday",
-          "room": "DKA",
-          "begin_time": "15:00",
-          "end_time": "17:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "DKA",
           "begin_time": "14:00",
           "end_time": "15:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "DKA",
+          "begin_time": "15:00",
+          "end_time": "17:00"
         }
       ]
     }
@@ -243350,6 +243447,31 @@
       ]
     }
   ],
+  "WOA7019": [
+    {
+      "module": "AUGMENTED REALITY",
+      "course_id": "WOA7019",
+      "credits": 3,
+      "yearPeriod": "2026/R2",
+      "overallTargetStudent": 82,
+      "level": "MASTER",
+      "faculty": "FACULTY OF COMPUTER SCIENCE AND INFORMATION TECHNOLOGY",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "002",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "MM1",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "ASSOCIATE PROF. DR. NOR ANIZA BINTI ABDULLAH"
+        }
+      ]
+    }
+  ],
   "WOC7004": [
     {
       "module": "ARCHITECTING SOFTWARE SYSTEMS",
@@ -243747,6 +243869,29 @@
           "begin_time": "18:00",
           "end_time": "21:00",
           "tutor": "ASSOCIATE PROF. DR. AMIRRUDIN BIN KAMSIN"
+        }
+      ]
+    },
+    {
+      "module": "RESEARCH METHODOLOGY",
+      "course_id": "WOX7001",
+      "credits": 3,
+      "yearPeriod": "2026/R2",
+      "overallTargetStudent": 765,
+      "level": "MASTER",
+      "faculty": "FACULTY OF COMPUTER SCIENCE AND INFORMATION TECHNOLOGY",
+      "continuousAssessmentWeightage": "100~0",
+      "examDuration": null,
+      "levelCode": 4,
+      "occurence": "008",
+      "activities": [
+        {
+          "title": "online",
+          "day": "Wednesday",
+          "room": "ONLINE",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "PROF. DR. NOR LIYANA BT MOHD SHUIB"
         }
       ]
     },
@@ -245861,6 +246006,52 @@
       "continuousAssessmentWeightage": "50~50",
       "examDuration": 7200,
       "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "DK1",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "DR. LIM CHEE KAU"
+        }
+      ]
+    },
+    {
+      "module": "INTELLIGENT COMPUTATION",
+      "course_id": "WQF7003",
+      "credits": 4,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 182,
+      "level": "MASTER",
+      "faculty": "FACULTY OF COMPUTER SCIENCE AND INFORMATION TECHNOLOGY",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
+      "occurence": "002",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "DK1",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "DR. LIM CHEE KAU"
+        }
+      ]
+    },
+    {
+      "module": "INTELLIGENT COMPUTATION",
+      "course_id": "WQF7003",
+      "credits": 4,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 182,
+      "level": "MASTER",
+      "faculty": "FACULTY OF COMPUTER SCIENCE AND INFORMATION TECHNOLOGY",
+      "continuousAssessmentWeightage": "50~50",
+      "examDuration": 7200,
+      "levelCode": 4,
       "occurence": "003",
       "activities": [
         {
@@ -245886,6 +246077,29 @@
       "continuousAssessmentWeightage": "60~40",
       "examDuration": null,
       "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "MM4",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "DR. MUHAMMAD SHAHREEZA SAFIRUZ BIN KASSIM"
+        }
+      ]
+    },
+    {
+      "module": "DATA ANALYTICS IN ARTIFICIAL INTELLIGENCE",
+      "course_id": "WQF7004",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 189,
+      "level": "MASTER",
+      "faculty": "FACULTY OF COMPUTER SCIENCE AND INFORMATION TECHNOLOGY",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": null,
+      "levelCode": 4,
       "occurence": "002",
       "activities": [
         {
@@ -245894,6 +246108,76 @@
           "room": "MM4",
           "begin_time": "11:00",
           "end_time": "14:00"
+        }
+      ]
+    },
+    {
+      "module": "DATA ANALYTICS IN ARTIFICIAL INTELLIGENCE",
+      "course_id": "WQF7004",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 189,
+      "level": "MASTER",
+      "faculty": "FACULTY OF COMPUTER SCIENCE AND INFORMATION TECHNOLOGY",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": null,
+      "levelCode": 4,
+      "occurence": "003",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "MM4",
+          "begin_time": "18:00",
+          "end_time": "21:00"
+        }
+      ]
+    }
+  ],
+  "WQF7005": [
+    {
+      "module": "DATA PRIVACY AND ARTIFICIAL INTELLIGENCE ETHICS",
+      "course_id": "WQF7005",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 182,
+      "level": "MASTER",
+      "faculty": "FACULTY OF COMPUTER SCIENCE AND INFORMATION TECHNOLOGY",
+      "continuousAssessmentWeightage": "70~30",
+      "examDuration": null,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BK",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "DR. ERMA RAHAYU BINTI MOHD FAIZAL ABDULLAH"
+        }
+      ]
+    },
+    {
+      "module": "DATA PRIVACY AND ARTIFICIAL INTELLIGENCE ETHICS",
+      "course_id": "WQF7005",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 182,
+      "level": "MASTER",
+      "faculty": "FACULTY OF COMPUTER SCIENCE AND INFORMATION TECHNOLOGY",
+      "continuousAssessmentWeightage": "70~30",
+      "examDuration": null,
+      "levelCode": 4,
+      "occurence": "003",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Monday",
+          "room": "MM1",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "DR. UNAIZAH HANUM BINTI OBAIDELLAH"
         }
       ]
     }
@@ -246003,6 +246287,29 @@
       "continuousAssessmentWeightage": "70~30",
       "examDuration": 7200,
       "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BK",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "ASSOCIATE PROF. DR. NORISMA BINTI IDRIS"
+        }
+      ]
+    },
+    {
+      "module": "NATURAL LANGUAGE PROCESSING",
+      "course_id": "WQF7007",
+      "credits": 4,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 282,
+      "level": "MASTER",
+      "faculty": "FACULTY OF COMPUTER SCIENCE AND INFORMATION TECHNOLOGY",
+      "continuousAssessmentWeightage": "70~30",
+      "examDuration": 7200,
+      "levelCode": 4,
       "occurence": "003",
       "activities": [
         {
@@ -246011,6 +246318,31 @@
           "room": "DK1",
           "begin_time": "15:00",
           "end_time": "18:00"
+        }
+      ]
+    }
+  ],
+  "WQF7008": [
+    {
+      "module": "PRACTICAL DEEP LEARNING",
+      "course_id": "WQF7008",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 62,
+      "level": "MASTER",
+      "faculty": "FACULTY OF COMPUTER SCIENCE AND INFORMATION TECHNOLOGY",
+      "continuousAssessmentWeightage": "60~40",
+      "examDuration": null,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "MM3",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "ASSOCIATE PROF. TS. DR. AZNUL QALID BIN MD SABRI"
         }
       ]
     }
@@ -246059,6 +246391,31 @@
           "begin_time": "11:00",
           "end_time": "14:00",
           "tutor": "PROF. DR. LOO CHU KIONG"
+        }
+      ]
+    }
+  ],
+  "WQF7010": [
+    {
+      "module": "ROBOTICS AND AUTOMATION",
+      "course_id": "WQF7010",
+      "credits": 3,
+      "yearPeriod": "2026/S2",
+      "overallTargetStudent": 92,
+      "level": "MASTER",
+      "faculty": "FACULTY OF COMPUTER SCIENCE AND INFORMATION TECHNOLOGY",
+      "continuousAssessmentWeightage": "70~30",
+      "examDuration": null,
+      "levelCode": 4,
+      "occurence": "001",
+      "activities": [
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "MM8",
+          "begin_time": "18:00",
+          "end_time": "21:00",
+          "tutor": "DR. ZATI HAKIM BINTI AZIZUL HASAN"
         }
       ]
     }
