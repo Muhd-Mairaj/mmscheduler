@@ -23480,14 +23480,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "PUSTAKAY",
-          "begin_time": "15:00",
-          "end_time": "17:00",
-          "tutor": "MISS CHIN SZE YUIN"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "HIMAWARI",
           "begin_time": "09:00",
@@ -23500,6 +23492,14 @@
           "room": "BILIKSEP1",
           "begin_time": "09:00",
           "end_time": "11:00",
+          "tutor": "MISS CHIN SZE YUIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "PUSTAKAY",
+          "begin_time": "15:00",
+          "end_time": "17:00",
           "tutor": "MISS CHIN SZE YUIN"
         }
       ]
@@ -56025,29 +56025,6 @@
       "continuousAssessmentWeightage": "60~40",
       "examDuration": 7200,
       "levelCode": 4,
-      "occurence": "3",
-      "activities": [
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "09:00",
-          "end_time": "18:00",
-          "tutor": "PROF. DR. YONG CHEN CHEN"
-        }
-      ]
-    },
-    {
-      "module": "ECONOMICS FOR MANAGERS",
-      "course_id": "CQC7002",
-      "credits": 3,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 100,
-      "level": "MASTER",
-      "faculty": "FACULTY OF BUSINESS AND ECONOMICS",
-      "continuousAssessmentWeightage": "60~40",
-      "examDuration": 7200,
-      "levelCode": 4,
       "occurence": "001",
       "activities": [
         {
@@ -65428,14 +65405,6 @@
       "levelCode": 3,
       "occurence": "1",
       "activities": [
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "15:00",
-          "end_time": "17:00",
-          "tutor": "DR. SALMAH BINTI KARMAN"
-        },
         {
           "title": "lecture",
           "day": "Friday",
@@ -103189,14 +103158,6 @@
           "room": "BSJSE",
           "begin_time": "15:00",
           "end_time": "18:00",
-          "tutor": "DR. MOHAMAD KHALID BIN BAHRUDIN"
-        },
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "BSJSE",
-          "begin_time": "15:00",
-          "end_time": "18:00",
           "tutor": "ASSOCIATE PROF. DR. FAIZURI BIN ABD. LATIF"
         },
         {
@@ -103494,14 +103455,6 @@
       "levelCode": 4,
       "occurence": "1",
       "activities": [
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "BSJSP",
-          "begin_time": "15:00",
-          "end_time": "18:00",
-          "tutor": "ASSOCIATE PROF. DR. SUHAILI BIN SARIF"
-        },
         {
           "title": "lecture",
           "day": "Friday",
@@ -114385,15 +114338,15 @@
           "title": "lecture",
           "day": "Friday",
           "room": "BK102",
-          "begin_time": "17:00",
-          "end_time": "18:00"
+          "begin_time": "10:00",
+          "end_time": "12:00"
         },
         {
           "title": "lecture",
           "day": "Friday",
           "room": "BK102",
-          "begin_time": "10:00",
-          "end_time": "12:00"
+          "begin_time": "17:00",
+          "end_time": "18:00"
         }
       ]
     },
@@ -139796,32 +139749,6 @@
       ]
     }
   ],
-  "MDC1002": [
-    {
-      "module": "INTRODUCTION TO BIOCHEMISTRY",
-      "course_id": "MDC1002",
-      "credits": 3,
-      "yearPeriod": "2026D/D1",
-      "overallTargetStudent": 35,
-      "level": "DIPLOMA",
-      "faculty": "FACULTY OF MEDICINE",
-      "continuousAssessmentWeightage": "40~60",
-      "examDuration": null,
-      "levelCode": 2,
-      "occurence": "1",
-      "activities": [
-        {
-          "title": "exam",
-          "day": "Friday",
-          "room": "A1",
-          "begin_time": "15:00",
-          "end_time": "18:00",
-          "start_date": "18/12/2026",
-          "end_date": "18/12/2026"
-        }
-      ]
-    }
-  ],
   "MDC1013": [
     {
       "module": "CELL BIOLOGY & PRINCIPLES OF GENETIC",
@@ -143538,14 +143465,6 @@
         },
         {
           "title": "online",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "15:00",
-          "end_time": "17:00",
-          "tutor": "PROF. HESHAM MAHYOUB SARHAN AL-MEKHLAFI"
-        },
-        {
-          "title": "online",
           "day": "Tuesday",
           "room": "ONLINE",
           "begin_time": "09:00",
@@ -145848,14 +145767,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "SEMROOM1",
-          "begin_time": "14:30",
-          "end_time": "16:30",
-          "tutor": "DR. TAN LI KUO"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "SEMROOM1",
           "begin_time": "14:30",
@@ -146663,14 +146574,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "DK1",
-          "begin_time": "08:00",
-          "end_time": "17:00",
-          "tutor": "DR. LEE WAN LING"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "DK1",
           "begin_time": "08:00",
@@ -146696,6 +146599,14 @@
         {
           "title": "lecture",
           "day": "Thursday",
+          "room": "DK1",
+          "begin_time": "08:00",
+          "end_time": "17:00",
+          "tutor": "DR. LEE WAN LING"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
           "room": "DK1",
           "begin_time": "08:00",
           "end_time": "17:00",
@@ -146958,14 +146869,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "DK1",
-          "begin_time": "08:00",
-          "end_time": "17:00",
-          "tutor": "DR. CHUI PING LEI"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "DK1",
           "begin_time": "08:00",
@@ -146991,6 +146894,14 @@
         {
           "title": "lecture",
           "day": "Thursday",
+          "room": "DK1",
+          "begin_time": "08:00",
+          "end_time": "17:00",
+          "tutor": "DR. CHUI PING LEI"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
           "room": "DK1",
           "begin_time": "08:00",
           "end_time": "17:00",
@@ -164050,18 +163961,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "BSD",
-          "begin_time": "18:00",
-          "end_time": "21:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "BSEC306",
           "begin_time": "15:00",
           "end_time": "18:00",
           "tutor": "DR. NORFARIZA BINTI MOHD RADZI"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "BSD",
+          "begin_time": "18:00",
+          "end_time": "21:00"
         }
       ]
     },
@@ -168578,17 +168489,17 @@
         {
           "title": "lecture",
           "day": "Friday",
-          "room": "BS1BCL",
-          "begin_time": "14:00",
-          "end_time": "17:00",
+          "room": "BS2BCL",
+          "begin_time": "10:00",
+          "end_time": "13:00",
           "tutor": "DR. WANG I TA"
         },
         {
           "title": "lecture",
           "day": "Friday",
-          "room": "BS2BCL",
-          "begin_time": "10:00",
-          "end_time": "13:00",
+          "room": "BS1BCL",
+          "begin_time": "14:00",
+          "end_time": "17:00",
           "tutor": "DR. WANG I TA"
         }
       ]
@@ -168898,17 +168809,17 @@
         {
           "title": "lecture",
           "day": "Friday",
-          "room": "BS1BCL",
-          "begin_time": "14:00",
-          "end_time": "17:00",
+          "room": "BS2BCL",
+          "begin_time": "10:00",
+          "end_time": "13:00",
           "tutor": "DR. WANG I TA"
         },
         {
           "title": "lecture",
           "day": "Friday",
-          "room": "BS2BCL",
-          "begin_time": "10:00",
-          "end_time": "13:00",
+          "room": "BS1BCL",
+          "begin_time": "14:00",
+          "end_time": "17:00",
           "tutor": "DR. WANG I TA"
         }
       ]
@@ -168954,17 +168865,17 @@
         {
           "title": "lecture",
           "day": "Friday",
-          "room": "BS1BCL",
-          "begin_time": "14:00",
-          "end_time": "17:00",
+          "room": "BS2BCL",
+          "begin_time": "10:00",
+          "end_time": "13:00",
           "tutor": "DR. WANG I TA"
         },
         {
           "title": "lecture",
           "day": "Friday",
-          "room": "BS2BCL",
-          "begin_time": "10:00",
-          "end_time": "13:00",
+          "room": "BS1BCL",
+          "begin_time": "14:00",
+          "end_time": "17:00",
           "tutor": "DR. WANG I TA"
         }
       ]
@@ -174412,15 +174323,15 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "STBPE",
+          "day": "Tuesday",
+          "room": "BBOXPE",
           "begin_time": "15:00",
           "end_time": "17:00"
         },
         {
           "title": "lecture",
-          "day": "Tuesday",
-          "room": "BBOXPE",
+          "day": "Friday",
+          "room": "STBPE",
           "begin_time": "15:00",
           "end_time": "17:00"
         }
@@ -226605,14 +226516,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "DMENGKULA",
-          "begin_time": "18:00",
-          "end_time": "21:00",
-          "tutor": "DR. ANG PEI SOO"
-        },
-        {
-          "title": "lecture",
           "day": "Thursday",
           "room": "DMENGKULA",
           "begin_time": "18:00",
@@ -226949,17 +226852,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "ABBL 1",
-          "begin_time": "22:00",
-          "end_time": "00:00"
-        },
-        {
-          "title": "lecture",
           "day": "Thursday",
           "room": "ABBL 1",
           "begin_time": "12:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "ABBL 1",
+          "begin_time": "22:00",
+          "end_time": "00:00"
         }
       ]
     },
