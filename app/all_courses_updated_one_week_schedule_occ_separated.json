@@ -2975,7 +2975,7 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Saturday",
+          "day": "Sunday",
           "room": "CBS7",
           "begin_time": "09:00",
           "end_time": "17:00",
@@ -2983,7 +2983,7 @@
         },
         {
           "title": "lecture",
-          "day": "Sunday",
+          "day": "Saturday",
           "room": "CBS7",
           "begin_time": "09:00",
           "end_time": "17:00",
@@ -57228,29 +57228,6 @@
       "continuousAssessmentWeightage": "100~0",
       "examDuration": null,
       "levelCode": 4,
-      "occurence": "2",
-      "activities": [
-        {
-          "title": "lecture",
-          "day": "Saturday",
-          "room": "CBS1112",
-          "begin_time": "09:00",
-          "end_time": "18:00",
-          "tutor": "ASSOCIATE PROF. DR. NORIZAH BINTI MOHD MUSTAMIL"
-        }
-      ]
-    },
-    {
-      "module": "BUSINESS ETHICS, GOVERNANCE AND SUSTAINABLE SOCIETY",
-      "course_id": "CQC7056",
-      "credits": 3,
-      "yearPeriod": "2026/S2",
-      "overallTargetStudent": 80,
-      "level": "MASTER",
-      "faculty": "FACULTY OF BUSINESS AND ECONOMICS",
-      "continuousAssessmentWeightage": "100~0",
-      "examDuration": null,
-      "levelCode": 4,
       "occurence": "001",
       "activities": [
         {
@@ -102558,13 +102535,6 @@
       "levelCode": 4,
       "occurence": "2",
       "activities": [
-        {
-          "title": "lecture",
-          "day": "Saturday",
-          "room": "BS1",
-          "begin_time": "15:00",
-          "end_time": "18:00"
-        },
         {
           "title": "lecture",
           "day": "Saturday",
