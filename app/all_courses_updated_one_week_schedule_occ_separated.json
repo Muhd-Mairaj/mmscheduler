@@ -109715,18 +109715,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Sunday",
-          "room": "DUMMY",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "ASSOCIATE PROF. IR. TS. DR. MELDI BIN SUHATRIL"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "DK3",
           "begin_time": "14:00",
           "end_time": "17:00",
+          "tutor": "ASSOCIATE PROF. IR. TS. DR. MELDI BIN SUHATRIL"
+        },
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "DUMMY",
+          "begin_time": "08:00",
+          "end_time": "09:00",
           "tutor": "ASSOCIATE PROF. IR. TS. DR. MELDI BIN SUHATRIL"
         }
       ]
@@ -109746,18 +109746,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Sunday",
-          "room": "DUMMY",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "ASSOCIATE PROF. IR. TS. DR. MELDI BIN SUHATRIL"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "DK3",
           "begin_time": "14:00",
           "end_time": "17:00",
+          "tutor": "ASSOCIATE PROF. IR. TS. DR. MELDI BIN SUHATRIL"
+        },
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "DUMMY",
+          "begin_time": "08:00",
+          "end_time": "09:00",
           "tutor": "ASSOCIATE PROF. IR. TS. DR. MELDI BIN SUHATRIL"
         }
       ]
@@ -109779,18 +109779,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Sunday",
-          "room": "DUMMY",
-          "begin_time": "09:00",
-          "end_time": "10:00",
-          "tutor": "DR. SUHANA BINTI KOTING"
-        },
-        {
-          "title": "lecture",
           "day": "Thursday",
           "room": "DK5",
           "begin_time": "11:00",
           "end_time": "13:00",
+          "tutor": "DR. SUHANA BINTI KOTING"
+        },
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "DUMMY",
+          "begin_time": "09:00",
+          "end_time": "10:00",
           "tutor": "DR. SUHANA BINTI KOTING"
         }
       ]
@@ -109810,18 +109810,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Sunday",
-          "room": "DUMMY",
-          "begin_time": "09:00",
-          "end_time": "10:00",
-          "tutor": "DR. SUHANA BINTI KOTING"
-        },
-        {
-          "title": "lecture",
           "day": "Thursday",
           "room": "DK5",
           "begin_time": "11:00",
           "end_time": "13:00",
+          "tutor": "DR. SUHANA BINTI KOTING"
+        },
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "DUMMY",
+          "begin_time": "09:00",
+          "end_time": "10:00",
           "tutor": "DR. SUHANA BINTI KOTING"
         }
       ]
@@ -109868,18 +109868,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Sunday",
-          "room": "DUMMY",
-          "begin_time": "11:00",
-          "end_time": "12:00",
-          "tutor": "DR. ONN CHIU CHUEN"
-        },
-        {
-          "title": "lecture",
           "day": "Thursday",
           "room": "DK5",
           "begin_time": "14:00",
           "end_time": "17:00",
+          "tutor": "DR. ONN CHIU CHUEN"
+        },
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "DUMMY",
+          "begin_time": "11:00",
+          "end_time": "12:00",
           "tutor": "DR. ONN CHIU CHUEN"
         }
       ]
@@ -109899,18 +109899,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Sunday",
-          "room": "DUMMY",
-          "begin_time": "11:00",
-          "end_time": "12:00",
-          "tutor": "DR. ONN CHIU CHUEN"
-        },
-        {
-          "title": "lecture",
           "day": "Thursday",
           "room": "DK5",
           "begin_time": "14:00",
           "end_time": "17:00",
+          "tutor": "DR. ONN CHIU CHUEN"
+        },
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "DUMMY",
+          "begin_time": "11:00",
+          "end_time": "12:00",
           "tutor": "DR. ONN CHIU CHUEN"
         }
       ]
@@ -110310,14 +110310,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Sunday",
-          "room": "DUMMY",
-          "begin_time": "14:00",
-          "end_time": "15:00",
-          "tutor": "DR. ONN CHIU CHUEN"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "BK205",
           "begin_time": "14:00",
@@ -110330,6 +110322,14 @@
           "room": "BK205",
           "begin_time": "12:00",
           "end_time": "13:00",
+          "tutor": "DR. ONN CHIU CHUEN"
+        },
+        {
+          "title": "lecture",
+          "day": "Sunday",
+          "room": "DUMMY",
+          "begin_time": "14:00",
+          "end_time": "15:00",
           "tutor": "DR. ONN CHIU CHUEN"
         }
       ]
