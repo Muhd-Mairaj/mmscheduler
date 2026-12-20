@@ -2975,14 +2975,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Sunday",
-          "room": "CBS7",
-          "begin_time": "09:00",
-          "end_time": "17:00",
-          "tutor": "ASSOCIATE PROF. DR. SUHANA BT MOHEZAR ALI"
-        },
-        {
-          "title": "lecture",
           "day": "Saturday",
           "room": "CBS7",
           "begin_time": "09:00",
@@ -116320,7 +116312,7 @@
           "room": "MECHSTATICS",
           "begin_time": "08:00",
           "end_time": "10:00",
-          "tutor": "PROFESSOR IR. DR. NIK NAZRI BIN NIK GHAZALI"
+          "tutor": "DR. GOH YINGXIN"
         }
       ]
     },
@@ -116359,7 +116351,7 @@
           "room": "MECHSTATICS",
           "begin_time": "08:00",
           "end_time": "10:00",
-          "tutor": "PROFESSOR IR. DR. NIK NAZRI BIN NIK GHAZALI"
+          "tutor": "DR. GOH YINGXIN"
         }
       ]
     },
@@ -116398,7 +116390,7 @@
           "room": "MECHSTATICS",
           "begin_time": "08:00",
           "end_time": "10:00",
-          "tutor": "PROFESSOR IR. DR. NIK NAZRI BIN NIK GHAZALI"
+          "tutor": "DR. GOH YINGXIN"
         }
       ]
     },
@@ -116435,7 +116427,7 @@
           "room": "MECHSTATICS",
           "begin_time": "08:00",
           "end_time": "10:00",
-          "tutor": "PROFESSOR IR. DR. NIK NAZRI BIN NIK GHAZALI"
+          "tutor": "DR. GOH YINGXIN"
         }
       ]
     }
@@ -118285,6 +118277,14 @@
           "room": "BK101",
           "begin_time": "14:00",
           "end_time": "15:00"
+        },
+        {
+          "title": "lab",
+          "day": "Saturday",
+          "room": "MECHENGLABS2",
+          "begin_time": "10:00",
+          "end_time": "12:00",
+          "tutor": "DATIN PROFESOR IR. DR. BUSHROA BINTI ABDUL RAZAK"
         }
       ]
     }
