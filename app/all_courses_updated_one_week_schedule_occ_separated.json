@@ -69957,6 +69957,15 @@
           "end_time": "13:00",
           "start_date": "18/02/2027",
           "end_date": "18/02/2027"
+        },
+        {
+          "title": "exam",
+          "day": "Thursday",
+          "room": "BK12",
+          "begin_time": "08:00",
+          "end_time": "13:00",
+          "start_date": "25/03/2027",
+          "end_date": "25/03/2027"
         }
       ]
     },
@@ -143685,6 +143694,13 @@
       "occurence": "001",
       "activities": [
         {
+          "title": "seminar",
+          "day": "Monday",
+          "room": "BK12",
+          "begin_time": "14:00",
+          "end_time": "16:00"
+        },
+        {
           "title": "lecture",
           "day": "Monday",
           "room": "BK12",
@@ -143727,6 +143743,13 @@
           "end_time": "16:00"
         },
         {
+          "title": "tutorial",
+          "day": "Monday",
+          "room": "ONLINE",
+          "begin_time": "14:00",
+          "end_time": "16:00"
+        },
+        {
           "title": "exam",
           "day": "Wednesday",
           "room": "BK12",
@@ -143734,6 +143757,15 @@
           "end_time": "10:00",
           "start_date": "10/02/2027",
           "end_date": "10/02/2027"
+        },
+        {
+          "title": "exam",
+          "day": "Wednesday",
+          "room": "BK12",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "start_date": "07/04/2027",
+          "end_date": "07/04/2027"
         }
       ]
     }
@@ -143753,6 +143785,13 @@
       "occurence": "001",
       "activities": [
         {
+          "title": "seminar",
+          "day": "Friday",
+          "room": "ONLINE",
+          "begin_time": "14:00",
+          "end_time": "16:00"
+        },
+        {
           "title": "lecture",
           "day": "Thursday",
           "room": "BK12",
@@ -143777,6 +143816,20 @@
           "title": "lecture",
           "day": "Thursday",
           "room": "ONLINE",
+          "begin_time": "14:00",
+          "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Thursday",
+          "room": "BK45",
+          "begin_time": "14:00",
+          "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "BK45",
           "begin_time": "14:00",
           "end_time": "16:00"
         },
@@ -143821,6 +143874,13 @@
       "occurence": "001",
       "activities": [
         {
+          "title": "seminar",
+          "day": "Wednesday",
+          "room": "BK12",
+          "begin_time": "10:00",
+          "end_time": "13:00"
+        },
+        {
           "title": "lecture",
           "day": "Wednesday",
           "room": "BK12",
@@ -143847,6 +143907,13 @@
           "room": "ONLINE",
           "begin_time": "10:00",
           "end_time": "13:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "BK45",
+          "begin_time": "14:00",
+          "end_time": "16:00"
         },
         {
           "title": "tutorial",
@@ -143856,11 +143923,25 @@
           "end_time": "16:00"
         },
         {
+          "title": "tutorial",
+          "day": "Wednesday",
+          "room": "BK12",
+          "begin_time": "10:00",
+          "end_time": "13:00"
+        },
+        {
           "title": "online",
           "day": "Wednesday",
           "room": "ONLINE",
           "begin_time": "14:00",
           "end_time": "16:00"
+        },
+        {
+          "title": "practical",
+          "day": "Friday",
+          "room": "DUMMY",
+          "begin_time": "14:00",
+          "end_time": "15:00"
         },
         {
           "title": "exam",
@@ -143936,6 +144017,15 @@
           "room": "BK12",
           "begin_time": "10:00",
           "end_time": "13:00"
+        },
+        {
+          "title": "exam",
+          "day": "Monday",
+          "room": "BK12",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "start_date": "05/04/2027",
+          "end_date": "05/04/2027"
         }
       ]
     }
@@ -143969,6 +144059,13 @@
           "end_time": "13:00"
         },
         {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "BK12",
+          "begin_time": "08:00",
+          "end_time": "13:00"
+        },
+        {
           "title": "tutorial",
           "day": "Friday",
           "room": "ONLINE",
@@ -143983,6 +144080,24 @@
           "end_time": "10:00",
           "start_date": "12/02/2027",
           "end_date": "12/02/2027"
+        },
+        {
+          "title": "exam",
+          "day": "Thursday",
+          "room": "BK12",
+          "begin_time": "08:00",
+          "end_time": "13:00",
+          "start_date": "08/04/2027",
+          "end_date": "08/04/2027"
+        },
+        {
+          "title": "exam",
+          "day": "Friday",
+          "room": "BK12",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "start_date": "09/04/2027",
+          "end_date": "09/04/2027"
         }
       ]
     }
