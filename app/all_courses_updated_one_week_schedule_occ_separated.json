@@ -23498,14 +23498,6 @@
         {
           "title": "lecture",
           "day": "Friday",
-          "room": "BILIKSEP1",
-          "begin_time": "09:00",
-          "end_time": "11:00",
-          "tutor": "MISS CHIN SZE YUIN"
-        },
-        {
-          "title": "lecture",
-          "day": "Friday",
           "room": "PUSTAKAY",
           "begin_time": "15:00",
           "end_time": "17:00",
@@ -23515,6 +23507,14 @@
           "title": "lecture",
           "day": "Tuesday",
           "room": "HIMAWARI",
+          "begin_time": "09:00",
+          "end_time": "11:00",
+          "tutor": "MISS CHIN SZE YUIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "BILIKSEP1",
           "begin_time": "09:00",
           "end_time": "11:00",
           "tutor": "MISS CHIN SZE YUIN"
@@ -38792,14 +38792,6 @@
           "day": "Friday",
           "room": "ONLINE",
           "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "DR. SILLLALEE A/L S. KANDASAMY"
-        },
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "08:00",
           "end_time": "10:00"
         },
         {
@@ -38833,14 +38825,6 @@
       "levelCode": 3,
       "occurence": "2",
       "activities": [
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "DR. SILLLALEE A/L S. KANDASAMY"
-        },
         {
           "title": "lecture",
           "day": "Friday",
@@ -38884,14 +38868,6 @@
           "day": "Friday",
           "room": "ONLINE",
           "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "DR. SILLLALEE A/L S. KANDASAMY"
-        },
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "08:00",
           "end_time": "10:00"
         },
         {
@@ -38925,14 +38901,6 @@
       "levelCode": 3,
       "occurence": "4",
       "activities": [
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "DR. SILLLALEE A/L S. KANDASAMY"
-        },
         {
           "title": "lecture",
           "day": "Friday",
@@ -38976,14 +38944,6 @@
           "day": "Friday",
           "room": "ONLINE",
           "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "DR. SILLLALEE A/L S. KANDASAMY"
-        },
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "08:00",
           "end_time": "10:00"
         },
         {
@@ -39017,14 +38977,6 @@
       "levelCode": 3,
       "occurence": "6",
       "activities": [
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "DR. SILLLALEE A/L S. KANDASAMY"
-        },
         {
           "title": "lecture",
           "day": "Friday",
@@ -39068,14 +39020,6 @@
           "day": "Friday",
           "room": "ONLINE",
           "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "DR. SILLLALEE A/L S. KANDASAMY"
-        },
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "08:00",
           "end_time": "10:00"
         },
         {
@@ -39109,14 +39053,6 @@
       "levelCode": 3,
       "occurence": "8",
       "activities": [
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "DR. SILLLALEE A/L S. KANDASAMY"
-        },
         {
           "title": "lecture",
           "day": "Friday",
@@ -39160,14 +39096,6 @@
           "day": "Friday",
           "room": "ONLINE",
           "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "DR. SILLLALEE A/L S. KANDASAMY"
-        },
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "08:00",
           "end_time": "10:00"
         },
         {
@@ -39201,14 +39129,6 @@
       "levelCode": 3,
       "occurence": "10",
       "activities": [
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "DR. SILLLALEE A/L S. KANDASAMY"
-        },
         {
           "title": "lecture",
           "day": "Friday",
@@ -39252,14 +39172,6 @@
           "day": "Friday",
           "room": "ONLINE",
           "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "DR. SILLLALEE A/L S. KANDASAMY"
-        },
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "08:00",
           "end_time": "10:00"
         },
         {
@@ -39293,14 +39205,6 @@
       "levelCode": 3,
       "occurence": "12",
       "activities": [
-        {
-          "title": "lecture",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "DR. SILLLALEE A/L S. KANDASAMY"
-        },
         {
           "title": "lecture",
           "day": "Friday",
@@ -113616,18 +113520,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "DK4",
-          "begin_time": "08:00",
-          "end_time": "11:00",
-          "tutor": "DR. WAN ZURINA BINTI WAN JAAFAR"
-        },
-        {
-          "title": "lecture",
           "day": "Saturday",
           "room": "DUMMY",
           "begin_time": "14:00",
           "end_time": "15:00",
+          "tutor": "DR. WAN ZURINA BINTI WAN JAAFAR"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "DK4",
+          "begin_time": "08:00",
+          "end_time": "11:00",
           "tutor": "DR. WAN ZURINA BINTI WAN JAAFAR"
         }
       ]
@@ -113647,18 +113551,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "DK4",
-          "begin_time": "08:00",
-          "end_time": "11:00",
-          "tutor": "DR. WAN ZURINA BINTI WAN JAAFAR"
-        },
-        {
-          "title": "lecture",
           "day": "Saturday",
           "room": "DUMMY",
           "begin_time": "14:00",
           "end_time": "15:00",
+          "tutor": "DR. WAN ZURINA BINTI WAN JAAFAR"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "DK4",
+          "begin_time": "08:00",
+          "end_time": "11:00",
           "tutor": "DR. WAN ZURINA BINTI WAN JAAFAR"
         }
       ]
@@ -118298,15 +118202,15 @@
           "title": "lecture",
           "day": "Friday",
           "room": "BK102",
-          "begin_time": "10:00",
-          "end_time": "12:00"
+          "begin_time": "17:00",
+          "end_time": "18:00"
         },
         {
           "title": "lecture",
           "day": "Friday",
           "room": "BK102",
-          "begin_time": "17:00",
-          "end_time": "18:00"
+          "begin_time": "10:00",
+          "end_time": "12:00"
         }
       ]
     },
@@ -146221,18 +146125,18 @@
         },
         {
           "title": "online",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "09:00",
-          "end_time": "12:00",
-          "tutor": "ASSOCIATE PROF. DR. SUZITA BINTI MOHD NOOR"
-        },
-        {
-          "title": "online",
           "day": "Tuesday",
           "room": "ONLINE",
           "begin_time": "09:00",
           "end_time": "11:00",
+          "tutor": "ASSOCIATE PROF. DR. SUZITA BINTI MOHD NOOR"
+        },
+        {
+          "title": "online",
+          "day": "Friday",
+          "room": "ONLINE",
+          "begin_time": "09:00",
+          "end_time": "12:00",
           "tutor": "ASSOCIATE PROF. DR. SUZITA BINTI MOHD NOOR"
         },
         {
@@ -147275,14 +147179,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "LT1",
-          "begin_time": "09:00",
-          "end_time": "11:00",
-          "tutor": "DR. ROZAIDA @ POH YUEN YING"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "ONLINE",
           "begin_time": "09:00",
@@ -147304,6 +147200,14 @@
           "begin_time": "09:00",
           "end_time": "11:00",
           "tutor": "ASSOCIATE PROF. DR. FARHI AIN BINTI JAMALUDDIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "LT1",
+          "begin_time": "09:00",
+          "end_time": "11:00",
+          "tutor": "DR. ROZAIDA @ POH YUEN YING"
         },
         {
           "title": "online",
@@ -172121,17 +172025,17 @@
         {
           "title": "lecture",
           "day": "Friday",
-          "room": "BS2BCL",
-          "begin_time": "10:00",
-          "end_time": "13:00",
+          "room": "BS1BCL",
+          "begin_time": "14:00",
+          "end_time": "17:00",
           "tutor": "DR. WANG I TA"
         },
         {
           "title": "lecture",
           "day": "Friday",
-          "room": "BS1BCL",
-          "begin_time": "14:00",
-          "end_time": "17:00",
+          "room": "BS2BCL",
+          "begin_time": "10:00",
+          "end_time": "13:00",
           "tutor": "DR. WANG I TA"
         }
       ]
@@ -172441,17 +172345,17 @@
         {
           "title": "lecture",
           "day": "Friday",
-          "room": "BS2BCL",
-          "begin_time": "10:00",
-          "end_time": "13:00",
+          "room": "BS1BCL",
+          "begin_time": "14:00",
+          "end_time": "17:00",
           "tutor": "DR. WANG I TA"
         },
         {
           "title": "lecture",
           "day": "Friday",
-          "room": "BS1BCL",
-          "begin_time": "14:00",
-          "end_time": "17:00",
+          "room": "BS2BCL",
+          "begin_time": "10:00",
+          "end_time": "13:00",
           "tutor": "DR. WANG I TA"
         }
       ]
@@ -172497,17 +172401,17 @@
         {
           "title": "lecture",
           "day": "Friday",
-          "room": "BS2BCL",
-          "begin_time": "10:00",
-          "end_time": "13:00",
+          "room": "BS1BCL",
+          "begin_time": "14:00",
+          "end_time": "17:00",
           "tutor": "DR. WANG I TA"
         },
         {
           "title": "lecture",
           "day": "Friday",
-          "room": "BS1BCL",
-          "begin_time": "14:00",
-          "end_time": "17:00",
+          "room": "BS2BCL",
+          "begin_time": "10:00",
+          "end_time": "13:00",
           "tutor": "DR. WANG I TA"
         }
       ]
@@ -179772,14 +179676,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "BS5BS6KDK",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "PROF. DR. AZHAR BIN ARIFFIN"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "BS5BS6KDK",
           "begin_time": "08:00",
@@ -179789,6 +179685,14 @@
         {
           "title": "lecture",
           "day": "Wednesday",
+          "room": "BS5BS6KDK",
+          "begin_time": "08:00",
+          "end_time": "09:00",
+          "tutor": "PROF. DR. AZHAR BIN ARIFFIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
           "room": "BS5BS6KDK",
           "begin_time": "08:00",
           "end_time": "09:00",
@@ -179811,14 +179715,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "BS5BS6KDK",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "PROF. DR. AZHAR BIN ARIFFIN"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "BS5BS6KDK",
           "begin_time": "08:00",
@@ -179828,6 +179724,14 @@
         {
           "title": "lecture",
           "day": "Wednesday",
+          "room": "BS5BS6KDK",
+          "begin_time": "08:00",
+          "end_time": "09:00",
+          "tutor": "PROF. DR. AZHAR BIN ARIFFIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
           "room": "BS5BS6KDK",
           "begin_time": "08:00",
           "end_time": "09:00",
@@ -181795,14 +181699,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "BS2KDK",
-          "begin_time": "10:00",
-          "end_time": "11:00",
-          "tutor": "DR. ROZIE BINTI SARIP"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "BS2KDK",
           "begin_time": "10:00",
@@ -181816,6 +181712,14 @@
           "begin_time": "10:00",
           "end_time": "11:00",
           "tutor": "DR. NAZZATUSH SHIMAR JAMALUDIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "BS2KDK",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. ROZIE BINTI SARIP"
         }
       ]
     },
@@ -181834,14 +181738,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "BS2KDK",
-          "begin_time": "10:00",
-          "end_time": "11:00",
-          "tutor": "DR. ROZIE BINTI SARIP"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "BS2KDK",
           "begin_time": "10:00",
@@ -181855,6 +181751,14 @@
           "begin_time": "10:00",
           "end_time": "11:00",
           "tutor": "DR. NAZZATUSH SHIMAR JAMALUDIN"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "BS2KDK",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. ROZIE BINTI SARIP"
         },
         {
           "title": "lab",
@@ -198980,14 +198884,6 @@
         },
         {
           "title": "tutorial",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "10:00",
-          "end_time": "11:00",
-          "tutor": "ASSOCIATE PROF. DR. CHOOI WAI LEONG"
-        },
-        {
-          "title": "tutorial",
           "day": "Monday",
           "room": "ONLINE",
           "begin_time": "14:00",
@@ -199008,6 +198904,14 @@
           "room": "ONLINE",
           "begin_time": "09:00",
           "end_time": "10:00",
+          "tutor": "ASSOCIATE PROF. DR. CHOOI WAI LEONG"
+        },
+        {
+          "title": "tutorial",
+          "day": "Friday",
+          "room": "ONLINE",
+          "begin_time": "10:00",
+          "end_time": "11:00",
           "tutor": "ASSOCIATE PROF. DR. CHOOI WAI LEONG"
         }
       ]
@@ -199971,21 +199875,6 @@
         },
         {
           "title": "tutorial",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "09:00",
-          "end_time": "10:00"
-        },
-        {
-          "title": "tutorial",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "10:00",
-          "end_time": "11:00",
-          "tutor": "DR. WANG KAH LUN"
-        },
-        {
-          "title": "tutorial",
           "day": "Monday",
           "room": "ONLINE",
           "begin_time": "10:00",
@@ -200004,6 +199893,21 @@
           "room": "ONLINE",
           "begin_time": "13:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "tutorial",
+          "day": "Friday",
+          "room": "ONLINE",
+          "begin_time": "09:00",
+          "end_time": "10:00"
+        },
+        {
+          "title": "tutorial",
+          "day": "Friday",
+          "room": "ONLINE",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. WANG KAH LUN"
         }
       ]
     },
@@ -200067,21 +199971,6 @@
         },
         {
           "title": "tutorial",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "09:00",
-          "end_time": "10:00"
-        },
-        {
-          "title": "tutorial",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "10:00",
-          "end_time": "11:00",
-          "tutor": "DR. WANG KAH LUN"
-        },
-        {
-          "title": "tutorial",
           "day": "Monday",
           "room": "ONLINE",
           "begin_time": "10:00",
@@ -200100,6 +199989,21 @@
           "room": "ONLINE",
           "begin_time": "13:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "tutorial",
+          "day": "Friday",
+          "room": "ONLINE",
+          "begin_time": "09:00",
+          "end_time": "10:00"
+        },
+        {
+          "title": "tutorial",
+          "day": "Friday",
+          "room": "ONLINE",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. WANG KAH LUN"
         }
       ]
     },
@@ -200132,21 +200036,6 @@
         },
         {
           "title": "tutorial",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "09:00",
-          "end_time": "10:00"
-        },
-        {
-          "title": "tutorial",
-          "day": "Friday",
-          "room": "ONLINE",
-          "begin_time": "10:00",
-          "end_time": "11:00",
-          "tutor": "DR. WANG KAH LUN"
-        },
-        {
-          "title": "tutorial",
           "day": "Monday",
           "room": "ONLINE",
           "begin_time": "10:00",
@@ -200165,6 +200054,21 @@
           "room": "ONLINE",
           "begin_time": "13:00",
           "end_time": "14:00"
+        },
+        {
+          "title": "tutorial",
+          "day": "Friday",
+          "room": "ONLINE",
+          "begin_time": "09:00",
+          "end_time": "10:00"
+        },
+        {
+          "title": "tutorial",
+          "day": "Friday",
+          "room": "ONLINE",
+          "begin_time": "10:00",
+          "end_time": "11:00",
+          "tutor": "DR. WANG KAH LUN"
         }
       ]
     }
@@ -203217,18 +203121,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "BS7BS8KDK",
-          "begin_time": "11:00",
-          "end_time": "13:00",
-          "tutor": "PROF. DR. CHANDRAN A/L SOMASUNDRAM"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "BS7BS8KDK",
           "begin_time": "08:00",
           "end_time": "09:00",
+          "tutor": "PROF. DR. CHANDRAN A/L SOMASUNDRAM"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "BS7BS8KDK",
+          "begin_time": "11:00",
+          "end_time": "13:00",
           "tutor": "PROF. DR. CHANDRAN A/L SOMASUNDRAM"
         }
       ]
@@ -207940,42 +207844,42 @@
         },
         {
           "title": "tutorial",
-          "day": "Friday",
+          "day": "Wednesday",
           "room": "ONLINE",
           "begin_time": "09:00",
           "end_time": "10:00"
         },
         {
           "title": "tutorial",
-          "day": "Friday",
+          "day": "Wednesday",
           "room": "ONLINE",
           "begin_time": "10:00",
           "end_time": "11:00"
         },
         {
           "title": "tutorial",
-          "day": "Friday",
+          "day": "Wednesday",
           "room": "ONLINE",
           "begin_time": "11:00",
           "end_time": "12:00"
         },
         {
           "title": "tutorial",
-          "day": "Wednesday",
+          "day": "Friday",
           "room": "ONLINE",
           "begin_time": "09:00",
           "end_time": "10:00"
         },
         {
           "title": "tutorial",
-          "day": "Wednesday",
+          "day": "Friday",
           "room": "ONLINE",
           "begin_time": "10:00",
           "end_time": "11:00"
         },
         {
           "title": "tutorial",
-          "day": "Wednesday",
+          "day": "Friday",
           "room": "ONLINE",
           "begin_time": "11:00",
           "end_time": "12:00"
@@ -208169,42 +208073,42 @@
         },
         {
           "title": "tutorial",
-          "day": "Friday",
+          "day": "Wednesday",
           "room": "ONLINE",
           "begin_time": "09:00",
           "end_time": "10:00"
         },
         {
           "title": "tutorial",
-          "day": "Friday",
+          "day": "Wednesday",
           "room": "ONLINE",
           "begin_time": "10:00",
           "end_time": "11:00"
         },
         {
           "title": "tutorial",
-          "day": "Friday",
+          "day": "Wednesday",
           "room": "ONLINE",
           "begin_time": "11:00",
           "end_time": "12:00"
         },
         {
           "title": "tutorial",
-          "day": "Wednesday",
+          "day": "Friday",
           "room": "ONLINE",
           "begin_time": "09:00",
           "end_time": "10:00"
         },
         {
           "title": "tutorial",
-          "day": "Wednesday",
+          "day": "Friday",
           "room": "ONLINE",
           "begin_time": "10:00",
           "end_time": "11:00"
         },
         {
           "title": "tutorial",
-          "day": "Wednesday",
+          "day": "Friday",
           "room": "ONLINE",
           "begin_time": "11:00",
           "end_time": "12:00"
@@ -214291,18 +214195,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "DK1",
-          "begin_time": "11:00",
-          "end_time": "12:00",
-          "tutor": "DR. NUR AIRINA BINTI MUHAMAD"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "DK1",
           "begin_time": "09:00",
           "end_time": "11:00",
+          "tutor": "DR. NUR AIRINA BINTI MUHAMAD"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "DK1",
+          "begin_time": "11:00",
+          "end_time": "12:00",
           "tutor": "DR. NUR AIRINA BINTI MUHAMAD"
         }
       ]
@@ -221894,13 +221798,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "BTSAC1",
-          "begin_time": "08:00",
-          "end_time": "10:00"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "BTSAC1",
           "begin_time": "10:00",
@@ -221912,6 +221809,13 @@
           "room": "BSMERTAJAM",
           "begin_time": "14:00",
           "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "BTSAC1",
+          "begin_time": "08:00",
+          "end_time": "10:00"
         }
       ]
     }
@@ -230509,17 +230413,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "ABBK 17",
-          "begin_time": "10:00",
-          "end_time": "12:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBL 1",
           "begin_time": "14:00",
           "end_time": "16:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "ABBK 17",
+          "begin_time": "10:00",
+          "end_time": "12:00"
         }
       ]
     },
@@ -230596,17 +230500,17 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Friday",
-          "room": "ABBL 1",
-          "begin_time": "08:00",
-          "end_time": "10:00"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "ABBL 1",
           "begin_time": "16:00",
           "end_time": "18:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Friday",
+          "room": "ABBL 1",
+          "begin_time": "08:00",
+          "end_time": "10:00"
         }
       ]
     }
