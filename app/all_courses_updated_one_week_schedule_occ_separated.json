@@ -106437,14 +106437,6 @@
           "room": "BS1",
           "begin_time": "09:00",
           "end_time": "12:00",
-          "tutor": "DR. ALWANI BINTI GHAZALI"
-        },
-        {
-          "title": "lecture",
-          "day": "Saturday",
-          "room": "BS1",
-          "begin_time": "09:00",
-          "end_time": "12:00",
           "tutor": "DR. MOHAMAD KHALID BIN BAHRUDIN"
         },
         {
@@ -107630,14 +107622,6 @@
       "levelCode": 5,
       "occurence": "1",
       "activities": [
-        {
-          "title": "lecture",
-          "day": "Saturday",
-          "room": "BS1",
-          "begin_time": "09:00",
-          "end_time": "12:00",
-          "tutor": "DR. ALWANI BINTI GHAZALI"
-        },
         {
           "title": "lecture",
           "day": "Saturday",
@@ -113125,14 +113109,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Saturday",
-          "room": "DUMMY",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "DR. LEONG GEOK WEN"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "DK1",
           "begin_time": "14:00",
@@ -113145,6 +113121,14 @@
           "room": "DK1",
           "begin_time": "12:00",
           "end_time": "13:00",
+          "tutor": "DR. LEONG GEOK WEN"
+        },
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "DUMMY",
+          "begin_time": "08:00",
+          "end_time": "09:00",
           "tutor": "DR. LEONG GEOK WEN"
         }
       ]
@@ -113164,14 +113148,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Saturday",
-          "room": "DUMMY",
-          "begin_time": "08:00",
-          "end_time": "09:00",
-          "tutor": "DR. LEONG GEOK WEN"
-        },
-        {
-          "title": "lecture",
           "day": "Tuesday",
           "room": "DK1",
           "begin_time": "14:00",
@@ -113184,6 +113160,14 @@
           "room": "DK1",
           "begin_time": "12:00",
           "end_time": "13:00",
+          "tutor": "DR. LEONG GEOK WEN"
+        },
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "DUMMY",
+          "begin_time": "08:00",
+          "end_time": "09:00",
           "tutor": "DR. LEONG GEOK WEN"
         }
       ]
@@ -113205,14 +113189,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Saturday",
-          "room": "DUMMY",
-          "begin_time": "09:00",
-          "end_time": "10:00",
-          "tutor": "DR. YAP SOON POH"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "DK1",
           "begin_time": "09:00",
@@ -113223,6 +113199,14 @@
           "title": "lecture",
           "day": "Thursday",
           "room": "DK1",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "DR. YAP SOON POH"
+        },
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "DUMMY",
           "begin_time": "09:00",
           "end_time": "10:00",
           "tutor": "DR. YAP SOON POH"
@@ -113244,14 +113228,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Saturday",
-          "room": "DUMMY",
-          "begin_time": "09:00",
-          "end_time": "10:00",
-          "tutor": "DR. YAP SOON POH"
-        },
-        {
-          "title": "lecture",
           "day": "Wednesday",
           "room": "DK1",
           "begin_time": "09:00",
@@ -113262,6 +113238,14 @@
           "title": "lecture",
           "day": "Thursday",
           "room": "DK1",
+          "begin_time": "09:00",
+          "end_time": "10:00",
+          "tutor": "DR. YAP SOON POH"
+        },
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "DUMMY",
           "begin_time": "09:00",
           "end_time": "10:00",
           "tutor": "DR. YAP SOON POH"
@@ -113471,18 +113455,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Saturday",
-          "room": "DUMMY",
-          "begin_time": "11:00",
-          "end_time": "12:00",
-          "tutor": "ASSOCIATE PROF. DR. ZAINAH BINTI IBRAHIM"
-        },
-        {
-          "title": "lecture",
           "day": "Monday",
           "room": "DK9",
           "begin_time": "10:00",
           "end_time": "13:00",
+          "tutor": "ASSOCIATE PROF. DR. ZAINAH BINTI IBRAHIM"
+        },
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "DUMMY",
+          "begin_time": "11:00",
+          "end_time": "12:00",
           "tutor": "ASSOCIATE PROF. DR. ZAINAH BINTI IBRAHIM"
         }
       ]
@@ -113504,18 +113488,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Saturday",
-          "room": "DUMMY",
-          "begin_time": "14:00",
-          "end_time": "15:00",
-          "tutor": "DR. WAN ZURINA BINTI WAN JAAFAR"
-        },
-        {
-          "title": "lecture",
           "day": "Friday",
           "room": "DK4",
           "begin_time": "08:00",
           "end_time": "11:00",
+          "tutor": "DR. WAN ZURINA BINTI WAN JAAFAR"
+        },
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "DUMMY",
+          "begin_time": "14:00",
+          "end_time": "15:00",
           "tutor": "DR. WAN ZURINA BINTI WAN JAAFAR"
         }
       ]
@@ -113535,18 +113519,18 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Saturday",
-          "room": "DUMMY",
-          "begin_time": "14:00",
-          "end_time": "15:00",
-          "tutor": "DR. WAN ZURINA BINTI WAN JAAFAR"
-        },
-        {
-          "title": "lecture",
           "day": "Friday",
           "room": "DK4",
           "begin_time": "08:00",
           "end_time": "11:00",
+          "tutor": "DR. WAN ZURINA BINTI WAN JAAFAR"
+        },
+        {
+          "title": "lecture",
+          "day": "Saturday",
+          "room": "DUMMY",
+          "begin_time": "14:00",
+          "end_time": "15:00",
           "tutor": "DR. WAN ZURINA BINTI WAN JAAFAR"
         }
       ]
@@ -143131,15 +143115,15 @@
           "title": "lecture",
           "day": "Saturday",
           "room": "DK1",
-          "begin_time": "09:00",
-          "end_time": "12:00"
+          "begin_time": "14:00",
+          "end_time": "17:00"
         },
         {
           "title": "lecture",
           "day": "Saturday",
           "room": "DK1",
-          "begin_time": "14:00",
-          "end_time": "17:00"
+          "begin_time": "09:00",
+          "end_time": "12:00"
         }
       ]
     },
@@ -143160,15 +143144,15 @@
           "title": "lecture",
           "day": "Saturday",
           "room": "DK1",
-          "begin_time": "09:00",
-          "end_time": "12:00"
+          "begin_time": "14:00",
+          "end_time": "17:00"
         },
         {
           "title": "lecture",
           "day": "Saturday",
           "room": "DK1",
-          "begin_time": "14:00",
-          "end_time": "17:00"
+          "begin_time": "09:00",
+          "end_time": "12:00"
         }
       ]
     }
