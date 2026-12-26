@@ -2967,14 +2967,6 @@
       "activities": [
         {
           "title": "lecture",
-          "day": "Saturday",
-          "room": "CBS7",
-          "begin_time": "09:00",
-          "end_time": "17:00",
-          "tutor": "ASSOCIATE PROF. DR. SUHANA BT MOHEZAR ALI"
-        },
-        {
-          "title": "lecture",
           "day": "Sunday",
           "room": "CBS7",
           "begin_time": "09:00",
@@ -106903,13 +106895,6 @@
           "day": "Saturday",
           "room": "BS21",
           "begin_time": "15:00",
-          "end_time": "18:00"
-        },
-        {
-          "title": "lecture",
-          "day": "Saturday",
-          "room": "BS21",
-          "begin_time": "15:00",
           "end_time": "18:00",
           "tutor": "DR. MOHAMAD AZRIEN BIN MOHAMED ADNAN"
         }
@@ -143115,15 +143100,15 @@
           "title": "lecture",
           "day": "Saturday",
           "room": "DK1",
-          "begin_time": "14:00",
-          "end_time": "17:00"
+          "begin_time": "09:00",
+          "end_time": "12:00"
         },
         {
           "title": "lecture",
           "day": "Saturday",
           "room": "DK1",
-          "begin_time": "09:00",
-          "end_time": "12:00"
+          "begin_time": "14:00",
+          "end_time": "17:00"
         }
       ]
     },
@@ -143144,15 +143129,15 @@
           "title": "lecture",
           "day": "Saturday",
           "room": "DK1",
-          "begin_time": "14:00",
-          "end_time": "17:00"
+          "begin_time": "09:00",
+          "end_time": "12:00"
         },
         {
           "title": "lecture",
           "day": "Saturday",
           "room": "DK1",
-          "begin_time": "09:00",
-          "end_time": "12:00"
+          "begin_time": "14:00",
+          "end_time": "17:00"
         }
       ]
     }
