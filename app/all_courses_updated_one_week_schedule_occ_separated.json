@@ -144451,7 +144451,14 @@
           "day": "Tuesday",
           "room": "BK6",
           "begin_time": "08:00",
-          "end_time": "10:00"
+          "end_time": "11:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Wednesday",
+          "room": "MP12",
+          "begin_time": "08:00",
+          "end_time": "09:00"
         },
         {
           "title": "practical",
@@ -144640,7 +144647,7 @@
           "title": "lecture",
           "day": "Monday",
           "room": "BK6",
-          "begin_time": "08:00",
+          "begin_time": "09:00",
           "end_time": "10:00"
         },
         {
@@ -144649,6 +144656,13 @@
           "room": "BK6",
           "begin_time": "11:00",
           "end_time": "12:00"
+        },
+        {
+          "title": "lecture",
+          "day": "Tuesday",
+          "room": "BK6",
+          "begin_time": "12:00",
+          "end_time": "13:00"
         }
       ]
     }
