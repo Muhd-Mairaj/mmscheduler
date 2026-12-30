@@ -69907,6 +69907,15 @@
           "room": "BK6",
           "begin_time": "08:00",
           "end_time": "13:00"
+        },
+        {
+          "title": "exam",
+          "day": "Thursday",
+          "room": "BK6",
+          "begin_time": "08:00",
+          "end_time": "10:00",
+          "start_date": "08/04/2027",
+          "end_date": "08/04/2027"
         }
       ]
     },
@@ -144630,6 +144639,13 @@
           "end_time": "11:00"
         },
         {
+          "title": "practical",
+          "day": "Wednesday",
+          "room": "MP12",
+          "begin_time": "09:00",
+          "end_time": "11:00"
+        },
+        {
           "title": "exam",
           "day": "Wednesday",
           "room": "BK6",
@@ -145306,6 +145322,13 @@
           "room": "MP12",
           "begin_time": "14:00",
           "end_time": "15:00"
+        },
+        {
+          "title": "practical",
+          "day": "Friday",
+          "room": "MP12",
+          "begin_time": "09:00",
+          "end_time": "16:00"
         },
         {
           "title": "exam",
@@ -207003,16 +207026,16 @@
           "title": "lecture",
           "day": "Tuesday",
           "room": "DKVANDAKDK",
-          "begin_time": "14:00",
-          "end_time": "16:00",
+          "begin_time": "16:00",
+          "end_time": "18:00",
           "tutor": "DR. SHAIFUL ANUAR BIN ABU BAKAR"
         },
         {
           "title": "lecture",
           "day": "Thursday",
           "room": "DKVANDAKDK",
-          "begin_time": "14:00",
-          "end_time": "16:00",
+          "begin_time": "16:00",
+          "end_time": "18:00",
           "tutor": "DR. SHAIFUL ANUAR BIN ABU BAKAR"
         }
       ]
