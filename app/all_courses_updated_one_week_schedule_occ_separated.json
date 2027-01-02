@@ -47861,17 +47861,17 @@
         },
         {
           "title": "tutorial",
-          "day": "Saturday",
-          "room": "STEM",
-          "begin_time": "12:00",
-          "end_time": "14:00"
-        },
-        {
-          "title": "tutorial",
           "day": "Wednesday",
           "room": "STEM",
           "begin_time": "14:00",
           "end_time": "15:00"
+        },
+        {
+          "title": "tutorial",
+          "day": "Saturday",
+          "room": "STEM",
+          "begin_time": "12:00",
+          "end_time": "14:00"
         }
       ]
     }
@@ -47900,18 +47900,18 @@
         },
         {
           "title": "tutorial",
-          "day": "Saturday",
-          "room": "BK6",
-          "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "SR DR. ZAFIRAH AL SADAT BINTI ZYED"
-        },
-        {
-          "title": "tutorial",
           "day": "Thursday",
           "room": "BK6",
           "begin_time": "10:00",
           "end_time": "11:00",
+          "tutor": "SR DR. ZAFIRAH AL SADAT BINTI ZYED"
+        },
+        {
+          "title": "tutorial",
+          "day": "Saturday",
+          "room": "BK6",
+          "begin_time": "08:00",
+          "end_time": "10:00",
           "tutor": "SR DR. ZAFIRAH AL SADAT BINTI ZYED"
         }
       ]
@@ -47939,18 +47939,18 @@
         },
         {
           "title": "tutorial",
-          "day": "Saturday",
-          "room": "BK6",
-          "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "SR DR. ZAFIRAH AL SADAT BINTI ZYED"
-        },
-        {
-          "title": "tutorial",
           "day": "Thursday",
           "room": "BK6",
           "begin_time": "10:00",
           "end_time": "11:00",
+          "tutor": "SR DR. ZAFIRAH AL SADAT BINTI ZYED"
+        },
+        {
+          "title": "tutorial",
+          "day": "Saturday",
+          "room": "BK6",
+          "begin_time": "08:00",
+          "end_time": "10:00",
           "tutor": "SR DR. ZAFIRAH AL SADAT BINTI ZYED"
         }
       ]
@@ -47980,18 +47980,18 @@
         },
         {
           "title": "tutorial",
-          "day": "Saturday",
-          "room": "STEM",
-          "begin_time": "10:00",
-          "end_time": "12:00",
-          "tutor": "MR. ZULKIFLI BIN ESHA"
-        },
-        {
-          "title": "tutorial",
           "day": "Thursday",
           "room": "BK2",
           "begin_time": "12:00",
           "end_time": "13:00",
+          "tutor": "MR. ZULKIFLI BIN ESHA"
+        },
+        {
+          "title": "tutorial",
+          "day": "Saturday",
+          "room": "STEM",
+          "begin_time": "10:00",
+          "end_time": "12:00",
           "tutor": "MR. ZULKIFLI BIN ESHA"
         }
       ]
@@ -48205,17 +48205,17 @@
         },
         {
           "title": "tutorial",
-          "day": "Saturday",
-          "room": "STEM",
-          "begin_time": "12:00",
-          "end_time": "14:00"
-        },
-        {
-          "title": "tutorial",
           "day": "Wednesday",
           "room": "STEM",
           "begin_time": "14:00",
           "end_time": "15:00"
+        },
+        {
+          "title": "tutorial",
+          "day": "Saturday",
+          "room": "STEM",
+          "begin_time": "12:00",
+          "end_time": "14:00"
         }
       ]
     },
@@ -48241,17 +48241,17 @@
         },
         {
           "title": "tutorial",
-          "day": "Saturday",
-          "room": "STEM",
-          "begin_time": "12:00",
-          "end_time": "14:00"
-        },
-        {
-          "title": "tutorial",
           "day": "Wednesday",
           "room": "STEM",
           "begin_time": "14:00",
           "end_time": "15:00"
+        },
+        {
+          "title": "tutorial",
+          "day": "Saturday",
+          "room": "STEM",
+          "begin_time": "12:00",
+          "end_time": "14:00"
         }
       ]
     }
@@ -48280,18 +48280,18 @@
         },
         {
           "title": "tutorial",
-          "day": "Saturday",
-          "room": "STEM",
-          "begin_time": "10:00",
-          "end_time": "12:00",
-          "tutor": "MR. ZULKIFLI BIN ESHA"
-        },
-        {
-          "title": "tutorial",
           "day": "Thursday",
           "room": "BK2",
           "begin_time": "12:00",
           "end_time": "13:00",
+          "tutor": "MR. ZULKIFLI BIN ESHA"
+        },
+        {
+          "title": "tutorial",
+          "day": "Saturday",
+          "room": "STEM",
+          "begin_time": "10:00",
+          "end_time": "12:00",
           "tutor": "MR. ZULKIFLI BIN ESHA"
         }
       ]
@@ -48319,18 +48319,18 @@
         },
         {
           "title": "tutorial",
-          "day": "Saturday",
-          "room": "STEM",
-          "begin_time": "10:00",
-          "end_time": "12:00",
-          "tutor": "MR. ZULKIFLI BIN ESHA"
-        },
-        {
-          "title": "tutorial",
           "day": "Thursday",
           "room": "BK2",
           "begin_time": "12:00",
           "end_time": "13:00",
+          "tutor": "MR. ZULKIFLI BIN ESHA"
+        },
+        {
+          "title": "tutorial",
+          "day": "Saturday",
+          "room": "STEM",
+          "begin_time": "10:00",
+          "end_time": "12:00",
           "tutor": "MR. ZULKIFLI BIN ESHA"
         }
       ]
@@ -48505,18 +48505,18 @@
         },
         {
           "title": "tutorial",
-          "day": "Saturday",
-          "room": "STQS2",
-          "begin_time": "08:00",
-          "end_time": "12:00",
-          "tutor": "SR DR. AINORIZA BINTI MOHD AINI"
-        },
-        {
-          "title": "tutorial",
           "day": "Tuesday",
           "room": "STEM",
           "begin_time": "14:00",
           "end_time": "16:00",
+          "tutor": "SR DR. AINORIZA BINTI MOHD AINI"
+        },
+        {
+          "title": "tutorial",
+          "day": "Saturday",
+          "room": "STQS2",
+          "begin_time": "08:00",
+          "end_time": "12:00",
           "tutor": "SR DR. AINORIZA BINTI MOHD AINI"
         }
       ]
@@ -48544,18 +48544,18 @@
         },
         {
           "title": "tutorial",
-          "day": "Saturday",
-          "room": "STQS2",
-          "begin_time": "08:00",
-          "end_time": "12:00",
-          "tutor": "SR DR. AINORIZA BINTI MOHD AINI"
-        },
-        {
-          "title": "tutorial",
           "day": "Tuesday",
           "room": "STEM",
           "begin_time": "14:00",
           "end_time": "16:00",
+          "tutor": "SR DR. AINORIZA BINTI MOHD AINI"
+        },
+        {
+          "title": "tutorial",
+          "day": "Saturday",
+          "room": "STQS2",
+          "begin_time": "08:00",
+          "end_time": "12:00",
           "tutor": "SR DR. AINORIZA BINTI MOHD AINI"
         }
       ]
@@ -48585,18 +48585,18 @@
         },
         {
           "title": "tutorial",
-          "day": "Saturday",
-          "room": "STQS2",
-          "begin_time": "12:00",
-          "end_time": "14:00",
-          "tutor": "DR. HASNIYATI BINTI HAMZAH"
-        },
-        {
-          "title": "tutorial",
           "day": "Thursday",
           "room": "STEM",
           "begin_time": "12:00",
           "end_time": "13:00",
+          "tutor": "DR. HASNIYATI BINTI HAMZAH"
+        },
+        {
+          "title": "tutorial",
+          "day": "Saturday",
+          "room": "STQS2",
+          "begin_time": "12:00",
+          "end_time": "14:00",
           "tutor": "DR. HASNIYATI BINTI HAMZAH"
         }
       ]
@@ -48624,18 +48624,18 @@
         },
         {
           "title": "tutorial",
-          "day": "Saturday",
-          "room": "STQS2",
-          "begin_time": "12:00",
-          "end_time": "14:00",
-          "tutor": "DR. HASNIYATI BINTI HAMZAH"
-        },
-        {
-          "title": "tutorial",
           "day": "Thursday",
           "room": "STEM",
           "begin_time": "12:00",
           "end_time": "13:00",
+          "tutor": "DR. HASNIYATI BINTI HAMZAH"
+        },
+        {
+          "title": "tutorial",
+          "day": "Saturday",
+          "room": "STQS2",
+          "begin_time": "12:00",
+          "end_time": "14:00",
           "tutor": "DR. HASNIYATI BINTI HAMZAH"
         }
       ]
@@ -48665,17 +48665,17 @@
         },
         {
           "title": "tutorial",
-          "day": "Saturday",
-          "room": "BKP3",
-          "begin_time": "14:00",
+          "day": "Wednesday",
+          "room": "STUDIO QS2(1)",
+          "begin_time": "15:00",
           "end_time": "16:00",
           "tutor": "MR. ABDUL GHANI BIN SARIP"
         },
         {
           "title": "tutorial",
-          "day": "Wednesday",
-          "room": "STUDIO QS2(1)",
-          "begin_time": "15:00",
+          "day": "Saturday",
+          "room": "BKP3",
+          "begin_time": "14:00",
           "end_time": "16:00",
           "tutor": "MR. ABDUL GHANI BIN SARIP"
         }
@@ -48704,17 +48704,17 @@
         },
         {
           "title": "tutorial",
-          "day": "Saturday",
-          "room": "BKP3",
-          "begin_time": "14:00",
+          "day": "Wednesday",
+          "room": "STUDIO QS2(1)",
+          "begin_time": "15:00",
           "end_time": "16:00",
           "tutor": "MR. ABDUL GHANI BIN SARIP"
         },
         {
           "title": "tutorial",
-          "day": "Wednesday",
-          "room": "STUDIO QS2(1)",
-          "begin_time": "15:00",
+          "day": "Saturday",
+          "room": "BKP3",
+          "begin_time": "14:00",
           "end_time": "16:00",
           "tutor": "MR. ABDUL GHANI BIN SARIP"
         }
@@ -49320,18 +49320,18 @@
         },
         {
           "title": "tutorial",
-          "day": "Saturday",
-          "room": "BK5",
-          "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "PROFESSOR SR MOHD KHAIRUDIN BIN ABD HALIM"
-        },
-        {
-          "title": "tutorial",
           "day": "Wednesday",
           "room": "BK6",
           "begin_time": "14:00",
           "end_time": "15:00",
+          "tutor": "PROFESSOR SR MOHD KHAIRUDIN BIN ABD HALIM"
+        },
+        {
+          "title": "tutorial",
+          "day": "Saturday",
+          "room": "BK5",
+          "begin_time": "08:00",
+          "end_time": "10:00",
           "tutor": "PROFESSOR SR MOHD KHAIRUDIN BIN ABD HALIM"
         }
       ]
@@ -49359,18 +49359,18 @@
         },
         {
           "title": "tutorial",
-          "day": "Saturday",
-          "room": "BK5",
-          "begin_time": "08:00",
-          "end_time": "10:00",
-          "tutor": "PROFESSOR SR MOHD KHAIRUDIN BIN ABD HALIM"
-        },
-        {
-          "title": "tutorial",
           "day": "Wednesday",
           "room": "BK6",
           "begin_time": "14:00",
           "end_time": "15:00",
+          "tutor": "PROFESSOR SR MOHD KHAIRUDIN BIN ABD HALIM"
+        },
+        {
+          "title": "tutorial",
+          "day": "Saturday",
+          "room": "BK5",
+          "begin_time": "08:00",
+          "end_time": "10:00",
           "tutor": "PROFESSOR SR MOHD KHAIRUDIN BIN ABD HALIM"
         }
       ]
@@ -49494,17 +49494,17 @@
         },
         {
           "title": "tutorial",
-          "day": "Saturday",
-          "room": "BK5",
-          "begin_time": "10:00",
+          "day": "Thursday",
+          "room": "STEM",
+          "begin_time": "11:00",
           "end_time": "12:00",
           "tutor": "DR. NOORAME BINTI MOHD FOUDZY"
         },
         {
           "title": "tutorial",
-          "day": "Thursday",
-          "room": "STEM",
-          "begin_time": "11:00",
+          "day": "Saturday",
+          "room": "BK5",
+          "begin_time": "10:00",
           "end_time": "12:00",
           "tutor": "DR. NOORAME BINTI MOHD FOUDZY"
         }
@@ -49533,17 +49533,17 @@
         },
         {
           "title": "tutorial",
-          "day": "Saturday",
-          "room": "BK5",
-          "begin_time": "10:00",
+          "day": "Thursday",
+          "room": "STEM",
+          "begin_time": "11:00",
           "end_time": "12:00",
           "tutor": "DR. NOORAME BINTI MOHD FOUDZY"
         },
         {
           "title": "tutorial",
-          "day": "Thursday",
-          "room": "STEM",
-          "begin_time": "11:00",
+          "day": "Saturday",
+          "room": "BK5",
+          "begin_time": "10:00",
           "end_time": "12:00",
           "tutor": "DR. NOORAME BINTI MOHD FOUDZY"
         }
@@ -106928,14 +106928,6 @@
           "room": "BS1",
           "begin_time": "09:00",
           "end_time": "12:00",
-          "tutor": "DR. MOHAMAD KHALID BIN BAHRUDIN"
-        },
-        {
-          "title": "lecture",
-          "day": "Saturday",
-          "room": "BS1",
-          "begin_time": "09:00",
-          "end_time": "12:00",
           "tutor": "DR. ATIFAH BINTI AHMAD YUSOFF"
         },
         {
@@ -108090,14 +108082,6 @@
       "levelCode": 5,
       "occurence": "1",
       "activities": [
-        {
-          "title": "lecture",
-          "day": "Saturday",
-          "room": "BS1",
-          "begin_time": "09:00",
-          "end_time": "12:00",
-          "tutor": "DR. MOHAMAD KHALID BIN BAHRUDIN"
-        },
         {
           "title": "lecture",
           "day": "Saturday",
